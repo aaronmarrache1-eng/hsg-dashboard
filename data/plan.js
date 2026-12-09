@@ -1,5 +1,5 @@
 window.PLAN = {
-"version": "2026-12-09.4",
+"version": "2026-12-09.5",
 "start": "2026-12-10",
 "ppStart": {
 "acc": "2027-01-01",
@@ -125,6 +125,7 @@ window.PLAN = {
 "start": "18:45",
 "end": "19:45",
 "min": 60,
+"cut": true,
 "date": "2026-12-10"
 },
 {
@@ -341,6 +342,7 @@ window.PLAN = {
 "start": "12:45",
 "end": "14:30",
 "min": 105,
+"cut": true,
 "date": "2026-12-16"
 },
 {
@@ -521,6 +523,7 @@ window.PLAN = {
 "start": "10:30",
 "end": "12:15",
 "min": 105,
+"cut": true,
 "date": "2026-12-19"
 },
 {
@@ -774,6 +777,7 @@ window.PLAN = {
 "start": "09:45",
 "end": "11:00",
 "min": 75,
+"cut": true,
 "date": "2026-12-24",
 "tz": "local"
 },
@@ -864,6 +868,7 @@ window.PLAN = {
 "start": "09:45",
 "end": "11:00",
 "min": 75,
+"cut": true,
 "date": "2026-12-27",
 "tz": "local"
 },
@@ -946,6 +951,20 @@ window.PLAN = {
 "tz": "local"
 },
 {
+"id": "pol-c09",
+"subj": "pol",
+"kind": "study",
+"phase": "content",
+"title": "PolSci Digital Learning Unit 3 + exercises",
+"desc": "Digital Learning Unit 3 (course page / ecoreps if released). Write a 1-page summary, then its exercises. Take a 10-min ☕ break after ~50 min. Finish with 10 min of this subject's ecoreps Flashcards.",
+"start": "20:15",
+"end": "21:30",
+"min": 75,
+"extraBlock": true,
+"date": "2026-12-28",
+"tz": "local"
+},
+{
 "id": "math-c15",
 "subj": "math",
 "kind": "study",
@@ -972,12 +991,12 @@ window.PLAN = {
 "tz": "local"
 },
 {
-"id": "pol-c09",
-"subj": "pol",
+"id": "ba-c08",
+"subj": "ba",
 "kind": "study",
 "phase": "content",
-"title": "PolSci Digital Learning Unit 3 + exercises",
-"desc": "Digital Learning Unit 3 (course page / ecoreps if released). Write a 1-page summary, then its exercises. Take a 10-min ☕ break after ~50 min. Finish with 10 min of this subject's ecoreps Flashcards.",
+"title": "BA exercises: PBL 1 (N26) + PBL 2 (L'Oréal)",
+"desc": "Exercises → PBL 1 + PBL 2. Answer yourself first, then check. Take a 10-min ☕ break after ~50 min. Finish with 10 min of this subject's ecoreps Flashcards.",
 "start": "17:00",
 "end": "18:30",
 "min": 90,
@@ -985,12 +1004,12 @@ window.PLAN = {
 "tz": "local"
 },
 {
-"id": "ba-c08",
-"subj": "ba",
+"id": "micro-c10",
+"subj": "micro",
 "kind": "study",
 "phase": "content",
-"title": "BA exercises: PBL 1 (N26) + PBL 2 (L'Oréal)",
-"desc": "Exercises → PBL 1 + PBL 2. Answer yourself first, then check. Take a 10-min ☕ break after ~50 min. Finish with 10 min of this subject's ecoreps Flashcards.",
+"title": "Micro Problem Set: Sessions 4–5",
+"desc": "Problem Set → Sessions 4 + 5. Solve first, then watch. Take a 10-min ☕ break after ~50 min. Finish with 10 min of this subject's ecoreps Flashcards.",
 "start": "18:45",
 "end": "20:00",
 "min": 75,
@@ -1024,28 +1043,15 @@ window.PLAN = {
 "tz": "local"
 },
 {
-"id": "micro-c10",
-"subj": "micro",
-"kind": "study",
-"phase": "content",
-"title": "Micro Problem Set: Sessions 4–5",
-"desc": "Problem Set → Sessions 4 + 5. Solve first, then watch. Take a 10-min ☕ break after ~50 min. Finish with 10 min of this subject's ecoreps Flashcards.",
-"start": "17:00",
-"end": "18:30",
-"min": 90,
-"date": "2026-12-30",
-"tz": "local"
-},
-{
 "id": "pol-c04",
 "subj": "pol",
 "kind": "study",
 "phase": "content",
 "title": "PolSci 6 + 7: Democracy + Public Policy",
 "desc": "Summary → 6 Democracy (0h47) + 7 Public Policy (0h43), 1.25x. Then Weeks 6–7 exercises. Take a 10-min ☕ break after ~50 min. Finish with 10 min of this subject's ecoreps Flashcards.",
-"start": "18:45",
-"end": "20:00",
-"min": 75,
+"start": "17:00",
+"end": "18:30",
+"min": 90,
 "date": "2026-12-30",
 "tz": "local"
 },
@@ -1056,23 +1062,10 @@ window.PLAN = {
 "phase": "content",
 "title": "BA exercises: PBL 3 (Weisse Arena) + Running Case ON",
 "desc": "Exercises → PBL 3 + Running Case ON (if released). Take a 10-min ☕ break after ~50 min. Finish with 10 min of this subject's ecoreps Flashcards.",
-"start": "08:00",
-"end": "09:30",
-"min": 90,
-"date": "2026-12-31",
-"tz": "local"
-},
-{
-"id": "math-c17",
-"subj": "math",
-"kind": "study",
-"phase": "content",
-"title": "Math 9: Probability & statistics (3/3)",
-"desc": "Summary → 9: remaining distributions / statistics videos. Take a 10-min ☕ break after ~50 min. Finish with 10 min of this subject's ecoreps Flashcards.",
-"start": "09:45",
-"end": "11:00",
+"start": "18:45",
+"end": "20:00",
 "min": 75,
-"date": "2026-12-31",
+"date": "2026-12-30",
 "tz": "local"
 },
 {
@@ -1082,6 +1075,46 @@ window.PLAN = {
 "phase": "content",
 "title": "Micro Problem Set: Sessions 6–7",
 "desc": "Problem Set → Sessions 6 + 7. Solve first, then watch. Take a 10-min ☕ break after ~50 min. Finish with 10 min of this subject's ecoreps Flashcards.",
+"start": "20:15",
+"end": "21:30",
+"min": 75,
+"extraBlock": true,
+"date": "2026-12-30",
+"tz": "local"
+},
+{
+"id": "math-c17",
+"subj": "math",
+"kind": "study",
+"phase": "content",
+"title": "Math 9: Probability & statistics (3/3)",
+"desc": "Summary → 9: remaining distributions / statistics videos. Take a 10-min ☕ break after ~50 min. Finish with 10 min of this subject's ecoreps Flashcards.",
+"start": "08:00",
+"end": "09:30",
+"min": 90,
+"date": "2026-12-31",
+"tz": "local"
+},
+{
+"id": "pol-c05",
+"subj": "pol",
+"kind": "study",
+"phase": "content",
+"title": "PolSci 8 + Week 8 exercises",
+"desc": "Summary → 8 Strategic Thinking and Action. Then Self-Assessment + Practice Exercises → Week 8. Take a 10-min ☕ break after ~50 min. Finish with 10 min of this subject's ecoreps Flashcards.",
+"start": "09:45",
+"end": "11:00",
+"min": 75,
+"date": "2026-12-31",
+"tz": "local"
+},
+{
+"id": "ba-c10",
+"subj": "ba",
+"kind": "study",
+"phase": "content",
+"title": "BA EbT: Part SGMM",
+"desc": "Exams by Topic → Part SGMM. Answer first, then check. Mistakes → flashcards. Take a 10-min ☕ break after ~50 min. Finish with 10 min of this subject's ecoreps Flashcards.",
 "start": "17:00",
 "end": "18:30",
 "min": 90,
@@ -1115,40 +1148,14 @@ window.PLAN = {
 "tz": "local"
 },
 {
-"id": "pol-c05",
-"subj": "pol",
-"kind": "study",
-"phase": "content",
-"title": "PolSci 8 + Week 8 exercises",
-"desc": "Summary → 8 Strategic Thinking and Action. Then Self-Assessment + Practice Exercises → Week 8. Take a 10-min ☕ break after ~50 min. Finish with 10 min of this subject's ecoreps Flashcards.",
-"start": "08:00",
-"end": "09:30",
-"min": 90,
-"date": "2027-01-02",
-"tz": "local"
-},
-{
-"id": "ba-c10",
-"subj": "ba",
-"kind": "study",
-"phase": "content",
-"title": "BA EbT: Part SGMM",
-"desc": "Exams by Topic → Part SGMM. Answer first, then check. Mistakes → flashcards. Take a 10-min ☕ break after ~50 min. Finish with 10 min of this subject's ecoreps Flashcards.",
-"start": "09:45",
-"end": "11:00",
-"min": 75,
-"date": "2027-01-02",
-"tz": "local"
-},
-{
 "id": "acc-p02",
 "subj": "acc",
 "kind": "study",
 "phase": "pastpaper",
 "title": "Acc MOCK June 2026 (2/2) + correct",
 "desc": "Finish June 2026, then correct it fully. List every topic you lost points on. Take a 10-min ☕ break after ~50 min. Finish with 10 min of this subject's ecoreps Flashcards.",
-"start": "17:00",
-"end": "18:30",
+"start": "08:00",
+"end": "09:30",
 "min": 90,
 "date": "2027-01-02",
 "tz": "local"
@@ -1160,8 +1167,8 @@ window.PLAN = {
 "phase": "pastpaper",
 "title": "Law exam AS 2025 Main: write (timed)",
 "desc": "Exam conditions, marked statutes only. Don't look at solutions yet. Take a 10-min ☕ break after ~50 min. Finish with 10 min of this subject's ecoreps Flashcards.",
-"start": "18:45",
-"end": "20:00",
+"start": "09:45",
+"end": "11:00",
 "min": 75,
 "date": "2027-01-02",
 "tz": "local"
@@ -1173,10 +1180,10 @@ window.PLAN = {
 "phase": "content",
 "title": "Math EbT: Probability + Other stuff + formula sheet",
 "desc": "Exams by Topic → Probability (0h44) + Other stuff (0h31). Then Summary → 10 Formulas + 11 Revision Sheet: fill the gaps in your own formula sheet. Take a 10-min ☕ break after ~50 min. Finish with 10 min of this subject's ecoreps Flashcards.",
-"start": "08:00",
-"end": "09:30",
+"start": "17:00",
+"end": "18:30",
 "min": 90,
-"date": "2027-01-03",
+"date": "2027-01-02",
 "tz": "local"
 },
 {
@@ -1186,10 +1193,10 @@ window.PLAN = {
 "phase": "content",
 "title": "Micro Problem Set: Session 8 + weakest digression",
 "desc": "Problem Set → Session 8. Then redo the digression chapter you find hardest. Take a 10-min ☕ break after ~50 min. Finish with 10 min of this subject's ecoreps Flashcards.",
-"start": "09:45",
-"end": "11:00",
+"start": "18:45",
+"end": "20:00",
 "min": 75,
-"date": "2027-01-03",
+"date": "2027-01-02",
 "tz": "local"
 },
 {
@@ -1199,6 +1206,32 @@ window.PLAN = {
 "phase": "content",
 "title": "PolSci: one-pagers 1–8 from memory (mock prep)",
 "desc": "A one-page summary per chapter (1–8) from memory, check against ecoreps. Then all PolSci flashcards. (If the December mock is earlier, do this block before it.) Take a 10-min ☕ break after ~50 min. Finish with 10 min of this subject's ecoreps Flashcards.",
+"start": "08:00",
+"end": "09:30",
+"min": 90,
+"date": "2027-01-03",
+"tz": "local"
+},
+{
+"id": "ba-c11",
+"subj": "ba",
+"kind": "study",
+"phase": "content",
+"title": "BA EbT: Part Marketing",
+"desc": "Exams by Topic → Part Marketing. Answer first, then check. Take a 10-min ☕ break after ~50 min. Finish with 10 min of this subject's ecoreps Flashcards.",
+"start": "09:45",
+"end": "11:00",
+"min": 75,
+"date": "2027-01-03",
+"tz": "local"
+},
+{
+"id": "acc-p03",
+"subj": "acc",
+"kind": "study",
+"phase": "pastpaper",
+"title": "Acc exam March 2026 (timed) + correct",
+"desc": "Exams by Date → March 2026: as much as you can in 2h, then correct. Take a 10-min ☕ break after ~50 min. Finish with 10 min of this subject's ecoreps Flashcards.",
 "start": "17:00",
 "end": "18:30",
 "min": 90,
@@ -1219,40 +1252,14 @@ window.PLAN = {
 "tz": "local"
 },
 {
-"id": "ba-c11",
-"subj": "ba",
-"kind": "study",
-"phase": "content",
-"title": "BA EbT: Part Marketing",
-"desc": "Exams by Topic → Part Marketing. Answer first, then check. Take a 10-min ☕ break after ~50 min. Finish with 10 min of this subject's ecoreps Flashcards.",
-"start": "08:00",
-"end": "09:30",
-"min": 90,
-"date": "2027-01-04",
-"tz": "local"
-},
-{
-"id": "acc-p03",
-"subj": "acc",
-"kind": "study",
-"phase": "pastpaper",
-"title": "Acc exam March 2026 (timed) + correct",
-"desc": "Exams by Date → March 2026: as much as you can in 2h, then correct. Take a 10-min ☕ break after ~50 min. Finish with 10 min of this subject's ecoreps Flashcards.",
-"start": "09:45",
-"end": "11:00",
-"min": 75,
-"date": "2027-01-04",
-"tz": "local"
-},
-{
 "id": "law-p03",
 "subj": "law",
 "kind": "study",
 "phase": "pastpaper",
 "title": "Law exam AS 2025 Main: correct + AS 2025 Alt",
 "desc": "Correct AS 2025 Main with the videos; log mistakes. Then attempt AS 2025 Alternative. Take a 10-min ☕ break after ~50 min. Finish with 10 min of this subject's ecoreps Flashcards.",
-"start": "17:00",
-"end": "18:30",
+"start": "08:00",
+"end": "09:30",
 "min": 90,
 "date": "2027-01-04",
 "tz": "local"
@@ -1264,8 +1271,8 @@ window.PLAN = {
 "phase": "pastpaper",
 "title": "Math past exam #1 (most recent): write timed",
 "desc": "Exams by Date → most recent exam. Exam conditions, formula sheet only if allowed. Take a 10-min ☕ break after ~50 min. Finish with 10 min of this subject's ecoreps Flashcards.",
-"start": "18:45",
-"end": "20:00",
+"start": "09:45",
+"end": "11:00",
 "min": 75,
 "date": "2027-01-04",
 "tz": "local"
@@ -1277,10 +1284,10 @@ window.PLAN = {
 "phase": "pastpaper",
 "title": "Micro exam AS 2024: Part I + II (MC), timed",
 "desc": "Exams by Date → AS 2024 MC parts, timed, no notes. Check + log every wrong answer with the reason. Take a 10-min ☕ break after ~50 min. Finish with 10 min of this subject's ecoreps Flashcards.",
-"start": "08:00",
-"end": "09:30",
+"start": "17:00",
+"end": "18:30",
 "min": 90,
-"date": "2027-01-05",
+"date": "2027-01-04",
 "tz": "local"
 },
 {
@@ -1290,10 +1297,10 @@ window.PLAN = {
 "phase": "pastpaper",
 "title": "Acc MOCK January 2026 (1/2) — exam conditions",
 "desc": "Exams by Date → January 2026, first half under exam conditions. Note where you stopped. Take a 10-min ☕ break after ~50 min. Finish with 10 min of this subject's ecoreps Flashcards.",
-"start": "09:45",
-"end": "11:00",
+"start": "18:45",
+"end": "20:00",
 "min": 75,
-"date": "2027-01-05",
+"date": "2027-01-04",
 "tz": "local"
 },
 {
@@ -1303,8 +1310,8 @@ window.PLAN = {
 "phase": "pastpaper",
 "title": "Law exam AS 2024 Main: write (timed)",
 "desc": "Exam conditions. Take a 10-min ☕ break after ~50 min. Finish with 10 min of this subject's ecoreps Flashcards.",
-"start": "17:00",
-"end": "18:30",
+"start": "08:00",
+"end": "09:30",
 "min": 90,
 "date": "2027-01-05",
 "tz": "local"
@@ -1316,8 +1323,8 @@ window.PLAN = {
 "phase": "pastpaper",
 "title": "Math past exam #1: correct + log mistakes",
 "desc": "Correct with the solution videos. Every ✗ into the mistake list. Take a 10-min ☕ break after ~50 min. Finish with 10 min of this subject's ecoreps Flashcards.",
-"start": "18:45",
-"end": "20:00",
+"start": "09:45",
+"end": "11:00",
 "min": 75,
 "date": "2027-01-05",
 "tz": "local"
@@ -1329,10 +1336,10 @@ window.PLAN = {
 "phase": "pastpaper",
 "title": "Micro exam AS 2024: Part III + review",
 "desc": "Part III timed, then correct with the videos. Take a 10-min ☕ break after ~50 min. Finish with 10 min of this subject's ecoreps Flashcards.",
-"start": "08:00",
-"end": "09:30",
+"start": "17:00",
+"end": "18:30",
 "min": 90,
-"date": "2027-01-06",
+"date": "2027-01-05",
 "tz": "local"
 },
 {
@@ -1342,10 +1349,10 @@ window.PLAN = {
 "phase": "pastpaper",
 "title": "Acc MOCK January 2026 (2/2) + correct",
 "desc": "Finish + correct January 2026. Update your weak-topic list. Take a 10-min ☕ break after ~50 min. Finish with 10 min of this subject's ecoreps Flashcards.",
-"start": "09:45",
-"end": "11:00",
+"start": "18:45",
+"end": "20:00",
 "min": 75,
-"date": "2027-01-06",
+"date": "2027-01-05",
 "tz": "local"
 },
 {
@@ -1355,8 +1362,8 @@ window.PLAN = {
 "phase": "pastpaper",
 "title": "Law exam AS 2024 Main: correct",
 "desc": "Correct with the videos at 1.5x. Log mistakes + add missing statute tabs. Take a 10-min ☕ break after ~50 min. Finish with 10 min of this subject's ecoreps Flashcards.",
-"start": "17:00",
-"end": "18:30",
+"start": "08:00",
+"end": "09:30",
 "min": 90,
 "date": "2027-01-06",
 "tz": "local"
@@ -1368,6 +1375,32 @@ window.PLAN = {
 "phase": "pastpaper",
 "title": "Math past exam #2: write timed",
 "desc": "Exams by Date → next most recent exam, timed. Take a 10-min ☕ break after ~50 min. Finish with 10 min of this subject's ecoreps Flashcards.",
+"start": "09:45",
+"end": "11:00",
+"min": 75,
+"date": "2027-01-06",
+"tz": "local"
+},
+{
+"id": "micro-p03",
+"subj": "micro",
+"kind": "study",
+"phase": "pastpaper",
+"title": "Micro exam AS 2023: Part I + II (MC), timed",
+"desc": "MC parts timed. Check + log mistakes. Take a 10-min ☕ break after ~50 min. Finish with 10 min of this subject's ecoreps Flashcards.",
+"start": "17:00",
+"end": "18:30",
+"min": 90,
+"date": "2027-01-06",
+"tz": "local"
+},
+{
+"id": "acc-p06",
+"subj": "acc",
+"kind": "study",
+"phase": "pastpaper",
+"title": "Acc: weak topics round 1",
+"desc": "Re-do the Exams by Topic sections from your weak-topic list. Take a 10-min ☕ break after ~50 min. Finish with 10 min of this subject's ecoreps Flashcards.",
 "start": "18:45",
 "end": "20:00",
 "min": 75,
@@ -1387,50 +1420,14 @@ window.PLAN = {
 "date": "2027-01-07"
 },
 {
-"id": "micro-p03",
-"subj": "micro",
-"kind": "study",
-"phase": "pastpaper",
-"title": "Micro exam AS 2023: Part I + II (MC), timed",
-"desc": "MC parts timed. Check + log mistakes. Take a 10-min ☕ break after ~50 min. Finish with 10 min of this subject's ecoreps Flashcards.",
-"start": "08:30",
-"end": "10:15",
-"min": 105,
-"date": "2027-01-08"
-},
-{
-"id": "acc-p06",
-"subj": "acc",
-"kind": "study",
-"phase": "pastpaper",
-"title": "Acc: weak topics round 1",
-"desc": "Re-do the Exams by Topic sections from your weak-topic list. Take a 10-min ☕ break after ~50 min. Finish with 10 min of this subject's ecoreps Flashcards.",
-"start": "10:30",
-"end": "12:15",
-"min": 105,
-"date": "2027-01-08"
-},
-{
 "id": "math-p04",
 "subj": "math",
 "kind": "study",
 "phase": "pastpaper",
 "title": "Math past exam #2: correct",
 "desc": "Correct + log mistakes. Take a 10-min ☕ break after ~50 min. Finish with 10 min of this subject's ecoreps Flashcards.",
-"start": "13:15",
-"end": "15:00",
-"min": 105,
-"date": "2027-01-08"
-},
-{
-"id": "law-p06",
-"subj": "law",
-"kind": "study",
-"phase": "pastpaper",
-"title": "Law exam AS 2024 Alternative: write + correct",
-"desc": "Write it, then correct with videos at 1.5x. Take a 10-min ☕ break after ~50 min. Finish with 10 min of this subject's ecoreps Flashcards.",
-"start": "15:15",
-"end": "17:00",
+"start": "08:30",
+"end": "10:15",
 "min": 105,
 "date": "2027-01-08"
 },
@@ -1441,22 +1438,22 @@ window.PLAN = {
 "phase": "pastpaper",
 "title": "Micro exam AS 2023: Part III + review",
 "desc": "Part III timed, then correct. Take a 10-min ☕ break after ~50 min. Finish with 10 min of this subject's ecoreps Flashcards.",
-"start": "08:30",
-"end": "10:15",
-"min": 105,
-"date": "2027-01-09"
-},
-{
-"id": "math-p05",
-"subj": "math",
-"kind": "study",
-"phase": "pastpaper",
-"title": "Math past exam #3: write timed",
-"desc": "Exams by Date → next exam, timed. Take a 10-min ☕ break after ~50 min. Finish with 10 min of this subject's ecoreps Flashcards.",
 "start": "10:30",
 "end": "12:15",
 "min": 105,
-"date": "2027-01-09"
+"date": "2027-01-08"
+},
+{
+"id": "law-p06",
+"subj": "law",
+"kind": "study",
+"phase": "pastpaper",
+"title": "Law exam AS 2024 Alternative: write + correct",
+"desc": "Write it, then correct with videos at 1.5x. Take a 10-min ☕ break after ~50 min. Finish with 10 min of this subject's ecoreps Flashcards.",
+"start": "13:15",
+"end": "15:00",
+"min": 105,
+"date": "2027-01-08"
 },
 {
 "id": "acc-p07",
@@ -1465,20 +1462,20 @@ window.PLAN = {
 "phase": "pastpaper",
 "title": "Acc exam June 2025 (timed) + correct",
 "desc": "Exams by Date → June 2025, timed, then correct. Take a 10-min ☕ break after ~50 min. Finish with 10 min of this subject's ecoreps Flashcards.",
-"start": "13:15",
-"end": "15:00",
-"min": 105,
-"date": "2027-01-09"
-},
-{
-"id": "law-p07",
-"subj": "law",
-"kind": "study",
-"phase": "pastpaper",
-"title": "Law exam AS 2023 Main: write (timed)",
-"desc": "Exam conditions. Take a 10-min ☕ break after ~50 min. Finish with 10 min of this subject's ecoreps Flashcards.",
 "start": "15:15",
 "end": "17:00",
+"min": 105,
+"date": "2027-01-08"
+},
+{
+"id": "math-p05",
+"subj": "math",
+"kind": "study",
+"phase": "pastpaper",
+"title": "Math past exam #3: write timed",
+"desc": "Exams by Date → next exam, timed. Take a 10-min ☕ break after ~50 min. Finish with 10 min of this subject's ecoreps Flashcards.",
+"start": "08:30",
+"end": "10:15",
 "min": 105,
 "date": "2027-01-09"
 },
@@ -1489,10 +1486,34 @@ window.PLAN = {
 "phase": "pastpaper",
 "title": "Micro exam AS 2022 (full, timed)",
 "desc": "All parts, timed. Correct + log mistakes. Take a 10-min ☕ break after ~50 min. Finish with 10 min of this subject's ecoreps Flashcards.",
-"start": "08:30",
-"end": "10:15",
+"start": "10:30",
+"end": "12:15",
 "min": 105,
-"date": "2027-01-10"
+"date": "2027-01-09"
+},
+{
+"id": "law-p07",
+"subj": "law",
+"kind": "study",
+"phase": "pastpaper",
+"title": "Law exam AS 2023 Main: write (timed)",
+"desc": "Exam conditions. Take a 10-min ☕ break after ~50 min. Finish with 10 min of this subject's ecoreps Flashcards.",
+"start": "13:15",
+"end": "15:00",
+"min": 105,
+"date": "2027-01-09"
+},
+{
+"id": "ba-p01",
+"subj": "ba",
+"kind": "study",
+"phase": "pastpaper",
+"title": "BA exam AS 2024 (timed) + correct",
+"desc": "Exams by Date → AS 2024, timed, then correct. Take a 10-min ☕ break after ~50 min. Finish with 10 min of this subject's ecoreps Flashcards.",
+"start": "15:15",
+"end": "17:00",
+"min": 105,
+"date": "2027-01-09"
 },
 {
 "id": "math-p06",
@@ -1501,18 +1522,30 @@ window.PLAN = {
 "phase": "pastpaper",
 "title": "Math past exam #3: correct",
 "desc": "Correct + log mistakes. Take a 10-min ☕ break after ~50 min. Finish with 10 min of this subject's ecoreps Flashcards.",
+"start": "08:30",
+"end": "10:15",
+"min": 105,
+"date": "2027-01-10"
+},
+{
+"id": "micro-p06",
+"subj": "micro",
+"kind": "study",
+"phase": "pastpaper",
+"title": "Micro exam AS 2021 (full, timed)",
+"desc": "All parts, timed. Correct + log mistakes. Take a 10-min ☕ break after ~50 min. Finish with 10 min of this subject's ecoreps Flashcards.",
 "start": "10:30",
 "end": "12:15",
 "min": 105,
 "date": "2027-01-10"
 },
 {
-"id": "acc-p08",
-"subj": "acc",
+"id": "pol-p01",
+"subj": "pol",
 "kind": "study",
 "phase": "pastpaper",
-"title": "Acc: weak topics round 2 + mistake list",
-"desc": "Re-do every logged mistake from the mocks. Take a 10-min ☕ break after ~50 min. Finish with 10 min of this subject's ecoreps Flashcards.",
+"title": "PolSci past/mock exam #1 (timed) + correct",
+"desc": "Most recent PolSci exam (ecoreps Exams by Date or the course's mock). Timed, then correct. Take a 10-min ☕ break after ~50 min. Finish with 10 min of this subject's ecoreps Flashcards.",
 "start": "13:15",
 "end": "15:00",
 "min": 105,
@@ -1531,24 +1564,24 @@ window.PLAN = {
 "date": "2027-01-10"
 },
 {
-"id": "micro-p06",
-"subj": "micro",
+"id": "acc-p08",
+"subj": "acc",
 "kind": "study",
 "phase": "pastpaper",
-"title": "Micro exam AS 2021 (full, timed)",
-"desc": "All parts, timed. Correct + log mistakes. Take a 10-min ☕ break after ~50 min. Finish with 10 min of this subject's ecoreps Flashcards.",
+"title": "Acc: weak topics round 2 + mistake list",
+"desc": "Re-do every logged mistake from the mocks. Take a 10-min ☕ break after ~50 min. Finish with 10 min of this subject's ecoreps Flashcards.",
 "start": "08:30",
 "end": "10:15",
 "min": 105,
 "date": "2027-01-11"
 },
 {
-"id": "ba-p01",
+"id": "ba-p02",
 "subj": "ba",
 "kind": "study",
 "phase": "pastpaper",
-"title": "BA exam AS 2024 (timed) + correct",
-"desc": "Exams by Date → AS 2024, timed, then correct. Take a 10-min ☕ break after ~50 min. Finish with 10 min of this subject's ecoreps Flashcards.",
+"title": "BA exam AS 2023 (timed) + correct",
+"desc": "Exams by Date → AS 2023, timed, then correct. Take a 10-min ☕ break after ~50 min. Finish with 10 min of this subject's ecoreps Flashcards.",
 "start": "10:30",
 "end": "12:15",
 "min": 105,
@@ -1591,24 +1624,24 @@ window.PLAN = {
 "date": "2027-01-12"
 },
 {
-"id": "pol-p01",
+"id": "pol-p02",
 "subj": "pol",
 "kind": "study",
 "phase": "pastpaper",
-"title": "PolSci past/mock exam #1 (timed) + correct",
-"desc": "Most recent PolSci exam (ecoreps Exams by Date or the course's mock). Timed, then correct. Take a 10-min ☕ break after ~50 min. Finish with 10 min of this subject's ecoreps Flashcards.",
+"title": "PolSci past exam #2 (timed) + correct",
+"desc": "Next exam, timed, then correct. Take a 10-min ☕ break after ~50 min. Finish with 10 min of this subject's ecoreps Flashcards.",
 "start": "10:30",
 "end": "12:15",
 "min": 105,
 "date": "2027-01-12"
 },
 {
-"id": "ba-p02",
+"id": "ba-p03",
 "subj": "ba",
 "kind": "study",
 "phase": "pastpaper",
-"title": "BA exam AS 2023 (timed) + correct",
-"desc": "Exams by Date → AS 2023, timed, then correct. Take a 10-min ☕ break after ~50 min. Finish with 10 min of this subject's ecoreps Flashcards.",
+"title": "BA: readings one-pagers + all BA flashcards",
+"desc": "One page per reading from memory (key arguments), check, then all BA flashcards. Take a 10-min ☕ break after ~50 min. Finish with 10 min of this subject's ecoreps Flashcards.",
 "start": "13:15",
 "end": "15:00",
 "min": 105,
@@ -1663,12 +1696,12 @@ window.PLAN = {
 "date": "2027-01-13"
 },
 {
-"id": "pol-p02",
+"id": "pol-p03",
 "subj": "pol",
 "kind": "study",
 "phase": "pastpaper",
-"title": "PolSci past exam #2 (timed) + correct",
-"desc": "Next exam, timed, then correct. Take a 10-min ☕ break after ~50 min. Finish with 10 min of this subject's ecoreps Flashcards.",
+"title": "PolSci: one-pagers from memory + all flashcards",
+"desc": "Write a one-page summary per chapter from memory, check, then all PolSci Flashcards. Take a 10-min ☕ break after ~50 min. Finish with 10 min of this subject's ecoreps Flashcards.",
 "start": "15:15",
 "end": "17:00",
 "min": 105,
@@ -1687,12 +1720,12 @@ window.PLAN = {
 "date": "2027-01-14"
 },
 {
-"id": "ba-p03",
+"id": "ba-p04",
 "subj": "ba",
 "kind": "study",
 "phase": "pastpaper",
-"title": "BA: readings one-pagers + all BA flashcards",
-"desc": "One page per reading from memory (key arguments), check, then all BA flashcards. Take a 10-min ☕ break after ~50 min. Finish with 10 min of this subject's ecoreps Flashcards.",
+"title": "BA: mistake list + weakest chapter",
+"desc": "Redo the mistakes from both exams and re-read the weakest chapter. Take a 10-min ☕ break after ~50 min. Finish with 10 min of this subject's ecoreps Flashcards.",
 "start": "10:30",
 "end": "12:15",
 "min": 105,
@@ -2340,7 +2373,7 @@ window.PLAN = {
 "kind": "flash",
 "phase": null,
 "title": "🃏 Flashcard review (20 min)",
-"desc": "Spaced review of the last 3 days: Micro Digressions (always, 5 min) + Acc, Math, Law, BA flashcards (ecoreps + your own BA reading cards). Do it on the train, the plane or right after breakfast.",
+"desc": "Spaced review of the last 3 days: Micro Digressions (always, 5 min) + Acc, Math, Law, PolSci, BA flashcards (ecoreps + your own BA reading cards). Do it on the train, the plane or right after breakfast.",
 "start": "",
 "end": "",
 "min": 20,
@@ -2352,7 +2385,7 @@ window.PLAN = {
 "kind": "flash",
 "phase": null,
 "title": "🃏 Flashcard review (20 min)",
-"desc": "Spaced review of the last 3 days: Micro Digressions (always, 5 min) + Math, Acc, PolSci, BA, Law flashcards (ecoreps + your own BA reading cards). Do it on the train, the plane or right after breakfast.",
+"desc": "Spaced review of the last 3 days: Micro Digressions (always, 5 min) + Math, Acc, BA, Law, PolSci flashcards (ecoreps + your own BA reading cards). Do it on the train, the plane or right after breakfast.",
 "start": "",
 "end": "",
 "min": 20,
@@ -2364,7 +2397,7 @@ window.PLAN = {
 "kind": "flash",
 "phase": null,
 "title": "🃏 Flashcard review (20 min)",
-"desc": "Spaced review of the last 3 days: Micro Digressions (always, 5 min) + Law, Math, PolSci, Acc, BA flashcards (ecoreps + your own BA reading cards). Do it on the train, the plane or right after breakfast.",
+"desc": "Spaced review of the last 3 days: Micro Digressions (always, 5 min) + Law, Math, PolSci, BA, Acc flashcards (ecoreps + your own BA reading cards). Do it on the train, the plane or right after breakfast.",
 "start": "",
 "end": "",
 "min": 20,
@@ -2682,30 +2715,32 @@ window.PLAN = {
 "acc-c11",
 "math-c14",
 "law-c10",
-"micro-c09"
+"micro-c09",
+"pol-c09"
 ],
 "2026-12-29": [
 "de-2026-12-29",
 "fc-2026-12-29",
 "math-c15",
 "acc-c12",
-"pol-c09",
-"ba-c08"
+"ba-c08",
+"micro-c10"
 ],
 "2026-12-30": [
 "de-2026-12-30",
 "fc-2026-12-30",
 "law-c11",
 "math-c16",
-"micro-c10",
-"pol-c04"
+"pol-c04",
+"ba-c09",
+"micro-c11"
 ],
 "2026-12-31": [
 "de-2026-12-31",
 "fc-2026-12-31",
-"ba-c09",
 "math-c17",
-"micro-c11"
+"pol-c05",
+"ba-c10"
 ],
 "2027-01-01": [
 "de-2027-01-01",
@@ -2716,42 +2751,42 @@ window.PLAN = {
 "2027-01-02": [
 "de-2027-01-02",
 "fc-2027-01-02",
-"pol-c05",
-"ba-c10",
 "acc-p02",
-"law-p02"
+"law-p02",
+"math-c18",
+"micro-c12"
 ],
 "2027-01-03": [
 "de-2027-01-03",
 "fc-2027-01-03",
-"math-c18",
-"micro-c12",
 "pol-c06",
+"ba-c11",
+"acc-p03",
 "catchup-2027-01-03"
 ],
 "2027-01-04": [
 "de-2027-01-04",
 "fc-2027-01-04",
-"ba-c11",
-"acc-p03",
 "law-p03",
-"math-p01"
+"math-p01",
+"micro-p01",
+"acc-p04"
 ],
 "2027-01-05": [
 "de-2027-01-05",
 "fc-2027-01-05",
-"micro-p01",
-"acc-p04",
 "law-p04",
-"math-p02"
+"math-p02",
+"micro-p02",
+"acc-p05"
 ],
 "2027-01-06": [
 "de-2027-01-06",
 "fc-2027-01-06",
-"micro-p02",
-"acc-p05",
 "law-p05",
-"math-p03"
+"math-p03",
+"micro-p03",
+"acc-p06"
 ],
 "2027-01-07": [
 "travel-2027-01-07",
@@ -2761,32 +2796,32 @@ window.PLAN = {
 "2027-01-08": [
 "de-2027-01-08",
 "fc-2027-01-08",
-"micro-p03",
-"acc-p06",
 "math-p04",
-"law-p06"
+"micro-p04",
+"law-p06",
+"acc-p07"
 ],
 "2027-01-09": [
 "de-2027-01-09",
 "fc-2027-01-09",
-"micro-p04",
 "math-p05",
-"acc-p07",
-"law-p07"
+"micro-p05",
+"law-p07",
+"ba-p01"
 ],
 "2027-01-10": [
 "de-2027-01-10",
 "fc-2027-01-10",
-"micro-p05",
 "math-p06",
-"acc-p08",
+"micro-p06",
+"pol-p01",
 "catchup-2027-01-10"
 ],
 "2027-01-11": [
 "de-2027-01-11",
 "fc-2027-01-11",
-"micro-p06",
-"ba-p01",
+"acc-p08",
+"ba-p02",
 "law-p08",
 "math-p07"
 ],
@@ -2794,8 +2829,8 @@ window.PLAN = {
 "de-2027-01-12",
 "fc-2027-01-12",
 "micro-p07",
-"pol-p01",
-"ba-p02",
+"pol-p02",
+"ba-p03",
 "acc-p09"
 ],
 "2027-01-13": [
@@ -2804,13 +2839,13 @@ window.PLAN = {
 "law-p09",
 "math-p08",
 "micro-p08",
-"pol-p02"
+"pol-p03"
 ],
 "2027-01-14": [
 "de-2027-01-14",
 "fc-2027-01-14",
 "acc-p10",
-"ba-p03"
+"ba-p04"
 ],
 "2027-01-15": [
 "exam-acc"
@@ -2833,17 +2868,12 @@ window.PLAN = {
 "Math past exam #5: write timed",
 "Math past exam #5: correct",
 "Math: mistake list round 2 + formula sheet"
-],
-"pol": [
-"PolSci: one-pagers from memory + all flashcards"
-],
-"ba": [
-"BA: mistake list + weakest chapter"
 ]
 },
 "notes": [
 "Plan starts 10 Dec. Heavy full days 19–22 Dec, vacation ~23 Dec–7 Jan at 3h morning + 3h evening (local time), Christmas off.",
 "Past papers: Accounting + Law from 1 Jan, Math, Micro, BA, PolSci from 4 Jan (their exams are 18 Jan–20 Feb, so past papers continue after 15 Jan).",
+"Nothing is cut. To fit everything (incl. all BA + PolSci past papers) a few days have an extra evening block (marked ➕ extra block).",
 "Vacation dates are an estimate (23 Dec → 7 Jan). Tell Claude the real flights and the plan gets re-run."
 ]
 };

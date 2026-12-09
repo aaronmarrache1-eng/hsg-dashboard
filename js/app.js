@@ -8,7 +8,7 @@
 'use strict';
 const P = window.PLAN;
 const KEY = 'hsgTracker:v1';
-const DEFAULT = { done: {}, logs: [], moved: {}, closed: {}, usedCatch: {}, moveLog: [], lastReport: null, seenMoves: 0 };
+const DEFAULT = { done: {}, logs: [], moved: {}, closed: {}, usedCatch: {}, dropped: {}, moveLog: [], lastReport: null, seenMoves: 0 };
 let S;
 try { S = Object.assign(structuredClone(DEFAULT), JSON.parse(localStorage.getItem(KEY) || '{}')); } catch (e) { S = structuredClone(DEFAULT); }
 const save = () => localStorage.setItem(KEY, JSON.stringify(S));
@@ -43,6 +43,7 @@ function rebuild() {
     const m = S.moved[o.id];
     const t = { ...o, planned: o.date, ...(m ? { date: m.date, start: m.start, end: m.end, why: m.why } : {}) };
     if (o.kind === 'catchup' && S.usedCatch[o.id]) t.hidden = true;
+    if (o.extra || S.dropped[o.id]) { t.hidden = true; t.isExtra = true; }
     T[o.id] = t;
     if (!t.hidden) (DAYS[t.date] = DAYS[t.date] || []).push(t.id);
   });
@@ -74,7 +75,13 @@ function findSlot(task, notBefore) {
     const d = room.reduce((a, b) => (load(b) - BASECAP[b] < load(a) - BASECAP[a] ? b : a));
     return { date: d, ...placeOn(d, task) };
   }
-  // 3) no room before the deadline: first day after it with room (= late)
+  // 3) no room: never cut — add an extra block on the lightest day before the deadline (you decide how to fit it)
+  const extra = studyDays.filter(d => d <= deadline);
+  if (extra.length) {
+    const d = extra.reduce((a, b) => (load(b) - BASECAP[b] < load(a) - BASECAP[a] ? b : a));
+    return { date: d, ...placeOn(d, task), via: 'extra' };
+  }
+  // 4) still no room: first day after the deadline with room (= late)
   const late = studyDays.find(d => d > deadline && load(d) < BASECAP[d] + 1) || P.ppEnd;
   return { date: late, ...placeOn(late, task), late: true };
 }
@@ -86,7 +93,7 @@ function setPos(id, pos, why) {
 /* Missed tasks keep their subject's order: each takes the next slot of the same subject,
    the rest of that subject's queue shifts one slot later, and the blocks that fall off the end get a new slot. */
 const seq = id => key(ORIG[id]); // canonical order = original plan order
-const groupOf = t => Object.values(T).filter(x => x.subj === t.subj && x.phase === t.phase && COUNTED(x) && !isDone(x.id) && !P.pinned.includes(x.id));
+const groupOf = t => Object.values(T).filter(x => !x.hidden && x.subj === t.subj && x.phase === t.phase && COUNTED(x) && !isDone(x.id) && !P.pinned.includes(x.id));
 // Try to fit a missed block after its unfinished predecessors and before its next successor; nothing else moves.
 function insertBetween(task, start) {
   const g = groupOf(task).filter(x => x.id !== task.id && x.date >= start);
@@ -135,7 +142,7 @@ function reschedule(missedIds, fromDay) {
       let pos;
       if (i < slots.length) pos = slots[i];
       else { rebuild(); pos = findSlot(T[id], prev); }
-      setPos(id, pos, missed.includes(id) ? (pos.late ? 'late' : pos.via === 'Catch-up' ? 'catchup' : 'missed') : 'shift');
+      setPos(id, pos, missed.includes(id) ? (pos.late ? 'late' : pos.via === 'Catch-up' ? 'catchup' : pos.via === 'extra' ? 'extra' : 'missed') : (pos.via === 'extra' ? 'extra' : 'shift'));
       rebuild(); prev = T[id].date;
       if (before[id] !== T[id].date) moves.push({ id, from: before[id], to: T[id].date, late: !!pos.late, missed: missed.includes(id), on: today });
     });
@@ -159,7 +166,7 @@ function autoClose() {
 
 /* ---------------------------------------------------------------- status maths */
 function subjStatus(sid) {
-  const all = Object.values(T).filter(t => t.subj === sid && COUNTED(t));
+  const all = Object.values(T).filter(t => t.subj === sid && COUNTED(t) && !t.isExtra);
   const content = all.filter(t => t.phase === 'content');
   const pp = all.filter(t => t.phase === 'pastpaper');
   const dueBefore = all.filter(t => t.planned < today); // vs the ORIGINAL plan
@@ -191,7 +198,9 @@ function subjStatus(sid) {
   }
   const extraMin = S.logs.filter(l => l.subj === sid).reduce((a, l) => a + (+l.min || 0), 0);
   const nextUp = all.filter(t => !isDone(t.id)).sort((a, b) => key(a).localeCompare(key(b))).slice(0, 3);
-  return { all, content, pp, cDone, cLeft, dueBefore, doneAll, state, label, verdict, lastContent, ppStart, extraMin, nextUp,
+  const lastAll = all.map(t => t.date).sort().pop();
+  const extras = Object.values(T).filter(t => t.subj === sid && t.isExtra);
+  return { lastAll, extras, all, content, pp, cDone, cLeft, dueBefore, doneAll, state, label, verdict, lastContent, ppStart, extraMin, nextUp,
     lateP, ppDone: pp.filter(t => isDone(t.id)).length };
 }
 const overdueTasks = () => Object.values(T).filter(t => !t.hidden && t.date < today && COUNTED(t) && !isDone(t.id)).sort((a, b) => key(a).localeCompare(key(b)));
@@ -216,7 +225,9 @@ function taskHTML(t, showDate = false) {
   if (s) meta.push(`<span class="pill" style="background:${s.color}1f;color:${s.color}">${s.emoji} ${s.short}</span>`);
   if (t.phase === 'pastpaper') meta.push('<span class="pill bad">Past paper</span>');
   if (t.kind === 'class') meta.push('<span class="pill">Class</span>');
-  if (S.moved[t.id] && !d) meta.push(`<span class="pill ${t.why === 'late' ? 'bad' : 'blue'}">🔁 ${t.why === 'shift' ? 'shifted' : 'moved'} from ${fmt(t.planned, { day: 'numeric', month: 'short' })}</span>`);
+  if (t.isExtra) meta.push('<span class="pill blue">➕ Extra</span>');
+  if (t.extraBlock || t.why === 'extra') meta.push('<span class="pill warn">➕ extra block</span>');
+  if (S.moved[t.id] && !d && !t.isExtra) meta.push(`<span class="pill ${t.why === 'late' ? 'bad' : 'blue'}">🔁 ${t.why === 'shift' ? 'shifted' : 'moved'} from ${fmt(t.planned, { day: 'numeric', month: 'short' })}</span>`);
   if (d && d.on !== t.date) meta.push(`<span class="pill ${d.part ? 'warn' : 'ok'}">${d.part ? 'partly' : 'done'} ${fmt(d.on, { day: 'numeric', month: 'short' })}</span>`);
   else if (d && d.part) meta.push('<span class="pill warn">partly</span>');
   return `<div class="${cls}" style="border-left-color:${s ? s.color : '#c5cfcd'}">
@@ -230,9 +241,9 @@ function bindTasks(root = document) {
 function openTask(id) {
   const t = T[id], d = S.done[id], s = SUB[t.subj];
   sheet(`<div class="row"><span class="pill" style="${s ? `background:${s.color}1f;color:${s.color}` : ''}">${s ? s.emoji + ' ' + s.name : 'General'}</span>
-      <span class="small">${fmt(t.date, { weekday: 'long', day: 'numeric', month: 'long' })}${t.start ? ` · ${t.start}–${t.end}` : ''}</span></div>
+      <span class="small">${t.isExtra ? '➕ Extra — whenever you find time' : fmt(t.date, { weekday: 'long', day: 'numeric', month: 'long' }) + (t.start ? ` · ${t.start}–${t.end}` : '')}</span></div>
     <h2 style="margin-top:10px">${esc(t.title)}</h2>
-    ${S.moved[id] ? `<p class="small">🔁 Originally planned for ${fmt(t.planned, { weekday: 'long', day: 'numeric', month: 'long' })}.</p>` : ''}
+    ${S.moved[id] && !t.isExtra ? `<p class="small">🔁 Originally planned for ${fmt(t.planned, { weekday: 'long', day: 'numeric', month: 'long' })}.</p>` : ''}
     <p style="white-space:pre-line">${esc(t.desc || '')}</p>
     ${d ? `<p class="small">${d.part ? 'Marked partly done' : 'Ticked'} on ${fmt(d.on)}${d.note ? ` — “${esc(d.note)}”` : ''}</p>` : ''}
     ${['note', 'exam'].includes(t.kind) ? '' : `
@@ -254,9 +265,11 @@ function closeSheet() { $('#sheet').classList.add('hidden'); }
 
 /* ---------------------------------------------------------------- "That's all for today" */
 function movesHTML(moves) {
+  const cuts = moves.filter(x => x.cut);
   const m = moves.filter(x => x.missed);
-  const sh = moves.filter(x => !x.missed);
+  const sh = moves.filter(x => !x.missed && !x.cut);
   return `${m.map(x => `<div class="mv"><b>${esc(T[x.id].title)}</b><br><span class="small">${fmt(x.from)} → <b>${fmt(x.to)}</b>${T[x.id].start ? ' ' + T[x.id].start : ''}${x.late ? ' ⚠️ after its deadline' : ''}${S.usedCatch && Object.values(S.usedCatch).includes(x.id) && T[x.id].why === 'catchup' ? ' (in the Catch-up block)' : ''}</span></div>`).join('')}
+    ${cuts.map(x => `<p class="small" style="margin-top:8px">➕ No room left before the deadline, so the practice block <b>${esc(ORIG[x.id].title)}</b> moved to your Extras list (do it when you find time) to make space for ${esc(ORIG[x.for].title)}.</p>`).join('')}
     ${sh.length ? `<p class="small" style="margin-top:8px">To keep the order, ${sh.length} later block${sh.length > 1 ? 's' : ''} of the same subject${sh.length > 1 ? ' each moved' : ' moved'} one slot back.</p>` : ''}`;
 }
 function openEndDay(d = today) {
@@ -322,7 +335,7 @@ function vToday() {
   const ppN = Object.values(P.ppStart).filter(d => viewDay >= d).length;
   const phase = ppN === 0 ? 'Content phase' : ppN === P.subjects.length ? 'Past papers only' : 'Past papers start';
   const od = viewDay === today ? overdueTasks() : [];
-  const fresh = S.moveLog.slice(S.seenMoves).filter(x => x.missed);
+  const fresh = S.moveLog.slice(S.seenMoves).filter(x => x.missed || x.cut);
   const closed = S.closed[viewDay];
   return `<div class="hero">
     <div class="daynav"><button id="prevD">‹</button>
@@ -338,16 +351,30 @@ function vToday() {
   ${od.length ? `<div class="card" style="border-left:5px solid var(--bad)"><b>⏰ Overdue (${od.length})</b>
      <div class="tasks" style="margin-top:10px">${od.slice(0, 6).map(t => taskHTML(t, true)).join('')}</div></div>` : ''}
   <div class="tasks">${list.map(t => taskHTML(t)).join('') || (viewDay < P.start ? `<div class="card">Your plan starts <b>${fmt(P.start, { weekday: 'long', day: 'numeric', month: 'long' })}</b>. Tap › to see it.</div>` : '<p class="sub">No tasks this day.</p>')}</div>
+  ${viewDay === today ? (() => { const ex = Object.values(T).filter(t => t.isExtra && (!isDone(t.id) || S.done[t.id].on === today)); return ex.length ? `<div class="card" style="border-left:5px solid var(--blue);margin-top:14px"><b>➕ Extra — whenever you find time (${ex.filter(t => !isDone(t.id)).length})</b><p class="small">Not scheduled on a day. Do one when you have a free hour or finish early. Tick it when done.</p><div class="tasks">${ex.map(t => taskHTML(t)).join('')}</div></div>` : ''; })() : ''}
   ${viewDay === today && !closed && tick.length ? '<button class="btn ok wide" style="margin-top:14px" id="endBtn">✅ That\'s all for today</button>' : ''}
   ${viewDay === today && closed ? '<button class="btn ghost wide" style="margin-top:14px" id="endBtn">✅ Day closed — review again</button>' : ''}
   <button class="btn ghost wide" style="margin-top:10px" id="logBtn">📝 I did something else / extra</button>
   <p class="small" style="text-align:center;margin-top:10px">Tap a task for the exact ecoreps instructions. Anything you don't tick is rescheduled when you close the day, or automatically the next morning.</p>`;
 }
 
+function progBar(done, total, expected, color, big = false) {
+  const pct = total ? Math.round(done / total * 100) : 0, ex = total ? Math.round(expected / total * 100) : 0;
+  const diff = done - expected;
+  const tag = diff < 0 ? `<b style="color:var(--bad)">${-diff} block${diff === -1 ? '' : 's'} behind</b>` : diff > 0 ? `<b style="color:var(--blue)">${diff} ahead</b>` : '<b style="color:var(--ok)">right on plan</b>';
+  return `<div class="pbar${big ? ' big' : ''}"><div class="pfill" style="width:${pct}%;background:${color}"></div><div class="pexp" style="left:${ex}%"><span style="${ex < 15 ? 'left:0;transform:none' : ex > 85 ? 'left:auto;right:0;transform:none' : ''}">today's target</span></div></div>
+    <div class="plab"><span>You: <b>${pct}%</b> (${done}/${total} blocks)</span><span>Target today: ${ex}% · ${tag}</span></div>`;
+}
 function vSubjects() {
   const st = P.subjects.map(s => [s, subjStatus(s.id)]);
   const c = k => st.filter(([, x]) => x.state === k).length;
   return `<h1>Are you on track?</h1><p class="sub">Blocks done vs. the original plan up to yesterday. Content first, then past papers only: Accounting + Law from 1 Jan, the rest from 4 Jan. Accounting exam 15 Jan.</p>
+  ${(() => {
+    const all = st.flatMap(([, x]) => x.all), done = all.filter(t => isDone(t.id)).length, exp = st.reduce((n, [, x]) => n + x.dueBefore.length, 0);
+    const lastC = st.map(([, x]) => x.lastContent).sort().pop(), lastA = st.map(([, x]) => x.lastAll).sort().pop();
+    return `<div class="card"><b>Everything until 15 Jan</b>${progBar(done, all.length, exp, 'var(--ink)', true)}
+      <div class="kv"><b>All content done</b><span>${fmt(lastC, { weekday: 'short', day: 'numeric', month: 'long' })}</span><b>Everything done</b><span>${fmt(lastA, { weekday: 'short', day: 'numeric', month: 'long' })} (Accounting exam ${fmt(P.examDay, { day: 'numeric', month: 'short' })})</span></div></div>`;
+  })()}
   <div class="sumgrid"><div><b style="color:var(--blue)">${c('blue')}</b>ahead</div><div><b style="color:var(--ok)">${c('ok')}</b>on track</div><div><b style="color:var(--bad)">${c('bad')}</b>behind</div></div>
   ${st.map(([s, x]) => {
     const cp = x.content.length ? x.cDone.length / x.content.length : 1, pp = x.pp.length ? x.ppDone / x.pp.length : 0;
@@ -359,11 +386,12 @@ function vSubjects() {
         <b>Past papers</b><span>${x.ppDone}/${x.pp.length} blocks · from ${fmt(x.ppStart)}</span>
         <b>Planned to date</b><span>${x.dueBefore.length} blocks due before today, ${x.doneAll.length} done</span>
         ${(P.afterExam[s.id] || []).length ? `<b>After 15 Jan</b><span>${P.afterExam[s.id].length} more past-paper blocks until your exam</span>` : ''}
+        ${x.extras.length ? `<b>➕ Extras</b><span>${x.extras.filter(t => isDone(t.id)).length}/${x.extras.length} done (whenever you find time)</span>` : ''}
         ${x.extraMin ? `<b>Extra logged</b><span>${hm(x.extraMin)}</span>` : ''}
         <b>Priority</b><span>${s.priority}</span>
       </div>
-      <div class="bar" style="margin-top:10px"><i style="width:${cp * 60}%;background:${s.color};opacity:.55"></i><i style="width:${pp * 40}%;background:${s.color}"></i></div>
-      <div class="small" style="display:flex;justify-content:space-between"><span>content</span><span>past papers →</span></div>
+      ${progBar(x.doneAll.length, x.all.length, x.dueBefore.length, s.color)}
+      <div class="finish"><div><span class="small">Content finished</span><b>${fmt(x.lastContent)}</b></div><div><span class="small">Past papers from</span><b>${fmt(x.ppStart)}</b></div><div><span class="small">All planned work</span><b>${fmt(x.lastAll)}</b></div></div>
       <div class="verdict ${x.verdict.s}">${x.verdict.txt}</div>
       ${x.nextUp.length ? `<div class="small" style="margin-top:8px"><b>Next:</b> ${x.nextUp.map(t => `${fmt(t.date, { day: 'numeric', month: 'short' })} ${esc(t.title)}`).join(' · ')}</div>` : ''}
     </div>`;
@@ -425,6 +453,9 @@ function report() {
   lines.push('', `RESCHEDULED BY THE DASHBOARD (${mv.length}) — please move these in Google Calendar:`);
   mv.forEach(t => lines.push(`- ${t.title}: ${fmt(t.planned)} ${ORIG[t.id].start} → ${fmt(t.date)} ${t.start || '(no fixed time)'}${t.tz ? ' (vacation, local time)' : ''}`));
   if (!mv.length) lines.push('- none');
+  const ex = Object.values(T).filter(t => t.isExtra);
+  if (ex.length) lines.push('', `EXTRAS LIST (${ex.filter(t => !isDone(t.id)).length} open):`);
+  if (ex.length) ex.forEach(t => lines.push(`- ${isDone(t.id) ? '✓' : '☐'} ${t.title}${S.dropped[t.id] ? ' (moved here by the dashboard)' : ''}`));
   lines.push('', 'STATUS:');
   P.subjects.forEach(s => { const x = subjStatus(s.id); lines.push(`- ${s.short}: ${x.label}; content ${x.cDone.length}/${x.content.length}, past papers ${x.ppDone}/${x.pp.length}. ${x.verdict.txt.replace(/^[^ ]+ /, '')}`); });
   lines.push('', 'Please update the plan (dashboard + Google Calendar) to match.');

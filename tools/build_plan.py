@@ -178,6 +178,12 @@ PP["ba"] = [
 SUBJECTS.append({"id": "ba", "name": "Business Administration", "short": "BA", "color": "#0f8a9d", "emoji": "💼",
                  "priority": "high", "before": "Week of 30 Nov: recording, case study, reading, assignment"})
 QUEUE = {"math": MATH, "micro": MICRO, "law": LAW, "acc": ACC, "pol": POL, "ba": BA}
+# User 9 Dec: never cut BA or PolSci; if something has to go, cut Math/Micro Exams-by-Topic practice first.
+OPTIONAL_IDS = []  # user 9 Dec: never cut, just add more work (extra evening blocks below)
+OPTIONAL = [x for q in QUEUE.values() for x in q if x[0] in OPTIONAL_IDS]
+for k in QUEUE:
+    QUEUE[k] = [x for x in QUEUE[k] if x[0] not in OPTIONAL_IDS]
+CUTTABLE = {"math-c08", "math-c09", "math-c11", "math-c13", "micro-c02"}  # in-app: may be cut if a block has no room
 
 # ------------------------------------------------------------------ slot templates
 FULL = [("08:30", "10:15"), ("10:30", "12:15"), ("13:00", "14:45"), ("15:00", "16:45"), ("17:00", "18:00")]
@@ -218,6 +224,7 @@ OFF_DAYS = {D(2026, 12, 25): "🎄 Christmas — day off"}
 TRIP_DAYS = {D(2026, 12, 12), D(2026, 12, 13)}
 VACATION_DAYS = set()
 SLOTS = {}
+EXTRA_EVENING = {D(2026, 12, 28), D(2026, 12, 30)}  # ➕ extra blocks so nothing is cut
 d0 = D(2026, 12, 19)
 while d0 <= D(2027, 1, 14):
     if d0 in TRAVEL or d0 in OFF_DAYS:
@@ -230,6 +237,8 @@ while d0 <= D(2027, 1, 14):
             SLOTS[d0] = (MORNING, [])
         elif d0 == D(2026, 12, 31):
             SLOTS[d0] = (VACATION[:3], [])
+        elif d0 in EXTRA_EVENING:
+            SLOTS[d0] = (VACATION + [("20:15", "21:30")], [])
         else:
             SLOTS[d0] = (VACATION, [3] if d0.weekday() == 6 else [])
     elif d0 == D(2027, 1, 14):
@@ -245,7 +254,7 @@ PP_START = {"acc": D(2027, 1, 1), "law": D(2027, 1, 1), "math": D(2027, 1, 4), "
 CONTENT_DEADLINE = {s: PP_START[s] - timedelta(days=1) for s in PP_START}
 CONTENT_DEADLINE["acc"] = D(2026, 12, 30)
 WEIGHT = {"acc": 1.3, "law": 1.25, "math": 1.0, "micro": 1.0, "ba": 0.85, "pol": 0.9}
-PP_QUOTA = {"acc": 9, "law": 9, "math": 8, "micro": 8, "ba": 3, "pol": 2}  # blocks before 15 Jan (acc-p10 fixed on 14 Jan)
+PP_QUOTA = {"acc": 9, "law": 9, "math": 8, "micro": 8, "ba": 4, "pol": 3}  # blocks before 15 Jan (acc-p10 fixed on 14 Jan)
 
 def mins(a, b):
     h1, m1 = map(int, a.split(":")); h2, m2 = map(int, b.split(":"))
@@ -268,7 +277,8 @@ def add(day, task):
 def place(day, a, b, subj, item, phase):
     tid, title, desc = item
     add(day, {"id": tid, "subj": subj, "kind": "study", "phase": phase, "title": title,
-              "desc": desc + " " + BREAKS + " " + FLASH, "start": a, "end": b, "min": mins(a, b)})
+              "desc": desc + " " + BREAKS + " " + FLASH, "start": a, "end": b, "min": mins(a, b),
+              **({"cut": True} if tid in CUTTABLE else {}), **({"extraBlock": True} if a == "20:15" else {})})
 
 def catchup(day, a, b):
     add(day, {"id": f"catchup-{day}", "subj": None, "kind": "catchup", "phase": None, "title": "Catch-up + weekly review",
@@ -386,13 +396,16 @@ order = {t["id"]: t for t in tasks}
 for d_, ids in days.items():
     ids.sort(key=lambda i: (order[i]["start"] != "", order[i]["start"]))
 
+for tid, title, desc in OPTIONAL:  # extras: not on a day, shown in the Extras list
+    tasks.append({"id": tid, "subj": tid.split("-")[0], "kind": "study", "phase": "content", "title": title,
+                  "desc": desc + " " + BREAKS + " " + FLASH, "start": "", "end": "", "min": 90, "date": "", "extra": True})
 left = {k: [x[0] for x in v] for k, v in cq.items() if v}
 assert not left, f"content not scheduled: {left}"
 pleft = {k: [x[1] for x in v] for k, v in pq.items() if v}
-last_content = {s: max(t["date"] for t in tasks if t["subj"] == s and t["phase"] == "content") for s in QUEUE}
+last_content = {s: max(t["date"] for t in tasks if t["subj"] == s and t["phase"] == "content" and t["date"]) for s in QUEUE}
 
 plan = {
-    "version": "2026-12-09.4",
+    "version": "2026-12-09.5",
     "start": str(START), "ppStart": {s: str(v) for s, v in PP_START.items()}, "examDay": str(EXAM),
     "contentDeadline": {s: str(v) for s, v in CONTENT_DEADLINE.items()}, "ppEnd": "2027-01-14", "pinned": ["acc-p10"],
     "subjects": SUBJECTS,
@@ -401,6 +414,7 @@ plan = {
     "notes": [
         "Plan starts 10 Dec. Heavy full days 19–22 Dec, vacation ~23 Dec–7 Jan at 3h morning + 3h evening (local time), Christmas off.",
         "Past papers: Accounting + Law from 1 Jan, Math, Micro, BA, PolSci from 4 Jan (their exams are 18 Jan–20 Feb, so past papers continue after 15 Jan).",
+        "Nothing is cut. To fit everything (incl. all BA + PolSci past papers) a few days have an extra evening block (marked ➕ extra block).",
         "Vacation dates are an estimate (23 Dec → 7 Jan). Tell Claude the real flights and the plan gets re-run.",
     ],
 }
