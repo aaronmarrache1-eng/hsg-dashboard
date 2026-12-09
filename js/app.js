@@ -337,7 +337,7 @@ function vToday() {
      <p class="small">Unticked blocks from days you didn't finish were moved automatically:</p>${movesHTML(S.moveLog.slice(S.seenMoves))}</div>` : ''}
   ${od.length ? `<div class="card" style="border-left:5px solid var(--bad)"><b>⏰ Overdue (${od.length})</b>
      <div class="tasks" style="margin-top:10px">${od.slice(0, 6).map(t => taskHTML(t, true)).join('')}</div></div>` : ''}
-  <div class="tasks">${list.map(t => taskHTML(t)).join('') || '<p class="sub">No tasks this day.</p>'}</div>
+  <div class="tasks">${list.map(t => taskHTML(t)).join('') || (viewDay < P.start ? `<div class="card">Your plan starts <b>${fmt(P.start, { weekday: 'long', day: 'numeric', month: 'long' })}</b>. Tap › to see it.</div>` : '<p class="sub">No tasks this day.</p>')}</div>
   ${viewDay === today && !closed && tick.length ? '<button class="btn ok wide" style="margin-top:14px" id="endBtn">✅ That\'s all for today</button>' : ''}
   ${viewDay === today && closed ? '<button class="btn ghost wide" style="margin-top:14px" id="endBtn">✅ Day closed — review again</button>' : ''}
   <button class="btn ghost wide" style="margin-top:10px" id="logBtn">📝 I did something else / extra</button>
