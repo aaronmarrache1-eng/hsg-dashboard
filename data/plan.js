@@ -1,5 +1,6 @@
 window.PLAN = {
-"version": "2026-12-09.5",
+"version": "2026-12-15.1",
+"replannedOn": "2026-12-15",
 "start": "2026-12-10",
 "ppStart": {
 "acc": "2027-01-01",
@@ -165,30 +166,6 @@ window.PLAN = {
 "date": "2026-12-11"
 },
 {
-"id": "law-c03",
-"subj": "law",
-"kind": "study",
-"phase": "content",
-"title": "Law EbT: Conclusion of a Contract + GTC",
-"desc": "Start with 15 min on the Frameworks tab (contract-claim scheme). Then Exams by Topic → Conclusion of a Contract + General Terms and Conditions: solve each case with the scheme + statute first, then check. Every rule you missed → flashcard. Take a 10-min ☕ break after ~50 min. Finish with 10 min of this subject's ecoreps Flashcards.",
-"start": "15:45",
-"end": "17:30",
-"min": 105,
-"date": "2026-12-11"
-},
-{
-"id": "pol-c03",
-"subj": "pol",
-"kind": "study",
-"phase": "content",
-"title": "PolSci 3: Ideology + Week 3 exercises",
-"desc": "Summary → 3 Ideology (0h53). Then Self-Assessment Questions + Practice Exercises → Week 3. Answer in writing first. Take a 10-min ☕ break after ~50 min. Finish with 10 min of this subject's ecoreps Flashcards.",
-"start": "17:30",
-"end": "18:30",
-"min": 60,
-"date": "2026-12-11"
-},
-{
 "id": "trip-2026-12-12",
 "subj": null,
 "kind": "note",
@@ -321,6 +298,18 @@ window.PLAN = {
 "date": "2026-12-15"
 },
 {
+"id": "pol-c03",
+"subj": "pol",
+"kind": "study",
+"phase": "content",
+"title": "PolSci 3: Ideology + Week 3 exercises",
+"desc": "Summary → 3 Ideology (0h53). Then Self-Assessment Questions + Practice Exercises → Week 3. Answer in writing first. Take a 10-min ☕ break after ~50 min. Finish with 10 min of this subject's ecoreps Flashcards.",
+"start": "07:30",
+"end": "09:15",
+"min": 105,
+"date": "2026-12-16"
+},
+{
 "id": "class-2026-12-16-0930",
 "subj": "ba",
 "kind": "class",
@@ -380,6 +369,18 @@ window.PLAN = {
 "end": "19:45",
 "min": 60,
 "date": "2026-12-16"
+},
+{
+"id": "law-c03",
+"subj": "law",
+"kind": "study",
+"phase": "content",
+"title": "Law EbT: Conclusion of a Contract + GTC",
+"desc": "Start with 15 min on the Frameworks tab (contract-claim scheme). Then Exams by Topic → Conclusion of a Contract + General Terms and Conditions: solve each case with the scheme + statute first, then check. Every rule you missed → flashcard. Take a 10-min ☕ break after ~50 min. Finish with 10 min of this subject's ecoreps Flashcards.",
+"start": "07:30",
+"end": "09:15",
+"min": 105,
+"date": "2026-12-17"
 },
 {
 "id": "class-2026-12-17-1000",
@@ -2205,7 +2206,7 @@ window.PLAN = {
 "kind": "flash",
 "phase": null,
 "title": "🃏 Flashcard review (20 min)",
-"desc": "Spaced review of the last 3 days: Micro Digressions (always, 5 min) + Law, PolSci flashcards (ecoreps + your own BA reading cards). Do it on the train, the plane or right after breakfast.",
+"desc": "Spaced review of the last 3 days: Micro Digressions (always, 5 min) flashcards (ecoreps + your own BA reading cards). Do it on the train, the plane or right after breakfast.",
 "start": "",
 "end": "",
 "min": 20,
@@ -2241,7 +2242,7 @@ window.PLAN = {
 "kind": "flash",
 "phase": null,
 "title": "🃏 Flashcard review (20 min)",
-"desc": "Spaced review of the last 3 days: Micro Digressions (always, 5 min) + Math, PolSci, Acc, BA, Law flashcards (ecoreps + your own BA reading cards). Do it on the train, the plane or right after breakfast.",
+"desc": "Spaced review of the last 3 days: Micro Digressions (always, 5 min) + PolSci, Math, Acc, BA, Law flashcards (ecoreps + your own BA reading cards). Do it on the train, the plane or right after breakfast.",
 "start": "",
 "end": "",
 "min": 20,
@@ -2253,7 +2254,7 @@ window.PLAN = {
 "kind": "flash",
 "phase": null,
 "title": "🃏 Flashcard review (20 min)",
-"desc": "Spaced review of the last 3 days: Micro Digressions (always, 5 min) + Law, Math, PolSci, Acc, BA flashcards (ecoreps + your own BA reading cards). Do it on the train, the plane or right after breakfast.",
+"desc": "Spaced review of the last 3 days: Micro Digressions (always, 5 min) + Law, PolSci, Math, Acc, BA flashcards (ecoreps + your own BA reading cards). Do it on the train, the plane or right after breakfast.",
 "start": "",
 "end": "",
 "min": 20,
@@ -2586,9 +2587,7 @@ window.PLAN = {
 "fc-2026-12-11",
 "class-2026-12-11-0815",
 "class-2026-12-11-1015",
-"class-2026-12-11-1215",
-"law-c03",
-"pol-c03"
+"class-2026-12-11-1215"
 ],
 "2026-12-12": [
 "trip-2026-12-12",
@@ -2618,6 +2617,7 @@ window.PLAN = {
 "2026-12-16": [
 "de-2026-12-16",
 "fc-2026-12-16",
+"pol-c03",
 "class-2026-12-16-0930",
 "math-c08",
 "pol-c01",
@@ -2627,6 +2627,7 @@ window.PLAN = {
 "2026-12-17": [
 "de-2026-12-17",
 "fc-2026-12-17",
+"law-c03",
 "class-2026-12-17-1000",
 "class-2026-12-17-1415",
 "class-2026-12-17-1615",
@@ -2871,6 +2872,7 @@ window.PLAN = {
 ]
 },
 "notes": [
+"Replanned 15 Dec: Fri 11 afternoon missed (Law EbT Conclusion + GTC -> Thu 17 07:30, PolSci 3 -> Wed 16 07:30). Gym stopped, so Mon–Thu mornings are free from 07:30.",
 "Plan starts 10 Dec. Heavy full days 19–22 Dec, vacation ~23 Dec–7 Jan at 3h morning + 3h evening (local time), Christmas off.",
 "Past papers: Accounting + Law from 1 Jan, Math, Micro, BA, PolSci from 4 Jan (their exams are 18 Jan–20 Feb, so past papers continue after 15 Jan).",
 "Nothing is cut. To fit everything (incl. all BA + PolSci past papers) a few days have an extra evening block (marked ➕ extra block).",

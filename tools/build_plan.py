@@ -200,7 +200,8 @@ PLAN = {
                       ("18:45", "19:45", "micro", "c")],
     D(2026, 12, 11): [("08:15", "10:00", "law", "class:Law exercises (class)"), ("10:15", "12:00", "ba", "class:BA exercises (class)"),
                       ("12:15", "14:00", "micro", "class:Micro exercises (class)"),
-                      ("15:45", "17:30", "law", "c"), ("17:30", "18:30", "pol", "c")],
+                      # 15:45 Law EbT + 17:30 PolSci 3 missed (user, 15 Dec) -> Thu 17 / Wed 16 mornings (gym stopped)
+                      ],
     D(2026, 12, 12): [("", "", None, "trip")],
     D(2026, 12, 13): [("", "", None, "trip")],
     D(2026, 12, 14): [("08:15", "10:00", "law", "class:Law exercises (online)"), ("12:45", "14:30", "law", "c"),
@@ -208,10 +209,12 @@ PLAN = {
                       ("18:15", "21:00", "acc", "class:Accounting lecture")],
     D(2026, 12, 15): [("10:15", "12:00", "math", "class:Math lecture"), ("12:45", "14:15", "math", "class:Math: rework today's lecture"),
                       ("15:30", "18:00", "micro", "c"), ("18:45", "19:45", "ba", "c")],
-    D(2026, 12, 16): [("09:30", "11:15", "ba", "class:BA: this week's lecture recording (+ flashcards for new terms)"),
+    D(2026, 12, 16): [("07:30", "09:15", "pol", "id:pol-c03"),  # gym stopped 15 Dec; missed Fri 11
+                      ("09:30", "11:15", "ba", "class:BA: this week's lecture recording (+ flashcards for new terms)"),
                       ("12:45", "14:30", "math", "c"), ("14:45", "16:00", "pol", "c"),
                       ("16:15", "18:00", "pol", "class:PolSci lecture (if it takes place)"), ("18:45", "19:45", "acc", "c")],
-    D(2026, 12, 17): [("10:00", "12:00", "math", "class:Math exercise sheet (prep for 14:15 class)"),
+    D(2026, 12, 17): [("07:30", "09:15", "law", "id:law-c03"),  # gym stopped 15 Dec; missed Fri 11
+                      ("10:00", "12:00", "math", "class:Math exercise sheet (prep for 14:15 class)"),
                       ("14:15", "16:00", "math", "class:Math exercises (class)"),
                       ("16:15", "18:00", "micro", "class:Micro lecture (Group 2)"), ("18:45", "19:45", "law", "c")],
     D(2026, 12, 18): [("08:15", "10:00", "micro", "class:Micro exercises (class)"), ("10:15", "12:00", "ba", "class:BA exercises (class)"),
@@ -261,6 +264,12 @@ def mins(a, b):
     return (h2 * 60 + m2) - (h1 * 60 + m1)
 
 cq = {k: list(v) for k, v in QUEUE.items()}
+# blocks pinned to a given slot ("id:<task id>") are taken out of the auto-fill queue first
+PINNED = {k[3:]: None for slots in PLAN.values() for (_, _, _, k) in slots if k.startswith("id:")}
+for s_ in cq:
+    for x in list(cq[s_]):
+        if x[0] in PINNED:
+            PINNED[x[0]] = x; cq[s_].remove(x)
 pq = {k: list(v) for k, v in PP.items()}
 acc_final = [x for x in pq["acc"] if x[0] == "acc-p10"][0]
 pq["acc"].remove(acc_final)
@@ -317,6 +326,8 @@ while day < EXAM:
                 if subj is None:
                     subj, _ = pick(day, used, last)
                 place(day, a, b, subj, cq[subj].pop(0), "content"); used.append(subj); last = subj
+            elif kind.startswith("id:"):
+                place(day, a, b, subj, PINNED[kind[3:]], "content"); used.append(subj); last = subj
             elif kind == "trip":
                 add(day, {"id": f"trip-{day}", "subj": None, "kind": "note", "phase": None, "title": "🧳 Weekend trip — no study",
                           "desc": "Optional: 10 min of Micro Digressions flashcards on the way.", "start": "", "end": "", "min": 0})
@@ -405,13 +416,15 @@ pleft = {k: [x[1] for x in v] for k, v in pq.items() if v}
 last_content = {s: max(t["date"] for t in tasks if t["subj"] == s and t["phase"] == "content" and t["date"]) for s in QUEUE}
 
 plan = {
-    "version": "2026-12-09.5",
+    "version": "2026-12-15.1",
+    "replannedOn": "2026-12-15",  # app: drop in-browser moves made under an older plan, days before this count as handled
     "start": str(START), "ppStart": {s: str(v) for s, v in PP_START.items()}, "examDay": str(EXAM),
     "contentDeadline": {s: str(v) for s, v in CONTENT_DEADLINE.items()}, "ppEnd": "2027-01-14", "pinned": ["acc-p10"],
     "subjects": SUBJECTS,
     "tasks": tasks, "days": days,
     "afterExam": pleft,
     "notes": [
+        "Replanned 15 Dec: Fri 11 afternoon missed (Law EbT Conclusion + GTC -> Thu 17 07:30, PolSci 3 -> Wed 16 07:30). Gym stopped, so Mon–Thu mornings are free from 07:30.",
         "Plan starts 10 Dec. Heavy full days 19–22 Dec, vacation ~23 Dec–7 Jan at 3h morning + 3h evening (local time), Christmas off.",
         "Past papers: Accounting + Law from 1 Jan, Math, Micro, BA, PolSci from 4 Jan (their exams are 18 Jan–20 Feb, so past papers continue after 15 Jan).",
         "Nothing is cut. To fit everything (incl. all BA + PolSci past papers) a few days have an extra evening block (marked ➕ extra block).",

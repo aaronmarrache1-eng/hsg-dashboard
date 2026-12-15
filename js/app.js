@@ -12,6 +12,14 @@ const DEFAULT = { done: {}, logs: [], moved: {}, closed: {}, usedCatch: {}, drop
 let S;
 try { S = Object.assign(structuredClone(DEFAULT), JSON.parse(localStorage.getItem(KEY) || '{}')); } catch (e) { S = structuredClone(DEFAULT); }
 const save = () => localStorage.setItem(KEY, JSON.stringify(S));
+// Claude replanned (new plan version): the plan already places the missed blocks, so drop the in-browser
+// moves made under the old plan (ticks are kept) and treat the days before the replan as handled.
+if (P.replannedOn && S.planVersion !== P.version) {
+  Object.assign(S, { moved: {}, usedCatch: {}, dropped: {}, moveLog: [], seenMoves: 0 });
+  for (const t of P.tasks) if (t.date && t.date < P.replannedOn) S.closed[t.date] = true;
+  S.planVersion = P.version;
+  localStorage.setItem(KEY, JSON.stringify(S));
+}
 
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
