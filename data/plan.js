@@ -1,5 +1,5 @@
 window.PLAN = {
-"version": "2026-12-18.6",
+"version": "2026-12-18.7",
 "replannedOn": "2026-12-18",
 "start": "2026-12-18",
 "ppStart": {
@@ -153,6 +153,18 @@ window.PLAN = {
 "desc": "ecoreps Accounting → Summary → 1 Introduction + 2 Double-Entry Bookkeeping (1.25x). Do every booking yourself before the video shows it. Write your own 1-page summary. Take a 10-min ☕ break after ~50 min. Finish with 10 min of this subject's ecoreps Flashcards.",
 "start": "13:30",
 "end": "15:30",
+"min": 120,
+"date": "2026-12-19"
+},
+{
+"id": "ba-s01",
+"subj": "ba",
+"kind": "study",
+"phase": "content",
+"title": "BA slides 1 Fundamentals of Organizing + readings 1–2",
+"desc": "Lecture slides 1 (use ecoreps Summary → 1 as a shortcut where it covers the slides). Readings 1–2: 5 key points each → flashcards. Include the missed 9 Dec recording's content. Take a 10-min ☕ break after ~50 min. Finish with 10 min of this subject's ecoreps Flashcards.",
+"start": "15:45",
+"end": "17:45",
 "min": 120,
 "date": "2026-12-19"
 },
@@ -3602,30 +3614,6 @@ window.PLAN = {
 "date": "2027-02-10"
 },
 {
-"id": "catchup-2026-12-19-1545",
-"subj": null,
-"kind": "catchup",
-"phase": null,
-"title": "Catch-up: finish what slipped",
-"desc": "Free slot (its block was done early, on 18 Dec). Finish anything overdue first; nothing overdue → your weakest topic or flashcards.",
-"start": "15:45",
-"end": "17:45",
-"min": 120,
-"date": "2026-12-19"
-},
-{
-"id": "ba-s01",
-"subj": "ba",
-"kind": "study",
-"phase": "content",
-"title": "BA slides 1 Fundamentals of Organizing + readings 1–2",
-"desc": "Lecture slides 1 (use ecoreps Summary → 1 as a shortcut where it covers the slides). Readings 1–2: 5 key points each → flashcards. Include the missed 9 Dec recording's content. Take a 10-min ☕ break after ~50 min. Finish with 10 min of this subject's ecoreps Flashcards.",
-"start": "18:00",
-"end": "20:00",
-"min": 120,
-"date": "2026-12-18"
-},
-{
 "id": "class-2026-12-18-micro",
 "subj": null,
 "kind": "note",
@@ -3681,7 +3669,7 @@ window.PLAN = {
 "micro-s01",
 "law-r01",
 "acc-s01",
-"catchup-2026-12-19-1545"
+"ba-s01"
 ],
 "2026-12-20": [
 "de-2026-12-20",
@@ -4078,8 +4066,7 @@ window.PLAN = {
 "de-2026-12-18",
 "fc-2026-12-18",
 "class-2026-12-18-micro",
-"class-2026-12-18-ba",
-"ba-s01"
+"class-2026-12-18-ba"
 ]
 },
 "afterExam": {},
