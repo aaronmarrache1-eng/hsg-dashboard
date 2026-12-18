@@ -8,6 +8,7 @@ Plan v2 (18 Dec 2026): rebuilt from the user's status update and built BACKWARDS
   Acc 15 Jan · Law 20 Jan · BA 26 Jan · Micro 28 Jan · Math 2 Feb · PolSci 4 Feb · History 11 Feb
 Each subject: content -> past papers ONLY from PP_START (2-3 weeks before its exam, Acc ~1.5 weeks)
 -> final light review the day before -> exam. A subject whose content is done early may start past papers early.
+Plan v3 (18 Dec, later): Micro 8+8, Law slide reviews + real workbook, BA/PolSci mocks, History only from 4 Feb.
 Cram load (user): full 8h days 19-21 Dec, 4 x 1h a day on vacation 23 Dec-4 Jan, 4 x 2h blocks a day from 5 Jan.
 """
 import json
@@ -30,13 +31,13 @@ SUBJECTS = [
 
 # ------------------------------------------------------------------ content queues v2 (user, 18 Dec)
 # Micro: theory done. Left = lecture slides per topic (~1.5h each) + exercise slides per topic (~2h each).
-# Number of topics NOT confirmed: assumed 10 lecture decks + 10 exercise sets -> tell Claude the real count.
+# User (18 Dec): 8 lecture slide decks (1h30-2h each) + 8 exercise slide sets (~2h each).
 MICRO = []
-for i in range(1, 11):
-    MICRO.append((f"micro-s{i:02d}", f"Micro lecture slides: topic {i}",
-                  f"Lecture slides, topic {i} (~1h30). Go through every slide: rework each graph and derivation yourself, note anything the ecoreps theory didn't cover. New definitions → flashcards."))
-    MICRO.append((f"micro-e{i:02d}", f"Micro exercise slides: set {i}",
-                  f"Exercise slides, set {i} (~2h). Solve every exercise yourself first, then compare with the solution. Log every mistake with the reason."))
+for i in range(1, 9):
+    MICRO.append((f"micro-s{i:02d}", f"Micro lecture slides: topic {i}/8",
+                  f"Lecture slides, topic {i} of 8 (1h30–2h). Go through every slide: rework each graph and derivation yourself, note anything the ecoreps theory didn't cover. New definitions → flashcards."))
+    MICRO.append((f"micro-e{i:02d}", f"Micro exercise slides: set {i}/8",
+                  f"Exercise slides, set {i} of 8 (~2h). Solve every exercise yourself first, then compare with the solution. Log every mistake with the reason."))
 # Math: theory done. Only Exams by Topic for everything after one-dimensional analysis.
 MATH = [
     ("math-t01", "Math EbT: Functions of multiple variables (1/2)", "Exams by Topic → Functions of multiple variables, most recent exams first. Attempt each question before the video. Log mistakes."),
@@ -45,16 +46,21 @@ MATH = [
     ("math-t04", "Math EbT: Extrema (2/2)", "Exams by Topic → Extrema: the rest. Log mistakes."),
     ("math-t05", "Math EbT: Probability + Other stuff + formula sheet", "Exams by Topic → Probability + Other stuff. Then fill the gaps in your own formula sheet (Summary → 10 Formulas + 11 Revision Sheet)."),
 ]
-# Law (exam 20 Jan, user lets Claude choose): Workbook topic by topic with the frameworks, fast, all by 31 Dec;
-# then ~3 weeks of past papers. Exams by Topic dropped: the past papers are the practice.
+# Law (exam 20 Jan, user lets Claude choose). The workbook = old exam cases (Contract Law AS 2012-2021, Liability 2020-22,
+# full exams 2022 + AS 2023, solutions in parts E-G). User (18 Dec): brief slide review BEFORE each workbook part.
+# Content = 3 brief slide reviews + workbook AS 2012-2018 + the liability sets. The newer cases (AS 2019-2021) and the two
+# full exams count as past papers (they are old exams) and go into the past-paper window.
+WB = "Workbook: solve each case on paper with the claim method (who wants what from whom on what grounds) + statute first, then check against the solutions part"
 LAW = [
-    ("law-w01", "Law Workbook: Conclusion of a Contract + GTC", "Frameworks tab → contract-claim scheme (10 min). Workbook → Conclusion of a Contract + General Terms and Conditions: solve each case with the scheme + statute first, then check. Missed rules → flashcards. Skip cases you solve easily."),
-    ("law-w02", "Law Workbook: Classification of Legal Provisions + Performance", "Workbook → Classification of Legal Provisions + Performance of the Contract. Solve first, then check. Missed rules → flashcards."),
-    ("law-w03", "Law Workbook: Agency + Authority to Represent", "Frameworks → agency scheme (10 min). Workbook → Agency + Authority to Represent. Solve first, then check."),
-    ("law-w04", "Law Workbook: Contract Qualification", "Workbook → Contract Qualification. Solve first, then check."),
-    ("law-w05", "Law Workbook: Tort Law (1/2)", "Frameworks → tort scheme (10 min). Workbook → Tort Law, first half. Solve first, then check."),
-    ("law-w06", "Law Workbook: Tort Law (2/2)", "Workbook → Tort Law, second half. Solve first, then check."),
-    ("law-w07", "Law Workbook: Theory + Article Chains + statute tabs", "Workbook → theory questions (answer in writing first). Then Statute Markings → Article Chains to Memorise onto flashcards, and tab your statute book for the exam."),
+    ("law-r01", "Law slides review (brief) 1: conclusion, validity, agency", "Skim YOUR lecture slides fast (max ~75 min, no notes rewriting): conclusion of contract + GTC, capacity, voidness (art. 19/20 CO), contestability (art. 21–31 CO), agency (art. 32–40 CO). Then workbook part A (Instructions on Solving Cases, p. 5–13): learn the 6-step test scheme + the agency scheme."),
+    ("law-b01", "Law Workbook: Contract Law AS 2012", WB + " (exercises p. 15, solutions p. 209). Missed rules → flashcards."),
+    ("law-b02", "Law Workbook: Contract Law AS 2013 + 2014", WB + " (p. 29 + 39, solutions p. 217 + 225). Missed rules → flashcards."),
+    ("law-r02", "Law slides review (brief) 2: contract types, performance, breach", "Skim the slides fast (max ~75 min): contract qualification (sale, work, mandate, innominate), performance (art. 68 ff. CO), default, warranty for defects, art. 97 + 101 CO. Then workbook test scheme steps 4–6 once more."),
+    ("law-b03", "Law Workbook: Contract Law AS 2015 + 2016", WB + " (p. 49 + 59, solutions p. 231 + 237). Missed rules → flashcards."),
+    ("law-b04", "Law Workbook: Contract Law AS 2017 + 2018", WB + " (p. 73 + 83, solutions p. 245 + 253). Missed rules → flashcards."),
+    ("law-r03", "Law slides review (brief) 3: liability / tort", "Skim the liability slides fast (max ~75 min): art. 41 ff. CO (fault liability: damage, unlawfulness, causation, fault), causal liabilities (art. 55, 56, 58 CO, product liability), contract vs tort (art. 97 vs 41). Write the tort scheme on one page."),
+    ("law-b05", "Law Workbook: Liability Spring 2020 + Autumn 2021", WB + " (part C p. 143 + 147, solutions part F p. 293 + 295)."),
+    ("law-b06", "Law Workbook: Liability Spring 2022 NHP + Spring 2022", WB + " (p. 151 + 155, solutions p. 297 + 299). Then write out every article chain you used onto flashcards."),
 ]
 # BA: all slides + readings, the case studies, then the mock and iterations.
 BA = [
@@ -88,7 +94,7 @@ ACC = [
     ("acc-s06", "Accounting summary 12: Marketable Securities", "Summary → 12. Book along."),
     ("acc-s07", "Accounting summary 13–15: Joint Stock Co., Valuation Reserves, Appendix", "Summary → 13, 14, 15. Book along."),
 ]
-# History (exam 11 Feb): placeholder blocks until the user says what material exists.
+# History (exam 11 Feb): user (18 Dec) starts History revision only in February. Placeholder blocks until the user says what material exists.
 HIST = [
     ("hist-c01", "History: material check + exam topic list", "Collect every History lecture slide set, reading and your notes. Check the exam format + any sample/past questions. Make a topic list. Tell Claude what you found so the next History blocks get exact instructions."),
     ("hist-c02", "History: lectures 1–3 → summary", "Lecture slides + notes 1–3: one-page summary each (events, dates, causes, key terms). Key terms → flashcards."),
@@ -120,10 +126,13 @@ PP = {
         ("law-p04", "Law exam AS 2024 Main: write (timed)", "Exam conditions."),
         ("law-p05", "Law exam AS 2024 Main: correct", "Correct with the videos at 1.5x. Log mistakes + add missing statute tabs."),
         ("law-p06", "Law exam AS 2024 Alternative: write + correct", "Write it, then correct with videos at 1.5x."),
-        ("law-p07", "Law exam AS 2023 Main: write (timed)", "Exam conditions."),
-        ("law-p08", "Law exam AS 2023 Main: correct", "Correct with the videos at 1.5x. Log mistakes."),
+        ("law-p07", "Law exam AS 2023 Main: write (timed)", "Exam conditions (also in your workbook, part D p. 183)."),
+        ("law-p08", "Law exam AS 2023 Main: correct", "Correct with the videos at 1.5x or workbook part G p. 313. Log mistakes."),
         ("law-p09", "Law exam AS 2023 Alternative: write + correct", "Write, then correct at 1.5x."),
-        ("law-p10", "Law exam AS 2022 Main: write + correct", "Write, then correct at 1.5x."),
+        ("law-p10", "Law: Workbook Exemplary Exam 2022 (timed) + correct", "Workbook part D p. 160 under exam conditions, marked statutes only. Correct with part G (p. 302)."),
+        ("law-p13", "Law: Workbook cases AS 2021 (timed) + correct", "Workbook p. 129, timed, no solutions until done. Correct with p. 281. Log mistakes."),
+        ("law-p14", "Law: Workbook cases AS 2020 (timed) + correct", "Workbook p. 111, timed. Correct with p. 269. Log mistakes."),
+        ("law-p15", "Law: Workbook cases AS 2019 (timed) + correct", "Workbook p. 93, timed. Correct with p. 257. Log mistakes."),
         ("law-p11", "Law: mistake list + weakest topic", "Go through your law mistake list. Re-do the 2 weakest Exams by Topic sections."),
         ("law-p12", "Law: frameworks from memory + statute tabs", "Write every framework from memory. Flip through every statute tab."),
     ],
@@ -163,21 +172,21 @@ PP = {
 }
 
 PP["ba"] = [
-    ("ba-m01", "BA MOCK (timed, exam conditions)", "Write the BA mock under exam conditions, no notes."),
-    ("ba-m02", "BA MOCK: correct + gap list", "Correct the mock. Every gap → the slide/reading it comes from → flashcard."),
+    ("ba-m01", "BA MOCK 1 (100 min, exam conditions)", "BA A Mock Exam 1, 100 min, no notes. Part I (70 pts): one case per module (Organization, Strategy, Innovation, Marketing, Crisis Mgmt, Supply Chain), 2 MC + 3 SC each. Part II (30 pts): NORDIC HOME open questions Q7 + Q8, each answered in 3 numbered points, max 1,000 characters. Watch the clock: ~65 min Part I, ~35 min Part II."),
+    ("ba-m02", "BA MOCK 1: correct with the model solution + gap list", "Correct with the Mock Exam 1 Model Solution. Every wrong MC/SC → the module + slide/reading it comes from → flashcard. Part II: compare your 3 points with the model answer — did each point name the concept AND apply it to the case?"),
     ("ba-p01", "BA exam AS 2024 (timed) + correct", "Exams by Date → AS 2024, timed, then correct."),
     ("ba-p02", "BA exam AS 2023 (timed) + correct", "Exams by Date → AS 2023, timed, then correct."),
     ("ba-c10", "BA EbT: Part SGMM (iteration)", "Exams by Topic → Part SGMM. Answer first, then check. Mistakes → flashcards."),
     ("ba-c11", "BA EbT: Part Marketing (iteration)", "Exams by Topic → Part Marketing. Answer first, then check."),
-    ("ba-m03", "BA MOCK iteration 2: rewrite from scratch", "Rewrite the whole mock without notes, timed. Compare with your first attempt."),
+    ("ba-m03", "BA MOCK iteration 2: rewrite from scratch", "Rewrite the whole mock without notes in 100 min. Part II: write fresh answers to Q7 + Q8 within 1,000 characters. Compare with attempt 1 + the model solution."),
     ("ba-p03", "BA: readings one-pagers + all BA flashcards", "One page per reading from memory (key arguments), check, then all BA flashcards."),
 ]
 PP["pol"] = [
-    ("pol-m01", "PolSci MOCK (timed, exam conditions)", "Write the PolSci mock under exam conditions, no notes."),
-    ("pol-m02", "PolSci MOCK: correct + gap list", "Correct the mock. Every gap → the topic it comes from → re-read + flashcard."),
-    ("pol-m03", "PolSci MOCK iteration 2: rewrite from scratch", "Rewrite the mock without notes, timed. Compare with attempt 1."),
+    ("pol-m01", "PolSci TRIAL EXAM on Canvas (exam conditions)", "Canvas → 11.03 Follow-up (Trial Exam): write it in LockDown Browser (password on the Canvas page), no notes. Do NOT open the explanations PDF yet."),
+    ("pol-m02", "PolSci TRIAL EXAM: correct with the explanations", "Correct with 11 Trial Exam_Explanations. Every concept you missed (e.g. Patzelt, polity/policy/politics, Göhler, Popitz, Wilson, Holzer, Green) → re-read the topic + one flashcard with definition AND how to apply it to a case."),
+    ("pol-m03", "PolSci TRIAL EXAM iteration 2: case answers from scratch", "Re-answer the open case questions (Spain coal: Wilson, Holzer, Green; Popitz) on paper without notes, then compare with the explanations. Same theories, then apply each to a NEW example of your own."),
     ("pol-p01", "PolSci past/practice exam #1 (timed) + correct", "Most recent PolSci exam (ecoreps Exams by Date or the course page). Timed, then correct."),
-    ("pol-m04", "PolSci MOCK iteration 3 + weakest topics", "Third attempt at the mock questions you missed, then re-do the exercises of your 2 weakest topics."),
+    ("pol-m04", "PolSci TRIAL EXAM iteration 3 + weakest topics", "Third attempt at every trial-exam question you missed, then re-do the exercises of your 2 weakest topics."),
     ("pol-p02", "PolSci past exam #2 (timed) + correct", "Next exam, timed, then correct."),
     ("pol-p03", "PolSci: one-pagers from memory + all flashcards", "One page per topic from memory, check, then all PolSci Flashcards."),
 ]
@@ -194,7 +203,8 @@ EXAMS = {"acc": D(2027, 1, 15), "law": D(2027, 1, 20), "ba": D(2027, 1, 26), "mi
          "math": D(2027, 2, 2), "pol": D(2027, 2, 4), "hist": D(2027, 2, 11)}
 EXAM_TIME = {"acc": ("09:15", "12:15")}  # the others: time not known yet (check StudentWeb)
 PP_START = {"law": D(2027, 1, 1), "acc": D(2027, 1, 4), "ba": D(2027, 1, 8), "micro": D(2027, 1, 10),
-            "math": D(2027, 1, 14), "pol": D(2027, 1, 18), "hist": D(2027, 1, 25)}
+            "math": D(2027, 1, 14), "pol": D(2027, 1, 18), "hist": D(2027, 2, 7)}
+CONTENT_FROM = {"hist": D(2027, 2, 4)}  # user: History revision starts in February; first free afternoon = PolSci exam day (breaks the 2-3 week past-paper rule, user's choice)
 CONTENT_DEADLINE = {s: PP_START[s] - timedelta(days=1) for s in PP_START}
 PP_END = {s: EXAMS[s] - timedelta(days=1) for s in EXAMS}
 START, END = D(2026, 12, 19), max(EXAMS.values())
@@ -250,8 +260,6 @@ while d0 < END:
     else:
         wd = d0.weekday()
         base = AFTER_EXAM if exam_today else GYM_DAY if wd <= 3 else FRI if wd == 4 else SAT if wd == 5 else SUN
-        if d0 > EXAMS["pol"] and not exam_tomorrow and wd != 6:
-            base = base[:3]  # only History left: 3 blocks a day, a breather after 2 heavy months
         sl = [(a, b, None) for a, b in base]
         if not exam_today and wd == 6:
             sl[-1] = (sl[-1][0], sl[-1][1], "catchup")
@@ -304,6 +312,8 @@ def pick(day, used_today, last):
     best, bs = None, 0
     for s in QUEUE:
         if day >= EXAMS[s]:
+            continue
+        if day < CONTENT_FROM.get(s, START):
             continue
         if cq[s]:
             ph = "content"
@@ -433,7 +443,7 @@ last_content = {s: max(t["date"] for t in tasks if t["subj"] == s and t["phase"]
 late = {s: d for s, d in last_content.items() if d > str(CONTENT_DEADLINE[s])}
 
 plan = {
-    "version": "2026-12-18.2",
+    "version": "2026-12-18.3",
     "replannedOn": "2026-12-19",  # app: drop in-browser moves made under an older plan
     "start": str(START), "ppStart": {s: str(v) for s, v in PP_START.items()}, "examDay": str(END), "end": str(END),
     "exams": {s: str(v) for s, v in EXAMS.items()}, "ppEndBy": {s: str(v) for s, v in PP_END.items()},
@@ -445,9 +455,9 @@ plan = {
     "afterExam": {},
     "notes": [
         "Plan v2 (18 Dec), from your status update and built backwards from the exams: Acc 15 Jan, Law 20 Jan, BA 26 Jan, Micro 28 Jan, Math 2 Feb, PolSci 4 Feb, History 11 Feb.",
-        "Past papers / mock ONLY from: Law 1 Jan, Acc 4 Jan, BA 8 Jan, Micro 10 Jan, Math 14 Jan, PolSci 18 Jan, History 25 Jan. A subject whose content is done earlier may start past papers earlier.",
+        "Real past papers start: Law 1 Jan (workbook = old exam cases from 19 Dec), Acc 4 Jan, BA 8 Jan (BA mock), Micro 10 Jan, Math 16 Jan (its Exams by Topic from 5 Jan are already exam questions), PolSci 18 Jan (Canvas trial exam), History 6 Feb.",
         "Cram: 19–21 Dec = 4 × 2h. 22 Dec = flight. Vacation 23 Dec → 4 Jan: 4 × 1h a day as 2 sessions of 2 × 1h (local time), Christmas morning only. From 5 Jan: gym Mon–Thu 07–09, then 4 × 2h blocks.",
-        "Micro assumes 10 lecture slide decks + 10 exercise slide sets: tell Claude the real number. History blocks are placeholders until you say what material exists.",
+        "Micro = 8 lecture slide decks + 8 exercise slide sets. Law = brief slide review before each workbook part. History starts in February (from the PolSci exam afternoon, 4 Feb): placeholders until you say what material exists.",
         "Day before every exam: final light review. Exam day: 2 afternoon blocks for the next exam. Sunday = Catch-up + weekly review.",
     ],
 }
