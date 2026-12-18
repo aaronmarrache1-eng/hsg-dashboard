@@ -432,7 +432,9 @@ while day < END:
 # The calendar already had 4 study blocks today. Those 4 tasks move here from their v3 slots, and each freed
 # slot becomes a Catch-up block, so anything not done today has a place to go (nothing cut).
 TODAY = D(2026, 12, 18)
-EARLY = {"ba-s01": ("12:45", "14:00"), "pol-d01": ("14:15", "15:45"), "pol-d02": ("16:00", "17:30"), "acc-s03": ("17:30", "18:30")}
+# 18 Dec ~18:00 (user): none of today's 4 blocks got done (only the exercise classes), so they go back to their
+# v3 slots, which are free: BA 1 → 19 Dec 15:45, Acc 5+6 → 21 Dec 13:30, PolSci DLU 1 → 11 Jan, DLU 2 → 13 Jan.
+EARLY = {}
 for t in [x for x in tasks if x["id"] in EARLY]:
     od, oa, ob = t["date"], t["start"], t["end"]
     days[od].remove(t["id"])
@@ -462,7 +464,7 @@ last_content = {s: max(t["date"] for t in tasks if t["subj"] == s and t["phase"]
 late = {s: d for s, d in last_content.items() if d > str(CONTENT_DEADLINE[s])}
 
 plan = {
-    "version": "2026-12-18.4",
+    "version": "2026-12-18.5",
     "replannedOn": "2026-12-18",  # app: drop in-browser moves made under an older plan
     "start": str(TODAY), "ppStart": {s: str(v) for s, v in PP_START.items()}, "examDay": str(END), "end": str(END),
     "exams": {s: str(v) for s, v in EXAMS.items()}, "ppEndBy": {s: str(v) for s, v in PP_END.items()},

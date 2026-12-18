@@ -1,5 +1,5 @@
 window.PLAN = {
-"version": "2026-12-18.4",
+"version": "2026-12-18.5",
 "replannedOn": "2026-12-18",
 "start": "2026-12-18",
 "ppStart": {
@@ -157,6 +157,18 @@ window.PLAN = {
 "date": "2026-12-19"
 },
 {
+"id": "ba-s01",
+"subj": "ba",
+"kind": "study",
+"phase": "content",
+"title": "BA slides 1 Fundamentals of Organizing + readings 1–2",
+"desc": "Lecture slides 1 (use ecoreps Summary → 1 as a shortcut where it covers the slides). Readings 1–2: 5 key points each → flashcards. Include the missed 9 Dec recording's content. Take a 10-min ☕ break after ~50 min. Finish with 10 min of this subject's ecoreps Flashcards.",
+"start": "15:45",
+"end": "17:45",
+"min": 120,
+"date": "2026-12-19"
+},
+{
 "id": "micro-e01",
 "subj": "micro",
 "kind": "study",
@@ -225,6 +237,18 @@ window.PLAN = {
 "desc": "Workbook: solve each case on paper with the claim method (who wants what from whom on what grounds) + statute first, then check against the solutions part (p. 29 + 39, solutions p. 217 + 225). Missed rules → flashcards. Take a 10-min ☕ break after ~50 min. Finish with 10 min of this subject's ecoreps Flashcards.",
 "start": "10:45",
 "end": "12:45",
+"min": 120,
+"date": "2026-12-21"
+},
+{
+"id": "acc-s03",
+"subj": "acc",
+"kind": "study",
+"phase": "content",
+"title": "Accounting summary 5 + 6: Production + Payment Transactions",
+"desc": "Summary → 5 + 6. Book along. 1-page summary. Take a 10-min ☕ break after ~50 min. Finish with 10 min of this subject's ecoreps Flashcards.",
+"start": "13:30",
+"end": "15:30",
 "min": 120,
 "date": "2026-12-21"
 },
@@ -878,6 +902,18 @@ window.PLAN = {
 "date": "2027-01-11"
 },
 {
+"id": "pol-d01",
+"subj": "pol",
+"kind": "study",
+"phase": "content",
+"title": "PolSci Digital Learning Unit 1 + exercises",
+"desc": "Summary → 5 Digital Learning Unit 1 + the unit on the course page. Then its exercises. Take a 10-min ☕ break after ~50 min. Finish with 10 min of this subject's ecoreps Flashcards.",
+"start": "11:45",
+"end": "13:45",
+"min": 120,
+"date": "2027-01-11"
+},
+{
 "id": "law-p07",
 "subj": "law",
 "kind": "study",
@@ -948,6 +984,18 @@ window.PLAN = {
 "end": "18:45",
 "min": 120,
 "date": "2027-01-12"
+},
+{
+"id": "pol-d02",
+"subj": "pol",
+"kind": "study",
+"phase": "content",
+"title": "PolSci Digital Learning Unit 2 + exercises",
+"desc": "Digital Learning Unit 2 (course page / ecoreps). 1-page summary, then its exercises. Take a 10-min ☕ break after ~50 min. Finish with 10 min of this subject's ecoreps Flashcards.",
+"start": "09:30",
+"end": "11:30",
+"min": 120,
+"date": "2027-01-13"
 },
 {
 "id": "law-p08",
@@ -3566,102 +3614,6 @@ window.PLAN = {
 "date": "2027-02-10"
 },
 {
-"id": "catchup-2026-12-19-1545",
-"subj": null,
-"kind": "catchup",
-"phase": null,
-"title": "Catch-up: finish what slipped",
-"desc": "Free slot (its block was done early, on 18 Dec). Finish anything overdue first; nothing overdue → your weakest topic or flashcards.",
-"start": "15:45",
-"end": "17:45",
-"min": 120,
-"date": "2026-12-19"
-},
-{
-"id": "ba-s01",
-"subj": "ba",
-"kind": "study",
-"phase": "content",
-"title": "BA slides 1 Fundamentals of Organizing + readings 1–2",
-"desc": "Lecture slides 1 (use ecoreps Summary → 1 as a shortcut where it covers the slides). Readings 1–2: 5 key points each → flashcards. Include the missed 9 Dec recording's content. Take a 10-min ☕ break after ~50 min. Finish with 10 min of this subject's ecoreps Flashcards.",
-"start": "12:45",
-"end": "14:00",
-"min": 75,
-"date": "2026-12-18"
-},
-{
-"id": "catchup-2026-12-21-1330",
-"subj": null,
-"kind": "catchup",
-"phase": null,
-"title": "Catch-up: finish what slipped",
-"desc": "Free slot (its block was done early, on 18 Dec). Finish anything overdue first; nothing overdue → your weakest topic or flashcards.",
-"start": "13:30",
-"end": "15:30",
-"min": 120,
-"date": "2026-12-21"
-},
-{
-"id": "acc-s03",
-"subj": "acc",
-"kind": "study",
-"phase": "content",
-"title": "Accounting summary 5 + 6: Production + Payment Transactions",
-"desc": "Summary → 5 + 6. Book along. 1-page summary. Take a 10-min ☕ break after ~50 min. Finish with 10 min of this subject's ecoreps Flashcards.",
-"start": "17:30",
-"end": "18:30",
-"min": 60,
-"date": "2026-12-18"
-},
-{
-"id": "catchup-2027-01-11-1145",
-"subj": null,
-"kind": "catchup",
-"phase": null,
-"title": "Catch-up: finish what slipped",
-"desc": "Free slot (its block was done early, on 18 Dec). Finish anything overdue first; nothing overdue → your weakest topic or flashcards.",
-"start": "11:45",
-"end": "13:45",
-"min": 120,
-"date": "2027-01-11"
-},
-{
-"id": "pol-d01",
-"subj": "pol",
-"kind": "study",
-"phase": "content",
-"title": "PolSci Digital Learning Unit 1 + exercises",
-"desc": "Summary → 5 Digital Learning Unit 1 + the unit on the course page. Then its exercises. Take a 10-min ☕ break after ~50 min. Finish with 10 min of this subject's ecoreps Flashcards.",
-"start": "14:15",
-"end": "15:45",
-"min": 90,
-"date": "2026-12-18"
-},
-{
-"id": "catchup-2027-01-13-0930",
-"subj": null,
-"kind": "catchup",
-"phase": null,
-"title": "Catch-up: finish what slipped",
-"desc": "Free slot (its block was done early, on 18 Dec). Finish anything overdue first; nothing overdue → your weakest topic or flashcards.",
-"start": "09:30",
-"end": "11:30",
-"min": 120,
-"date": "2027-01-13"
-},
-{
-"id": "pol-d02",
-"subj": "pol",
-"kind": "study",
-"phase": "content",
-"title": "PolSci Digital Learning Unit 2 + exercises",
-"desc": "Digital Learning Unit 2 (course page / ecoreps). 1-page summary, then its exercises. Take a 10-min ☕ break after ~50 min. Finish with 10 min of this subject's ecoreps Flashcards.",
-"start": "16:00",
-"end": "17:30",
-"min": 90,
-"date": "2026-12-18"
-},
-{
 "id": "class-2026-12-18-micro",
 "subj": null,
 "kind": "note",
@@ -3717,7 +3669,7 @@ window.PLAN = {
 "micro-s01",
 "law-r01",
 "acc-s01",
-"catchup-2026-12-19-1545"
+"ba-s01"
 ],
 "2026-12-20": [
 "de-2026-12-20",
@@ -3732,7 +3684,7 @@ window.PLAN = {
 "fc-2026-12-21",
 "micro-s02",
 "law-b02",
-"catchup-2026-12-21-1330",
+"acc-s03",
 "micro-e02"
 ],
 "2026-12-22": [
@@ -3869,7 +3821,7 @@ window.PLAN = {
 "de-2027-01-11",
 "fc-2027-01-11",
 "math-t04",
-"catchup-2027-01-11-1145",
+"pol-d01",
 "law-p07",
 "acc-p07"
 ],
@@ -3884,7 +3836,7 @@ window.PLAN = {
 "2027-01-13": [
 "de-2027-01-13",
 "fc-2027-01-13",
-"catchup-2027-01-13-0930",
+"pol-d02",
 "law-p08",
 "acc-p09",
 "ba-p01"
@@ -4114,11 +4066,7 @@ window.PLAN = {
 "de-2026-12-18",
 "fc-2026-12-18",
 "class-2026-12-18-micro",
-"class-2026-12-18-ba",
-"ba-s01",
-"pol-d01",
-"pol-d02",
-"acc-s03"
+"class-2026-12-18-ba"
 ]
 },
 "afterExam": {},
