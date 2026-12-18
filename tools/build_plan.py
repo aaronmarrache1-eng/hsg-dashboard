@@ -1,13 +1,14 @@
-"""Builds data/plan.js for the HSG study dashboard (9 Dec 2026 -> 15 Jan 2027).
+"""Builds data/plan.js for the HSG study dashboard (19 Dec 2026 -> last exam 11 Feb 2027).
 
 Run:  python3 tools/build_plan.py
 Task ids are STABLE: ticks in the browser are stored by id, so when replanning
 move tasks to other days/times but never rename an existing id.
 
-Phases
-  content  : 9 Dec -> 31 Dec  (chapters + Exams by Topic, some practice mixed in)
-  pastpaper: 1 Jan -> 14 Jan  (Exams by Date only, timed, then correct)
-  exam     : Accounting 15 Jan 09:15. Readiness target for every other subject = 15 Jan.
+Plan v2 (18 Dec 2026): rebuilt from the user's status update and built BACKWARDS from the exam dates:
+  Acc 15 Jan · Law 20 Jan · BA 26 Jan · Micro 28 Jan · Math 2 Feb · PolSci 4 Feb · History 11 Feb
+Each subject: content -> past papers ONLY from PP_START (2-3 weeks before its exam, Acc ~1.5 weeks)
+-> final light review the day before -> exam. A subject whose content is done early may start past papers early.
+Cram load (user): full 8h days 19-21 Dec, 4 x 1h a day on vacation 23 Dec-4 Jan, 4 x 2h blocks a day from 5 Jan.
 """
 import json
 from datetime import date, timedelta
@@ -18,83 +19,87 @@ FLASH = "Finish with 10 min of this subject's ecoreps Flashcards."
 BREAKS = "Take a 10-min ☕ break after ~50 min."
 
 SUBJECTS = [
-    {"id": "math", "name": "Mathematics", "short": "Math", "color": "#3b6fd8", "emoji": "📐", "priority": "top", "before": "Ch. 1–6 content (Basics → One-dimensional analysis)"},
-    {"id": "micro", "name": "Microeconomics", "short": "Micro", "color": "#1f9d6b", "emoji": "📈", "priority": "top", "before": "Ch. 1–6 summaries, Digressions 1–6, Workbook 1–6"},
-    {"id": "law", "name": "Private Law", "short": "Law", "color": "#c0392b", "emoji": "⚖️", "priority": "top", "before": "Nothing yet"},
-    {"id": "acc", "name": "Accounting", "short": "Acc", "color": "#d98a00", "emoji": "🧾", "priority": "pass/fail · exam 15 Jan", "before": "Nothing yet"},
-    {"id": "pol", "name": "Political Science", "short": "PolSci", "color": "#8e44ad", "emoji": "🏛️", "priority": "medium", "before": "1 Basics + 2 Power (+ Week 1–2 questions)"},
+    {"id": "math", "name": "Mathematics", "short": "Math", "color": "#3b6fd8", "emoji": "📐", "priority": "top · exam 2 Feb", "before": "All theory ch. 1–9 + EbT up to one-dimensional analysis"},
+    {"id": "micro", "name": "Microeconomics", "short": "Micro", "color": "#1f9d6b", "emoji": "📈", "priority": "top · exam 28 Jan", "before": "All theory (ecoreps summaries + digressions)"},
+    {"id": "law", "name": "Private Law", "short": "Law", "color": "#c0392b", "emoji": "⚖️", "priority": "top · exam 20 Jan", "before": "Nothing yet"},
+    {"id": "acc", "name": "Accounting", "short": "Acc", "color": "#d98a00", "emoji": "🧾", "priority": "pass/fail · exam 15 Jan 09:15", "before": "Nothing yet"},
+    {"id": "ba", "name": "Business Administration", "short": "BA", "color": "#0f8a9d", "emoji": "💼", "priority": "high · exam 26 Jan", "before": "Week of 30 Nov: recording, case study, reading, assignment"},
+    {"id": "pol", "name": "Political Science", "short": "PolSci", "color": "#8e44ad", "emoji": "🏛️", "priority": "medium · exam 4 Feb", "before": "1 Basics + 2 Power (+ Week 1–2 questions)"},
+    {"id": "hist", "name": "History", "short": "History", "color": "#7a5c3e", "emoji": "📜", "priority": "medium · exam 11 Feb", "before": "Lectures attended; no revision yet"},
 ]
 
-# ------------------------------------------------------------------ content queues (id, title, desc)
-# Status 9 Dec (user): Math ch. 1–6 content done (Basics, Propositional calculus, Sequences, Series,
-# Financial maths, One-dimensional analysis) -> only the ch. 6 exercises (EbT) + ch. 7–9 left.
-# Micro: Workbook 5+6 done 9 Dec, rest open. Accounting: nothing. PolSci: 1 Basics + 2 Power done.
-# Law: no revision yet -> Exams by Topic + flashcards only.
+# ------------------------------------------------------------------ content queues v2 (user, 18 Dec)
+# Micro: theory done. Left = lecture slides per topic (~1.5h each) + exercise slides per topic (~2h each).
+# Number of topics NOT confirmed: assumed 10 lecture decks + 10 exercise sets -> tell Claude the real count.
+MICRO = []
+for i in range(1, 11):
+    MICRO.append((f"micro-s{i:02d}", f"Micro lecture slides: topic {i}",
+                  f"Lecture slides, topic {i} (~1h30). Go through every slide: rework each graph and derivation yourself, note anything the ecoreps theory didn't cover. New definitions → flashcards."))
+    MICRO.append((f"micro-e{i:02d}", f"Micro exercise slides: set {i}",
+                  f"Exercise slides, set {i} (~2h). Solve every exercise yourself first, then compare with the solution. Log every mistake with the reason."))
+# Math: theory done. Only Exams by Topic for everything after one-dimensional analysis.
 MATH = [
-    ("math-c08", "Math EbT: Functions of one variable (1/3) — ch. 6 exercises", "Exams by Topic → Functions of one variable (most recent exams first). ≈1h30 of questions: attempt first, then watch. Log mistakes."),
-    ("math-c09", "Math EbT: Functions of one variable (2/3)", "Exams by Topic → Functions of one variable: next ≈1h30. Attempt first. Log mistakes."),
-    ("math-c10", "Math EbT: Functions of one variable (3/3)", "Exams by Topic → Functions of one variable: next ≈1h30. Attempt first. Log mistakes."),
-    ("math-c06", "Math 7: Multidimensional analysis (1/2)", "Summary → 7 Multidimensional real analysis (2h54): first half — functions of two variables, partial derivatives."),
-    ("math-c07", "Math 7: Multidimensional analysis (2/2)", "Summary → 7, second half — gradient, Hessian, total differential, implicit functions."),
-    ("math-c11", "Math EbT: Functions of multiple variables", "Exams by Topic → Functions of multiple variables (3h51): do ≈half, most recent exams first."),
-    ("math-c12", "Math 8: Extrema of functions", "Summary → 8 Extrema (1h16): unconstrained + constrained (Lagrange). Write the recipe on your formula sheet."),
-    ("math-c13", "Math EbT: Extrema (1/2)", "Exams by Topic → Extrema: ≈1h30 of questions, attempt first. Log mistakes."),
-    ("math-c14", "Math EbT: Extrema (2/2)", "Exams by Topic → Extrema: next ≈1h30. Log mistakes."),
-    ("math-c15", "Math 9: Probability & statistics (1/3)", "Summary → 9 (3h28): combinatorics, probability rules, conditional probability."),
-    ("math-c16", "Math 9: Probability & statistics (2/3)", "Summary → 9: random variables, expected value, variance, distributions."),
-    ("math-c17", "Math 9: Probability & statistics (3/3)", "Summary → 9: remaining distributions / statistics videos."),
-    ("math-c18", "Math EbT: Probability + Other stuff + formula sheet", "Exams by Topic → Probability (0h44) + Other stuff (0h31). Then Summary → 10 Formulas + 11 Revision Sheet: fill the gaps in your own formula sheet."),
+    ("math-t01", "Math EbT: Functions of multiple variables (1/2)", "Exams by Topic → Functions of multiple variables, most recent exams first. Attempt each question before the video. Log mistakes."),
+    ("math-t02", "Math EbT: Functions of multiple variables (2/2)", "Exams by Topic → Functions of multiple variables: the rest. Attempt first. Log mistakes."),
+    ("math-t03", "Math EbT: Extrema (1/2)", "Exams by Topic → Extrema (unconstrained + Lagrange). Attempt first. Log mistakes."),
+    ("math-t04", "Math EbT: Extrema (2/2)", "Exams by Topic → Extrema: the rest. Log mistakes."),
+    ("math-t05", "Math EbT: Probability + Other stuff + formula sheet", "Exams by Topic → Probability + Other stuff. Then fill the gaps in your own formula sheet (Summary → 10 Formulas + 11 Revision Sheet)."),
 ]
-MICRO = [
-    ("micro-c02", "Micro practice ch. 5–6 (exam MC)", "Exams by Topic → 5 + 6 MC questions (not done 9 Dec). Attempt first, then check. Log mistakes."),
-    ("micro-c03", "Micro 7: Costs & Perfect Competition + Digressions 12", "Summary → 7 Costs and Perfect Competition (1h12). Then Digressions ch. 12: read + condense → blurt → check."),
-    ("micro-c04", "Micro Digressions 13 + practice ch. 7", "Digressions ch. 13 (read, condense, blurt, check). Then Workbook 12 Costs + 13 Perfect Competition, then Exams by Topic → 7."),
-    ("micro-c05", "Micro 8: Monopoly", "Summary → 8 Monopoly (1h25). Notes: MR = MC, deadweight loss, price discrimination."),
-    ("micro-c06", "Micro Digressions 14 + practice ch. 8", "Digressions ch. 14. Then Workbook 14 Monopolistic Markets, then Exams by Topic → 8 Monopoly."),
-    ("micro-c07", "Micro 9 + 10: Game Theory + Oligopoly", "Summary → 9 Game Theory (0h34) + 10 Oligopoly (0h33). Notes: Nash, dominant strategies, Cournot/Bertrand."),
-    ("micro-c08", "Micro Digressions 9 + 15 + practice ch. 9–10", "Digressions ch. 9 + 15. Then Workbook 9 + 15, then Exams by Topic → 9 + 10."),
-    ("micro-c09", "Micro Problem Set: Sessions 1–3", "Problem Set → Sessions 1–3. Solve each problem first, then watch."),
-    ("micro-c10", "Micro Problem Set: Sessions 4–5", "Problem Set → Sessions 4 + 5. Solve first, then watch."),
-    ("micro-c11", "Micro Problem Set: Sessions 6–7", "Problem Set → Sessions 6 + 7. Solve first, then watch."),
-    ("micro-c12", "Micro Problem Set: Session 8 + weakest digression", "Problem Set → Session 8. Then redo the digression chapter you find hardest."),
-]
+# Law (exam 20 Jan, user lets Claude choose): Workbook topic by topic with the frameworks, fast, all by 31 Dec;
+# then ~3 weeks of past papers. Exams by Topic dropped: the past papers are the practice.
 LAW = [
-    ("law-c03", "Law EbT: Conclusion of a Contract + GTC", "Start with 15 min on the Frameworks tab (contract-claim scheme). Then Exams by Topic → Conclusion of a Contract + General Terms and Conditions: solve each case with the scheme + statute first, then check. Every rule you missed → flashcard."),
-    ("law-c04", "Law EbT: Classification of Legal Provisions + Performance", "Exams by Topic → Classification of Legal Provisions + Performance of the Contract. Solve first, then check. Missed rules → flashcards."),
-    ("law-c05", "Law EbT: Agency + Authority to Represent", "Frameworks → agency scheme (10 min). Exams by Topic → Agency + Authority to Represent. Solve first, then check."),
-    ("law-c06", "Law EbT: Contract Qualification", "Exams by Topic → Contract Qualification. Solve first, then check."),
-    ("law-c07", "Law EbT: Tort Law (1/2)", "Frameworks → tort scheme (10 min). Exams by Topic → Tort Law, first half. Solve first, then check."),
-    ("law-c08", "Law EbT: Tort Law (2/2)", "Exams by Topic → Tort Law, second half. Solve first, then check."),
-    ("law-c09", "Law EbT: Theory Questions", "Exams by Topic → Theory Questions. Answer in writing first, then check. (Skip 'No Longer Relevant'.)"),
-    ("law-c10", "Law: Article Chains + all Law flashcards", "Statute Markings → 4 Article Chains to Memorise onto flashcards, then go through every Law flashcard (ecoreps + your own)."),
-    ("law-c11", "Law EbT: redo your 2 weakest topics", "Pick the 2 topics with the most mistakes and redo those Exams by Topic cases without looking."),
+    ("law-w01", "Law Workbook: Conclusion of a Contract + GTC", "Frameworks tab → contract-claim scheme (10 min). Workbook → Conclusion of a Contract + General Terms and Conditions: solve each case with the scheme + statute first, then check. Missed rules → flashcards. Skip cases you solve easily."),
+    ("law-w02", "Law Workbook: Classification of Legal Provisions + Performance", "Workbook → Classification of Legal Provisions + Performance of the Contract. Solve first, then check. Missed rules → flashcards."),
+    ("law-w03", "Law Workbook: Agency + Authority to Represent", "Frameworks → agency scheme (10 min). Workbook → Agency + Authority to Represent. Solve first, then check."),
+    ("law-w04", "Law Workbook: Contract Qualification", "Workbook → Contract Qualification. Solve first, then check."),
+    ("law-w05", "Law Workbook: Tort Law (1/2)", "Frameworks → tort scheme (10 min). Workbook → Tort Law, first half. Solve first, then check."),
+    ("law-w06", "Law Workbook: Tort Law (2/2)", "Workbook → Tort Law, second half. Solve first, then check."),
+    ("law-w07", "Law Workbook: Theory + Article Chains + statute tabs", "Workbook → theory questions (answer in writing first). Then Statute Markings → Article Chains to Memorise onto flashcards, and tab your statute book for the exam."),
 ]
+# BA: all slides + readings, the case studies, then the mock and iterations.
+BA = [
+    ("ba-s01", "BA slides 1 Fundamentals of Organizing + readings 1–2", "Lecture slides 1 (use ecoreps Summary → 1 as a shortcut where it covers the slides). Readings 1–2: 5 key points each → flashcards. Include the missed 9 Dec recording's content."),
+    ("ba-s02", "BA slides 2 New Forms of Organizing + readings 3–4", "Lecture slides 2 (ecoreps Summary → 2). Readings 3–4 → key points onto flashcards."),
+    ("ba-s03", "BA slides 3 Strategy + readings 5–6", "Lecture slides 3 (ecoreps Summary → 3). Readings 5–6 → flashcards."),
+    ("ba-s04", "BA slides 4 Innovation + reading 7", "Lecture slides 4 (ecoreps Summary → 4). Reading 7 → flashcards."),
+    ("ba-s05", "BA slides 5 Marketing + reading 8", "Lecture slides 5 (ecoreps Summary → 5). Reading 8 → flashcards."),
+    ("ba-s06", "BA slides 6 + 7 Supply Chain + Integration + readings 9–10", "Lecture slides 6 + 7 (ecoreps Summary → 6 + 7). Readings 9–10 → flashcards."),
+    ("ba-k01", "BA case studies: PBL 1 (N26) + PBL 2 (L'Oréal)", "Case studies → PBL 1 + PBL 2. Answer yourself first, then check against the solution/slides."),
+    ("ba-k02", "BA case studies: PBL 3 (Weisse Arena) + Running Case ON", "Case studies → PBL 3 + Running Case ON. Answer first, then check."),
+]
+# PolSci: no progress since 6 Dec. Topics 3, 4, 6, 7, 8 + Digital Learning Units 1-3, each with its exercises. Then the mock (user sends it) in iterations.
+POL = [
+    ("pol-t03", "PolSci topic 3: Ideology + exercises", "Summary → 3 Ideology (0h53). Then Self-Assessment Questions + Practice Exercises → Week 3. Answer in writing first."),
+    ("pol-t04", "PolSci topic 4: Institutions + exercises", "Summary → 4 Institutions (0h34). Then Self-Assessment + Practice Exercises → Week 4."),
+    ("pol-d01", "PolSci Digital Learning Unit 1 + exercises", "Summary → 5 Digital Learning Unit 1 + the unit on the course page. Then its exercises."),
+    ("pol-t06", "PolSci topic 6: Democracy + exercises", "Summary → 6 Democracy (0h47). Then Week 6 exercises."),
+    ("pol-d02", "PolSci Digital Learning Unit 2 + exercises", "Digital Learning Unit 2 (course page / ecoreps). 1-page summary, then its exercises."),
+    ("pol-t07", "PolSci topic 7: Public Policy + exercises", "Summary → 7 Public Policy (0h43). Then Week 7 exercises."),
+    ("pol-d03", "PolSci Digital Learning Unit 3 + exercises", "Digital Learning Unit 3 (course page / ecoreps). 1-page summary, then its exercises."),
+    ("pol-t08", "PolSci topic 8: Strategic Thinking + exercises", "Summary → 8 Strategic Thinking and Action. Then Week 8 exercises."),
+]
+# Accounting: summaries per topic, then straight to past papers (Exams by Topic dropped, user).
 ACC = [
-    ("acc-c01", "Accounting 1 + 2: Intro + Double-Entry Bookkeeping", "ecoreps Accounting → Summary → 1 Introduction (0h04) + 2 Double-Entry Bookkeeping (1h18, watch at 1.25x). Do every booking yourself before the video shows it."),
-    ("acc-c02", "Accounting 3 + 4: Sole Proprietorship + Trading Business", "Summary → 3 Sole Proprietorship (0h18) + 4 Trading Business (0h31). Book along."),
-    ("acc-c03", "Accounting 5 + 6: Production + Payment Transactions", "Summary → 5 Production Business (0h24) + 6 Payment Transactions (0h29). Book along."),
-    ("acc-c04", "Accounting 7–9: Depreciation, Receivables, Land & Buildings", "Summary → 7 Depreciation (0h20), 8 Losses from Receivables (0h27), 9 Land and Buildings (0h20)."),
-    ("acc-c05", "Accounting 10 + 11: Multi-step P&L + Accruals/Provisions", "Summary → 10 Multi-step P&L + ratios (0h34) + 11 Accruals and Provisions (0h15). Ratio formulas onto a sheet."),
-    ("acc-c06", "Accounting 12: Marketable Securities", "Summary → 12 Marketable Securities (0h55)."),
-    ("acc-c07", "Accounting 13–15: Joint Stock Co., Valuation Reserves, Appendix", "Summary → 13 Joint Stock Company (0h46), 14 Valuation Reserves (0h32), 15 Appendix."),
-    ("acc-c08", "Acc EbT: Trading, Sole prop., Booking entries", "Exams by Topic → Trading business, Sole proprietorship, Interpretation of booking entries. Solve first, then check."),
-    ("acc-c09", "Acc EbT: Depreciation/receivables, Payments/production, Inventory", "Exams by Topic → Depreciation and losses of receivables, Payment transactions and production business, Inventory changes."),
-    ("acc-c10", "Acc EbT: Profit & cash, Accruals, Land & building", "Exams by Topic → Profit and cash effect, Accruals and provisions, Land and building."),
-    ("acc-c11", "Acc EbT: Valuation reserves, Securities, Joint stock co.", "Exams by Topic → Valuation reserves, Marketable securities, Joint stock company."),
-    ("acc-c12", "Acc EbT: P&L/ratios, Board decisions, Misc.", "Exams by Topic → P&L and financial ratios, Board of Director decisions, Miscellaneous."),
+    ("acc-s01", "Accounting summary 1 + 2: Intro + Double-Entry Bookkeeping", "ecoreps Accounting → Summary → 1 Introduction + 2 Double-Entry Bookkeeping (1.25x). Do every booking yourself before the video shows it. Write your own 1-page summary."),
+    ("acc-s02", "Accounting summary 3 + 4: Sole Proprietorship + Trading Business", "Summary → 3 + 4. Book along. 1-page summary."),
+    ("acc-s03", "Accounting summary 5 + 6: Production + Payment Transactions", "Summary → 5 + 6. Book along. 1-page summary."),
+    ("acc-s04", "Accounting summary 7–9: Depreciation, Receivables, Land & Buildings", "Summary → 7, 8, 9. Book along. 1-page summary."),
+    ("acc-s05", "Accounting summary 10 + 11: Multi-step P&L + Accruals/Provisions", "Summary → 10 + 11. Ratio formulas onto a sheet."),
+    ("acc-s06", "Accounting summary 12: Marketable Securities", "Summary → 12. Book along."),
+    ("acc-s07", "Accounting summary 13–15: Joint Stock Co., Valuation Reserves, Appendix", "Summary → 13, 14, 15. Book along."),
 ]
-POL = [  # 1 Basics + 2 Power (+ Week 1–2 questions) done
-    ("pol-c03", "PolSci 3: Ideology + Week 3 exercises", "Summary → 3 Ideology (0h53). Then Self-Assessment Questions + Practice Exercises → Week 3. Answer in writing first."),
-    ("pol-c01", "PolSci 4: Institutions + Week 4 exercises", "Summary → 4 Institutions (0h34). Then Self-Assessment + Practice Exercises → Week 4."),
-    ("pol-c02", "PolSci Digital Learning Unit 1 + exercises", "Summary → 5 Digital Learning Unit 1 (0h21) + the unit's own material on the course page. Then its exercises / Week 5 questions."),
-    ("pol-c08", "PolSci Digital Learning Unit 2 + exercises", "Digital Learning Unit 2 (course page / ecoreps if released). Write a 1-page summary, then its exercises."),
-    ("pol-c09", "PolSci Digital Learning Unit 3 + exercises", "Digital Learning Unit 3 (course page / ecoreps if released). Write a 1-page summary, then its exercises."),
-    ("pol-c04", "PolSci 6 + 7: Democracy + Public Policy", "Summary → 6 Democracy (0h47) + 7 Public Policy (0h43), 1.25x. Then Weeks 6–7 exercises."),
-    ("pol-c05", "PolSci 8 + Week 8 exercises", "Summary → 8 Strategic Thinking and Action. Then Self-Assessment + Practice Exercises → Week 8."),
-    ("pol-c06", "PolSci: one-pagers 1–8 from memory (mock prep)", "A one-page summary per chapter (1–8) from memory, check against ecoreps. Then all PolSci flashcards. (If the December mock is earlier, do this block before it.)"),
+# History (exam 11 Feb): placeholder blocks until the user says what material exists.
+HIST = [
+    ("hist-c01", "History: material check + exam topic list", "Collect every History lecture slide set, reading and your notes. Check the exam format + any sample/past questions. Make a topic list. Tell Claude what you found so the next History blocks get exact instructions."),
+    ("hist-c02", "History: lectures 1–3 → summary", "Lecture slides + notes 1–3: one-page summary each (events, dates, causes, key terms). Key terms → flashcards."),
+    ("hist-c03", "History: lectures 4–6 → summary", "Lectures 4–6: one-page summary each. Key terms → flashcards."),
+    ("hist-c04", "History: lectures 7–9 → summary", "Lectures 7–9: one-page summary each. Key terms → flashcards."),
+    ("hist-c05", "History: lectures 10–13 → summary", "Remaining lectures: one-page summary each. Key terms → flashcards."),
+    ("hist-c06", "History: readings → key arguments", "Every assigned reading: author, main argument, 3 pieces of evidence → flashcards."),
+    ("hist-c07", "History: timeline + big-picture one-pager", "One timeline of the whole course + how the topics connect. Then a practice essay plan for one likely question."),
 ]
 
-# ------------------------------------------------------------------ past-paper queues
+# ------------------------------------------------------------------ past-paper / mock queues
 PP = {
     "acc": [
         ("acc-p01", "Acc MOCK June 2026 (1/2) — exam conditions", "Exams by Date → June 2026, first half of the exam under exam conditions, no notes. Note where you stopped."),
@@ -156,124 +161,119 @@ PP = {
         ("pol-p03", "PolSci: one-pagers from memory + all flashcards", "Write a one-page summary per chapter from memory, check, then all PolSci Flashcards."),
     ],
 }
-BA = [  # user 9 Dec: ~10 weekly readings, lecture reviews, flashcards. Done: week of 30 Nov (recording, case, reading, assignment)
-    ("ba-c01", "BA: catch up the 9 Dec lecture recording + review", "Watch the missed 9 Dec BA lecture recording at 1.5x. Write a 5-line summary, then make flashcards for every new term."),
-    ("ba-c02", "BA 1 Fundamentals of Organizing: lecture review + readings 1–2", "ecoreps BA → Summary → 1 Fundamentals of Organizing (0h50) as the lecture review. Then weekly readings 1–2: 5 key points each onto flashcards."),
-    ("ba-c03", "BA 2 New Forms of Organizing: lecture review + readings 3–4", "Summary → 2 New Forms of Organizing (1h16). Then readings 3–4 → key points onto flashcards."),
-    ("ba-c04", "BA 3 Strategy: lecture review + readings 5–6", "Summary → 3 Strategy (3.1–3.4, 1h21). Then readings 5–6 → flashcards."),
-    ("ba-c05", "BA 4 Innovation: lecture review + reading 7", "Summary → 4 Innovation (1h25). Then reading 7 → flashcards."),
-    ("ba-c06", "BA 5 Marketing: lecture review + reading 8", "Summary → 5 Marketing (1h03, use the text if videos are missing). Then reading 8 → flashcards."),
-    ("ba-c07", "BA 6 + 7 Supply Chain + Integration: lecture review + readings 9–10", "Summary → 6 Supply Chain + 7 Integration (or your lecture notes). Then readings 9–10 → flashcards."),
-    ("ba-c08", "BA exercises: PBL 1 (N26) + PBL 2 (L'Oréal)", "Exercises → PBL 1 + PBL 2. Answer yourself first, then check."),
-    ("ba-c09", "BA exercises: PBL 3 (Weisse Arena) + Running Case ON", "Exercises → PBL 3 + Running Case ON (if released)."),
-    ("ba-c10", "BA EbT: Part SGMM", "Exams by Topic → Part SGMM. Answer first, then check. Mistakes → flashcards."),
-    ("ba-c11", "BA EbT: Part Marketing", "Exams by Topic → Part Marketing. Answer first, then check."),
-]
+
 PP["ba"] = [
+    ("ba-m01", "BA MOCK (timed, exam conditions)", "Write the BA mock under exam conditions, no notes."),
+    ("ba-m02", "BA MOCK: correct + gap list", "Correct the mock. Every gap → the slide/reading it comes from → flashcard."),
     ("ba-p01", "BA exam AS 2024 (timed) + correct", "Exams by Date → AS 2024, timed, then correct."),
     ("ba-p02", "BA exam AS 2023 (timed) + correct", "Exams by Date → AS 2023, timed, then correct."),
+    ("ba-c10", "BA EbT: Part SGMM (iteration)", "Exams by Topic → Part SGMM. Answer first, then check. Mistakes → flashcards."),
+    ("ba-c11", "BA EbT: Part Marketing (iteration)", "Exams by Topic → Part Marketing. Answer first, then check."),
+    ("ba-m03", "BA MOCK iteration 2: rewrite from scratch", "Rewrite the whole mock without notes, timed. Compare with your first attempt."),
     ("ba-p03", "BA: readings one-pagers + all BA flashcards", "One page per reading from memory (key arguments), check, then all BA flashcards."),
-    ("ba-p04", "BA: mistake list + weakest chapter", "Redo the mistakes from both exams and re-read the weakest chapter."),
 ]
-SUBJECTS.append({"id": "ba", "name": "Business Administration", "short": "BA", "color": "#0f8a9d", "emoji": "💼",
-                 "priority": "high", "before": "Week of 30 Nov: recording, case study, reading, assignment"})
-QUEUE = {"math": MATH, "micro": MICRO, "law": LAW, "acc": ACC, "pol": POL, "ba": BA}
-# User 9 Dec: never cut BA or PolSci; if something has to go, cut Math/Micro Exams-by-Topic practice first.
-OPTIONAL_IDS = []  # user 9 Dec: never cut, just add more work (extra evening blocks below)
-OPTIONAL = [x for q in QUEUE.values() for x in q if x[0] in OPTIONAL_IDS]
-for k in QUEUE:
-    QUEUE[k] = [x for x in QUEUE[k] if x[0] not in OPTIONAL_IDS]
-CUTTABLE = {"math-c08", "math-c09", "math-c11", "math-c13", "micro-c02"}  # in-app: may be cut if a block has no room
+PP["pol"] = [
+    ("pol-m01", "PolSci MOCK (timed, exam conditions)", "Write the PolSci mock under exam conditions, no notes."),
+    ("pol-m02", "PolSci MOCK: correct + gap list", "Correct the mock. Every gap → the topic it comes from → re-read + flashcard."),
+    ("pol-m03", "PolSci MOCK iteration 2: rewrite from scratch", "Rewrite the mock without notes, timed. Compare with attempt 1."),
+    ("pol-p01", "PolSci past/practice exam #1 (timed) + correct", "Most recent PolSci exam (ecoreps Exams by Date or the course page). Timed, then correct."),
+    ("pol-m04", "PolSci MOCK iteration 3 + weakest topics", "Third attempt at the mock questions you missed, then re-do the exercises of your 2 weakest topics."),
+    ("pol-p02", "PolSci past exam #2 (timed) + correct", "Next exam, timed, then correct."),
+    ("pol-p03", "PolSci: one-pagers from memory + all flashcards", "One page per topic from memory, check, then all PolSci Flashcards."),
+]
+PP["hist"] = [
+    ("hist-p01", "History: past/sample exam #1 (timed) + correct", "Most recent past or sample exam, timed, then check against your summaries. Log gaps."),
+    ("hist-p02", "History: past/sample exam #2 (timed) + correct", "Next past/sample exam, timed, then check. Log gaps."),
+    ("hist-p03", "History: summaries from memory + all flashcards", "Write each lecture summary from memory, check, then all History flashcards."),
+]
+QUEUE = {"math": MATH, "micro": MICRO, "law": LAW, "acc": ACC, "pol": POL, "ba": BA, "hist": HIST}
+SHORT = {s["id"]: s["short"] for s in SUBJECTS}
 
-# ------------------------------------------------------------------ slot templates
-FULL = [("08:30", "10:15"), ("10:30", "12:15"), ("13:00", "14:45"), ("15:00", "16:45"), ("17:00", "18:00")]
-HOME = [("08:30", "10:15"), ("10:30", "12:15"), ("13:15", "15:00"), ("15:15", "17:00")]
-# vacation (local vacation time): ~3h morning + ~3h evening (user, 9 Dec)
-VACATION = [("08:00", "09:30"), ("09:45", "11:00"), ("17:00", "18:30"), ("18:45", "20:00")]
-MORNING = VACATION[:2]
-
-# Fixed days 10–18 Dec (teaching weeks, mirror the existing calendar). subj None + "c" = auto-filled.
-PLAN = {
-    D(2026, 12, 10): [("10:00", "12:00", "math", "class:Math exercise sheet (prep for 14:15 class)"),
-                      ("14:15", "16:00", "math", "class:Math exercises (class)"),
-                      ("16:15", "18:00", "micro", "class:Micro lecture (Group 2)"),
-                      ("18:45", "19:45", "micro", "c")],
-    D(2026, 12, 11): [("08:15", "10:00", "law", "class:Law exercises (class)"), ("10:15", "12:00", "ba", "class:BA exercises (class)"),
-                      ("12:15", "14:00", "micro", "class:Micro exercises (class)"),
-                      # 15:45 Law EbT + 17:30 PolSci 3 missed (user, 15 Dec) -> Thu 17 / Wed 16 mornings (gym stopped)
-                      ],
-    D(2026, 12, 12): [("", "", None, "trip")],
-    D(2026, 12, 13): [("", "", None, "trip")],
-    D(2026, 12, 14): [("08:15", "10:00", "law", "class:Law exercises (online)"), ("12:45", "14:30", "law", "c"),
-                      ("14:45", "16:00", "acc", "c"), ("16:15", "18:00", "law", "class:Private Law lecture"),
-                      ("18:15", "21:00", "acc", "class:Accounting lecture")],
-    D(2026, 12, 15): [("10:15", "12:00", "math", "class:Math lecture"), ("12:45", "14:15", "math", "class:Math: rework today's lecture"),
-                      ("15:30", "18:00", "micro", "c"), ("18:45", "19:45", "ba", "c")],
-    D(2026, 12, 16): [("07:30", "09:15", "pol", "id:pol-c03"),  # gym stopped 15 Dec; missed Fri 11
-                      ("09:30", "11:15", "ba", "class:BA: this week's lecture recording (+ flashcards for new terms)"),
-                      ("12:45", "14:30", "math", "c"), ("14:45", "16:00", "pol", "c"),
-                      ("16:15", "18:00", "pol", "class:PolSci lecture (if it takes place)"), ("18:45", "19:45", "acc", "c")],
-    D(2026, 12, 17): [("07:30", "09:15", "law", "id:law-c03"),  # gym stopped 15 Dec; missed Fri 11
-                      ("10:00", "12:00", "math", "class:Math exercise sheet (prep for 14:15 class)"),
-                      ("14:15", "16:00", "math", "class:Math exercises (class)"),
-                      ("16:15", "18:00", "micro", "class:Micro lecture (Group 2)"), ("18:45", "19:45", "law", "c")],
-    D(2026, 12, 18): [("08:15", "10:00", "micro", "class:Micro exercises (class)"), ("10:15", "12:00", "ba", "class:BA exercises (class)"),
-                      ("12:45", "14:00", "ba", "c"), ("14:15", "15:45", "pol", "c"),
-                      ("16:00", "17:30", "pol", "c"), ("17:30", "18:30", "acc", "c")],
-}
-# 19 Dec -> 14 Jan: (slots, special) ; special: list of (slot index, "catchup")
-TRAVEL = {D(2026, 12, 23): "✈️ Travel day — no study blocks", D(2027, 1, 7): "✈️ Travel home — no study blocks"}
-OFF_DAYS = {D(2026, 12, 25): "🎄 Christmas — day off"}
-TRIP_DAYS = {D(2026, 12, 12), D(2026, 12, 13)}
-VACATION_DAYS = set()
-SLOTS = {}
-EXTRA_EVENING = {D(2026, 12, 28), D(2026, 12, 30)}  # ➕ extra blocks so nothing is cut
-d0 = D(2026, 12, 19)
-while d0 <= D(2027, 1, 14):
-    if d0 in TRAVEL or d0 in OFF_DAYS:
-        pass
-    elif D(2026, 12, 19) <= d0 <= D(2026, 12, 22):
-        SLOTS[d0] = (FULL, [4] if d0 == D(2026, 12, 19) else [])  # Sat 19: last hour = Catch-up + weekly review
-    elif D(2026, 12, 24) <= d0 <= D(2027, 1, 6):
-        VACATION_DAYS.add(d0)
-        if d0 in (D(2026, 12, 24), D(2027, 1, 1)):
-            SLOTS[d0] = (MORNING, [])
-        elif d0 == D(2026, 12, 31):
-            SLOTS[d0] = (VACATION[:3], [])
-        elif d0 in EXTRA_EVENING:
-            SLOTS[d0] = (VACATION + [("20:15", "21:30")], [])
-        else:
-            SLOTS[d0] = (VACATION, [3] if d0.weekday() == 6 else [])
-    elif d0 == D(2027, 1, 14):
-        SLOTS[d0] = (HOME[:2], [])
-    else:
-        SLOTS[d0] = (HOME, [3] if d0.weekday() == 6 else [])
-    d0 += timedelta(days=1)
-
-START, EXAM = D(2026, 12, 10), D(2027, 1, 15)
-# Past-paper phase per subject (2 weeks before 15 Jan for Acc + Law; the others' exams are 18 Jan–20 Feb,
-# so their past-paper phase starts 4 Jan and keeps going after 15 Jan until their exam).
-PP_START = {"acc": D(2027, 1, 1), "law": D(2027, 1, 1), "math": D(2027, 1, 4), "micro": D(2027, 1, 4), "ba": D(2027, 1, 4), "pol": D(2027, 1, 4)}
+# ------------------------------------------------------------------ exams + windows (built backwards)
+EXAMS = {"acc": D(2027, 1, 15), "law": D(2027, 1, 20), "ba": D(2027, 1, 26), "micro": D(2027, 1, 28),
+         "math": D(2027, 2, 2), "pol": D(2027, 2, 4), "hist": D(2027, 2, 11)}
+EXAM_TIME = {"acc": ("09:15", "12:15")}  # the others: time not known yet (check StudentWeb)
+PP_START = {"law": D(2027, 1, 1), "acc": D(2027, 1, 4), "ba": D(2027, 1, 8), "micro": D(2027, 1, 10),
+            "math": D(2027, 1, 14), "pol": D(2027, 1, 18), "hist": D(2027, 1, 25)}
 CONTENT_DEADLINE = {s: PP_START[s] - timedelta(days=1) for s in PP_START}
-CONTENT_DEADLINE["acc"] = D(2026, 12, 30)
-WEIGHT = {"acc": 1.3, "law": 1.25, "math": 1.0, "micro": 1.0, "ba": 0.85, "pol": 0.9}
-PP_QUOTA = {"acc": 9, "law": 9, "math": 8, "micro": 8, "ba": 4, "pol": 3}  # blocks before 15 Jan (acc-p10 fixed on 14 Jan)
+PP_END = {s: EXAMS[s] - timedelta(days=1) for s in EXAMS}
+START, END = D(2026, 12, 19), max(EXAMS.values())
+WEIGHT = {"acc": 1.2, "law": 1.3, "math": 1.3, "micro": 1.3, "ba": 1.0, "pol": 0.9, "hist": 0.85}
+PP_PULL, PP_BASE, PP_EARLY = 3.0, 0.3, 0.12  # nearest exam first; small pull for early past papers once content is done
+
+def extend(s, n):  # more past-paper rounds so every window is full of past papers, never cut
+    q = PP[s]; k = len(q) + 1; r = 1
+    while len(q) < n:
+        if k % 2:
+            q.append((f"{s}-x{k:02d}", f"{SHORT[s]}: extra past paper #{r} — unseen or worst exam (timed)",
+                      "Pick an exam (or mock) you haven't written yet, or the one you scored worst on. Write it timed without notes, then correct. Log every mistake."))
+        else:
+            q.append((f"{s}-x{k:02d}", f"{SHORT[s]}: mistake list + weakest topic (#{r})",
+                      "Re-do every logged ✗ from the past papers so far, then the material of your weakest topic."))
+        r += k % 2 == 0; k += 1
+FINAL = {"acc": [x for x in PP["acc"] if x[0] == "acc-p10"][0]}
+PP["acc"] = [x for x in PP["acc"] if x[0] != "acc-p10"]
+for s in PP:
+    extend(s, 60)
+for s in EXAMS:
+    if s != "acc":
+        FINAL[s] = (f"{s}-final", f"{SHORT[s]}: final light review + pack (exam tomorrow)",
+                    "Light only: skim your mistake list, formula/one-pagers and flashcards. Check the exam time + room in StudentWeb, pack ID, student card, allowed aids. Early night.")
+
+# ------------------------------------------------------------------ slot templates (cram load)
+BIG = [("08:30", "10:30"), ("10:45", "12:45"), ("13:30", "15:30"), ("15:45", "17:45")]  # 19-21 Dec: 4 x 2h
+VAC_SLOTS = [("08:00", "10:15"), ("17:00", "19:15")]  # local time: each = 2 x 1h with a 15-min break -> 4 x 1h a day
+GYM_DAY = [("09:30", "11:30"), ("11:45", "13:45"), ("14:30", "16:30"), ("16:45", "18:45")]  # Mon-Thu: gym 07:00-09:00 from 5 Jan
+FRI = [("08:30", "10:30"), ("10:45", "12:45"), ("13:30", "15:30"), ("15:45", "17:45")]
+SAT = [("08:30", "10:30"), ("10:45", "12:45"), ("13:00", "15:00"), ("16:00", "18:00")]  # keeps 15:00-16:00 free (German lesson)
+SUN = [("08:30", "10:30"), ("10:45", "12:45"), ("13:30", "15:30"), ("15:45", "17:00")]  # last = Catch-up + weekly review
+AFTER_EXAM = [("14:30", "16:30"), ("16:45", "18:45")]
+
+PLAN, CUTTABLE, OPTIONAL = {}, set(), []
+TRAVEL = {D(2026, 12, 22): "✈️ Flight (11h) — no study blocks"}
+OFF_DAYS = {}
+TRIP_DAYS = {D(2026, 12, 12), D(2026, 12, 13)}
+VAC_FROM, VAC_TO = D(2026, 12, 23), D(2027, 1, 4)
+VACATION_DAYS = set()
+SLOTS = {}  # day -> list of (start, end, kind)  kind: None = auto, "catchup", "buffer", ("pin", subj, item)
+d0 = START
+while d0 < END:
+    exam_today = [s for s, e in EXAMS.items() if e == d0]
+    exam_tomorrow = [s for s, e in EXAMS.items() if e == d0 + timedelta(days=1)]
+    if d0 in TRAVEL:
+        pass
+    elif d0 <= D(2026, 12, 21):
+        SLOTS[d0] = [(a, b, None) for a, b in BIG]  # cram days before the flight
+    elif VAC_FROM <= d0 <= VAC_TO:
+        VACATION_DAYS.add(d0)
+        SLOTS[d0] = [(a, b, None) for a, b in (VAC_SLOTS[:1] if d0 == D(2026, 12, 25) else VAC_SLOTS)]  # Christmas: morning only
+    else:
+        wd = d0.weekday()
+        base = AFTER_EXAM if exam_today else GYM_DAY if wd <= 3 else FRI if wd == 4 else SAT if wd == 5 else SUN
+        if d0 > EXAMS["pol"] and not exam_tomorrow and wd != 6:
+            base = base[:3]  # only History left: 3 blocks a day, a breather after 2 heavy months
+        sl = [(a, b, None) for a, b in base]
+        if not exam_today and wd == 6:
+            sl[-1] = (sl[-1][0], sl[-1][1], "catchup")
+        if exam_tomorrow:
+            s = exam_tomorrow[0]
+            sl[-1] = (sl[-1][0], sl[-1][1], ("pin", s, FINAL[s]))
+        SLOTS[d0] = sl
+    d0 += timedelta(days=1)
 
 def mins(a, b):
     h1, m1 = map(int, a.split(":")); h2, m2 = map(int, b.split(":"))
     return (h2 * 60 + m2) - (h1 * 60 + m1)
 
 cq = {k: list(v) for k, v in QUEUE.items()}
-# blocks pinned to a given slot ("id:<task id>") are taken out of the auto-fill queue first
 PINNED = {k[3:]: None for slots in PLAN.values() for (_, _, _, k) in slots if k.startswith("id:")}
 for s_ in cq:
     for x in list(cq[s_]):
         if x[0] in PINNED:
             PINNED[x[0]] = x; cq[s_].remove(x)
 pq = {k: list(v) for k, v in PP.items()}
-acc_final = [x for x in pq["acc"] if x[0] == "acc-p10"][0]
-pq["acc"].remove(acc_final)
 pp_used = {k: 0 for k in PP}
+last_seen = {}
 tasks, days = [], {}
 
 def add(day, task):
@@ -285,28 +285,43 @@ def add(day, task):
 
 def place(day, a, b, subj, item, phase):
     tid, title, desc = item
+    extra = " Vacation block = 2 × 1h with a 15-min break in between." if day in VACATION_DAYS else " " + BREAKS
     add(day, {"id": tid, "subj": subj, "kind": "study", "phase": phase, "title": title,
-              "desc": desc + " " + BREAKS + " " + FLASH, "start": a, "end": b, "min": mins(a, b),
-              **({"cut": True} if tid in CUTTABLE else {}), **({"extraBlock": True} if a == "20:15" else {})})
+              "desc": desc + extra + " " + FLASH, "start": a, "end": b, "min": mins(a, b),
+              **({"cut": True} if tid in CUTTABLE else {})})
 
 def catchup(day, a, b):
     add(day, {"id": f"catchup-{day}", "subj": None, "kind": "catchup", "phase": None, "title": "Catch-up + weekly review",
               "desc": "1) Finish anything overdue (the dashboard's Overdue list). 2) Re-do this week's ✗ mistakes. 3) Tap 'Report to Claude' and paste it into /replan so the plan + calendar get updated.",
               "start": a, "end": b, "min": mins(a, b)})
 
+def buffer(day, a, b):
+    add(day, {"id": f"buffer-{day}-{a.replace(':','')}", "subj": None, "kind": "catchup", "phase": None,
+              "title": "⏳ Daily buffer: finish what slipped", "desc": "Finish any block that overran or got missed today. Nothing slipped? Flashcards or your weakest topic.",
+              "start": a, "end": b, "min": mins(a, b)})
+
 def pick(day, used_today, last):
     best, bs = None, 0
     for s in QUEUE:
+        if day >= EXAMS[s]:
+            continue
         if cq[s]:
             ph = "content"
             left = (CONTENT_DEADLINE[s] - day).days + 1
             score = len(cq[s]) / max(0.5, left) * WEIGHT[s]
-            if day > CONTENT_DEADLINE[s]:
+            if left <= 0:
                 score *= 10  # overdue content first
-        elif day >= PP_START[s] and pq[s] and pp_used[s] < PP_QUOTA[s]:
+            elif left <= len(cq[s]) + 1:
+                score *= 6  # little slack left before the past-paper window: content wins
+        elif day < PP_START[s]:
+            ph = "pastpaper"  # content done early -> early past papers, low priority
+            score = PP_EARLY * WEIGHT[s]
+        elif pq[s]:
             ph = "pastpaper"
-            left = (D(2027, 1, 14) - day).days + 1
-            score = (PP_QUOTA[s] - pp_used[s]) / max(0.5, left) * WEIGHT[s]
+            left = (PP_END[s] - day).days + 1
+            score = (PP_PULL / max(1, left) + PP_BASE) * WEIGHT[s]
+            if (day - last_seen.get(s, day)).days >= 2:
+                score *= 3  # no subject sits idle for 2+ days inside its past-paper window
         else:
             continue
         if s == last:
@@ -318,14 +333,14 @@ def pick(day, used_today, last):
     return best
 
 day = START
-while day < EXAM:
+while day <= END:
     used, last = [], None
     if day in PLAN:
         for (a, b, subj, kind) in PLAN[day]:
             if kind == "c":
-                if subj is None:
-                    subj, _ = pick(day, used, last)
                 place(day, a, b, subj, cq[subj].pop(0), "content"); used.append(subj); last = subj
+            elif kind == "catchup":
+                catchup(day, a, b)
             elif kind.startswith("id:"):
                 place(day, a, b, subj, PINNED[kind[3:]], "content"); used.append(subj); last = subj
             elif kind == "trip":
@@ -335,37 +350,37 @@ while day < EXAM:
                 add(day, {"id": f"class-{day}-{a.replace(':','')}", "subj": subj, "kind": "class", "phase": None,
                           "title": kind[6:], "desc": "", "start": a, "end": b, "min": mins(a, b)})
     elif day in SLOTS:
-        slots, special = SLOTS[day]
-        for i, (a, b) in enumerate(slots):
-            if i in special:
+        for (a, b, kind) in SLOTS[day]:
+            if kind == "catchup":
                 catchup(day, a, b); continue
-            if day == D(2027, 1, 14) and i == 0:
-                place(day, a, b, "acc", acc_final, "pastpaper"); continue
+            if kind == "buffer":
+                buffer(day, a, b); continue
+            if isinstance(kind, tuple):
+                place(day, a, b, kind[1], kind[2], "pastpaper"); last_seen[kind[1]] = day; continue
             p = pick(day, used, last)
             if p is None:
-                add(day, {"id": f"buffer-{day}-{a.replace(':','')}", "subj": None, "kind": "catchup", "phase": None,
-                          "title": "⏳ Buffer: overdue blocks or weakest topic", "desc": "Use it for anything overdue; otherwise your weakest topic.",
-                          "start": a, "end": b, "min": mins(a, b)})
-                continue
+                buffer(day, a, b); continue
             s, ph = p
             if ph == "content":
                 place(day, a, b, s, cq[s].pop(0), "content")
             else:
                 place(day, a, b, s, pq[s].pop(0), "pastpaper"); pp_used[s] += 1
-            used.append(s); last = s
+            used.append(s); last = s; last_seen[s] = day
     elif day in TRAVEL:
         add(day, {"id": f"travel-{day}", "subj": None, "kind": "note", "phase": None, "title": TRAVEL[day],
                   "desc": "Flashcards on the plane count — tick the flashcard task.", "start": "", "end": "", "min": 0})
-    elif day in OFF_DAYS:
-        add(day, {"id": f"off-{day}", "subj": None, "kind": "note", "phase": None, "title": OFF_DAYS[day], "desc": "", "start": "", "end": "", "min": 0})
+    for s, e in EXAMS.items():
+        if e == day:
+            a, b = EXAM_TIME.get(s, ("", ""))
+            nm = [x["name"] for x in SUBJECTS if x["id"] == s][0].upper()
+            add(day, {"id": f"exam-{s}", "subj": s, "kind": "exam", "phase": None,
+                      "title": f"{nm} EXAM" + (f" {a}–{b}" if a else " (check time + room in StudentWeb)"),
+                      "desc": "Bring ID, student card, allowed aids." + (" Pass/fail." if s == "acc" else ""), "start": a, "end": b, "min": 0})
     day += timedelta(days=1)
-
-add(EXAM, {"id": "exam-acc", "subj": "acc", "kind": "exam", "phase": None, "title": "ACCOUNTING EXAM 09:15–12:15",
-           "desc": "Pass/fail. Bring ID, student card, allowed calculator.", "start": "09:15", "end": "12:15", "min": 0})
 
 # ------------------------------------------------------------------ daily German (routine, not counted in progress)
 day = START
-while day < EXAM:
+while day < END:
     add(day, {"id": f"de-{day}", "subj": None, "kind": "routine", "phase": None, "title": "🇩🇪 German 30 min (Deutsch A1 app)",
               "desc": "Your daily German session in the Deutsch A1 app: https://aaronmarrache1-eng.github.io/deutsch-a1/", "start": "", "end": "", "min": 30})
     day += timedelta(days=1)
@@ -383,20 +398,20 @@ def studied(dt, back):
                 s.append(t["subj"])
     return s
 
-short = {s["id"]: s["short"] for s in SUBJECTS}
 day = START
-while day < EXAM:
+while day < END:
     if day in TRIP_DAYS or day in OFF_DAYS:
         day += timedelta(days=1); continue
     recent = studied(day, 3)
     if day.weekday() == 6:
         title, m = "🃏 Weekly flashcard sweep (30 min)", 30
-        desc = "Flashcards for EVERY subject: Micro Digressions, Law rules + article chains, Acc booking rules, Math formula sheet, BA readings + terms, PolSci. Anything you miss → star it for tomorrow."
+        desc = "Flashcards for EVERY subject still to come: Micro Digressions, Law rules + article chains, Acc booking rules, Math formula sheet, BA readings + terms, PolSci, History. Anything you miss → star it for tomorrow."
     elif day >= D(2027, 1, 1):
-        title, m = "🃏 Flashcards: mistake cards + Micro Digressions (20 min)", 20
-        desc = "Turn yesterday's past-paper mistakes into flashcards and review all mistake cards. Then 5 min Micro Digressions + 5 min BA terms."
+        title, m = "🃏 Flashcards: mistake cards + next exam (20 min)", 20
+        nxt = min((e, s) for s, e in EXAMS.items() if e > day)[1]
+        desc = f"Turn yesterday's past-paper mistakes into flashcards and review all mistake cards. Then 5 min {SHORT[nxt]} (next exam) + 5 min Micro Digressions."
     else:
-        names = [short[s] for s in recent if s != "micro"]
+        names = [SHORT[s] for s in recent if s != "micro"]
         title, m = "🃏 Flashcard review (20 min)", 20
         desc = ("Spaced review of the last 3 days: Micro Digressions (always, 5 min)" + (" + " + ", ".join(names) if names else "")
                 + " flashcards (ecoreps + your own BA reading cards). Do it on the train, the plane or right after breakfast.")
@@ -407,34 +422,39 @@ order = {t["id"]: t for t in tasks}
 for d_, ids in days.items():
     ids.sort(key=lambda i: (order[i]["start"] != "", order[i]["start"]))
 
-for tid, title, desc in OPTIONAL:  # extras: not on a day, shown in the Extras list
+for tid, title, desc in OPTIONAL:
     tasks.append({"id": tid, "subj": tid.split("-")[0], "kind": "study", "phase": "content", "title": title,
                   "desc": desc + " " + BREAKS + " " + FLASH, "start": "", "end": "", "min": 90, "date": "", "extra": True})
 left = {k: [x[0] for x in v] for k, v in cq.items() if v}
 assert not left, f"content not scheduled: {left}"
-pleft = {k: [x[1] for x in v] for k, v in pq.items() if v}
+ids = [t["id"] for t in tasks]
+assert len(ids) == len(set(ids)), "duplicate task ids"
 last_content = {s: max(t["date"] for t in tasks if t["subj"] == s and t["phase"] == "content" and t["date"]) for s in QUEUE}
+late = {s: d for s, d in last_content.items() if d > str(CONTENT_DEADLINE[s])}
 
 plan = {
-    "version": "2026-12-15.1",
-    "replannedOn": "2026-12-15",  # app: drop in-browser moves made under an older plan, days before this count as handled
-    "start": str(START), "ppStart": {s: str(v) for s, v in PP_START.items()}, "examDay": str(EXAM),
-    "contentDeadline": {s: str(v) for s, v in CONTENT_DEADLINE.items()}, "ppEnd": "2027-01-14", "pinned": ["acc-p10"],
+    "version": "2026-12-18.2",
+    "replannedOn": "2026-12-19",  # app: drop in-browser moves made under an older plan
+    "start": str(START), "ppStart": {s: str(v) for s, v in PP_START.items()}, "examDay": str(END), "end": str(END),
+    "exams": {s: str(v) for s, v in EXAMS.items()}, "ppEndBy": {s: str(v) for s, v in PP_END.items()},
+    "contentDeadline": {s: str(v) for s, v in CONTENT_DEADLINE.items()}, "ppEnd": str(END - timedelta(days=1)),
+    "vacation": [str(VAC_FROM), str(VAC_TO)],
+    "pinned": [FINAL[s][0] for s in FINAL],
     "subjects": SUBJECTS,
     "tasks": tasks, "days": days,
-    "afterExam": pleft,
+    "afterExam": {},
     "notes": [
-        "Replanned 15 Dec: Fri 11 afternoon missed (Law EbT Conclusion + GTC -> Thu 17 07:30, PolSci 3 -> Wed 16 07:30). Gym stopped, so Mon–Thu mornings are free from 07:30.",
-        "Plan starts 10 Dec. Heavy full days 19–22 Dec, vacation ~23 Dec–7 Jan at 3h morning + 3h evening (local time), Christmas off.",
-        "Past papers: Accounting + Law from 1 Jan, Math, Micro, BA, PolSci from 4 Jan (their exams are 18 Jan–20 Feb, so past papers continue after 15 Jan).",
-        "Nothing is cut. To fit everything (incl. all BA + PolSci past papers) a few days have an extra evening block (marked ➕ extra block).",
-        "Vacation dates are an estimate (23 Dec → 7 Jan). Tell Claude the real flights and the plan gets re-run.",
+        "Plan v2 (18 Dec), from your status update and built backwards from the exams: Acc 15 Jan, Law 20 Jan, BA 26 Jan, Micro 28 Jan, Math 2 Feb, PolSci 4 Feb, History 11 Feb.",
+        "Past papers / mock ONLY from: Law 1 Jan, Acc 4 Jan, BA 8 Jan, Micro 10 Jan, Math 14 Jan, PolSci 18 Jan, History 25 Jan. A subject whose content is done earlier may start past papers earlier.",
+        "Cram: 19–21 Dec = 4 × 2h. 22 Dec = flight. Vacation 23 Dec → 4 Jan: 4 × 1h a day as 2 sessions of 2 × 1h (local time), Christmas morning only. From 5 Jan: gym Mon–Thu 07–09, then 4 × 2h blocks.",
+        "Micro assumes 10 lecture slide decks + 10 exercise slide sets: tell Claude the real number. History blocks are placeholders until you say what material exists.",
+        "Day before every exam: final light review. Exam day: 2 afternoon blocks for the next exam. Sunday = Catch-up + weekly review.",
     ],
 }
 out = Path(__file__).resolve().parent.parent / "data" / "plan.js"
 out.write_text("window.PLAN = " + json.dumps(plan, ensure_ascii=False, indent=0) + ";\n")
-from collections import Counter
 print("tasks", len(tasks))
 print("content ends:", last_content)
-print("pp scheduled:", pp_used, "| after 15 Jan:", {k: len(v) for k, v in pleft.items()})
-print("buffers:", [t["date"] for t in tasks if t["id"].startswith("buffer")])
+print("LATE content:", late)
+print("pp scheduled:", pp_used)
+print("auto buffers:", [t["date"] for t in tasks if t["id"].startswith("buffer") and t["start"] not in ("17:45", "16:45")])

@@ -1,6 +1,6 @@
 # HSG Exams Tracker
 
-Static progress + on-track dashboard (Math, Micro, Private Law, Accounting, Political Science, Business Administration) from 10 Dec 2026 to the Accounting exam on 15 Jan 2027.
+Static progress + on-track dashboard (Math, Micro, Private Law, Accounting, Political Science, Business Administration, History) from 10 Dec 2026 to the last exam (History, 11 Feb 2027); built backwards from each subject's exam date.
 No build step; progress lives in the browser's localStorage (key `hsgTracker:v1`).
 
 - **Plan source:** `tools/build_plan.py` → `data/plan.js`. Task ids are stable (ticks are stored by id).

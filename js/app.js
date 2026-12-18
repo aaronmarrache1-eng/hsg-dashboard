@@ -37,6 +37,8 @@ const hm = m => m >= 60 ? `${Math.floor(m / 60)}h${m % 60 ? pad(m % 60) : ''}` :
 const toMin = s => { const [h, m] = s.split(':').map(Number); return h * 60 + m; };
 const toHM = m => `${pad(Math.floor(m / 60))}:${pad(m % 60)}`;
 const key = t => t.date + (t.start || '00:00');
+const ppEndOf = subj => (P.ppEndBy && P.ppEndBy[subj]) || P.ppEnd;
+const END = P.end || P.examDay;
 
 function toast(msg) { const t = $('#toast'); t.textContent = msg; t.classList.add('on'); clearTimeout(toast.h); toast.h = setTimeout(() => t.classList.remove('on'), 2200); }
 
@@ -69,8 +71,9 @@ function placeOn(d, task) {
   return en <= toMin('21:30') ? { start: toHM(st), end: toHM(en) } : { start: '', end: '' };
 }
 function findSlot(task, notBefore) {
-  const deadline = task.phase === 'content' ? P.contentDeadline[task.subj] : P.ppEnd;
-  const studyDays = Object.keys(BASECAP).filter(d => d >= notBefore && d <= P.ppEnd).sort();
+  const pe = ppEndOf(task.subj);
+  const deadline = task.phase === 'content' ? P.contentDeadline[task.subj] : pe;
+  const studyDays = Object.keys(BASECAP).filter(d => d >= notBefore && d <= pe).sort();
   // 1) a free Catch-up block before the deadline
   for (const d of studyDays) {
     if (d > deadline) break;
@@ -90,7 +93,7 @@ function findSlot(task, notBefore) {
     return { date: d, ...placeOn(d, task), via: 'extra' };
   }
   // 4) still no room: first day after the deadline with room (= late)
-  const late = studyDays.find(d => d > deadline && load(d) < BASECAP[d] + 1) || P.ppEnd;
+  const late = studyDays.find(d => d > deadline && load(d) < BASECAP[d] + 1) || pe;
   return { date: late, ...placeOn(late, task), late: true };
 }
 function setPos(id, pos, why) {
@@ -108,7 +111,7 @@ function insertBetween(task, start) {
   const preds = g.filter(x => seq(x.id) < seq(task.id)), succs = g.filter(x => seq(x.id) > seq(task.id));
   const lo = preds.reduce((m, x) => (key(x) > m ? key(x) : m), start);
   const hiT = succs.sort((x, y) => key(x).localeCompare(key(y)))[0];
-  const deadline = task.phase === 'content' ? P.contentDeadline[task.subj] : P.ppEnd;
+  const deadline = task.phase === 'content' ? P.contentDeadline[task.subj] : ppEndOf(task.subj);
   const loD = lo.slice(0, 10), hiD = hiT ? hiT.date : deadline;
   const days = Object.keys(BASECAP).filter(d => d >= loD && d <= hiD && d <= deadline).sort();
   const fits = (d, st) => { const ck = d + (st || '23:59'); return (lo.length === 10 ? d >= lo : ck > lo) && (!hiT || ck < key(hiT)); };
@@ -190,7 +193,7 @@ function subjStatus(sid) {
   const ppStart = P.ppStart[sid], deadline = P.contentDeadline[sid];
   const lastContent = content.map(t => t.date).sort().pop();
   const lateC = cLeft.filter(t => t.date > deadline);
-  const lateP = pp.filter(t => !isDone(t.id) && t.date > P.ppEnd);
+  const lateP = pp.filter(t => !isDone(t.id) && t.date > ppEndOf(sid));
   const moved = all.filter(t => S.moved[t.id] && !isDone(t.id)).length;
   let verdict;
   if (today >= ppStart && cLeft.some(t => t.date < today || t.date >= ppStart)) {
@@ -376,12 +379,12 @@ function progBar(done, total, expected, color, big = false) {
 function vSubjects() {
   const st = P.subjects.map(s => [s, subjStatus(s.id)]);
   const c = k => st.filter(([, x]) => x.state === k).length;
-  return `<h1>Are you on track?</h1><p class="sub">Blocks done vs. the original plan up to yesterday. Content first, then past papers only: Accounting + Law from 1 Jan, the rest from 4 Jan. Accounting exam 15 Jan.</p>
+  return `<h1>Are you on track?</h1><p class="sub">Blocks done vs. the original plan up to yesterday. Each subject: content first, then past papers only for the last 2–3 weeks before its exam.</p>
   ${(() => {
     const all = st.flatMap(([, x]) => x.all), done = all.filter(t => isDone(t.id)).length, exp = st.reduce((n, [, x]) => n + x.dueBefore.length, 0);
     const lastC = st.map(([, x]) => x.lastContent).sort().pop(), lastA = st.map(([, x]) => x.lastAll).sort().pop();
-    return `<div class="card"><b>Everything until 15 Jan</b>${progBar(done, all.length, exp, 'var(--ink)', true)}
-      <div class="kv"><b>All content done</b><span>${fmt(lastC, { weekday: 'short', day: 'numeric', month: 'long' })}</span><b>Everything done</b><span>${fmt(lastA, { weekday: 'short', day: 'numeric', month: 'long' })} (Accounting exam ${fmt(P.examDay, { day: 'numeric', month: 'short' })})</span></div></div>`;
+    return `<div class="card"><b>Everything until your last exam</b>${progBar(done, all.length, exp, 'var(--ink)', true)}
+      <div class="kv"><b>All content done</b><span>${fmt(lastC, { weekday: 'short', day: 'numeric', month: 'long' })}</span><b>Everything done</b><span>${fmt(lastA, { weekday: 'short', day: 'numeric', month: 'long' })} (last exam ${fmt(END, { day: 'numeric', month: 'short' })})</span></div></div>`;
   })()}
   <div class="sumgrid"><div><b style="color:var(--blue)">${c('blue')}</b>ahead</div><div><b style="color:var(--ok)">${c('ok')}</b>on track</div><div><b style="color:var(--bad)">${c('bad')}</b>behind</div></div>
   ${st.map(([s, x]) => {
@@ -390,6 +393,7 @@ function vSubjects() {
       <div class="head"><span style="font-size:24px">${s.emoji}</span><span class="nm">${s.name}</span><span class="pill ${x.state}">${x.label}</span></div>
       <div class="kv">
         ${s.before ? `<b>Done before 10 Dec</b><span>${esc(s.before)}</span>` : ''}
+        ${P.exams ? `<b>Exam</b><span>${fmt(P.exams[s.id], { weekday: 'short', day: 'numeric', month: 'short' })}</span>` : ''}
         <b>Content</b><span>${x.cDone.length}/${x.content.length} blocks <span class="small">(${Math.round(cp * 100)}%)</span></span>
         <b>Past papers</b><span>${x.ppDone}/${x.pp.length} blocks · from ${fmt(x.ppStart)}</span>
         <b>Planned to date</b><span>${x.dueBefore.length} blocks due before today, ${x.doneAll.length} done</span>
@@ -407,7 +411,7 @@ function vSubjects() {
 }
 
 function gantt() {
-  const start = P.start, end = P.examDay, span = diffDays(start, end) + 1;
+  const start = P.start, end = END, span = diffDays(start, end) + 1;
   const pos = d => Math.max(0, Math.min(100, diffDays(start, d) / span * 100));
   const rows = P.subjects.map(s => {
     const x = subjStatus(s.id);
@@ -419,22 +423,28 @@ function gantt() {
       <div class="g-seg c" style="left:${pos(cS)}%;width:${pos(cE) - pos(cS)}%;background:${s.color}"></div>
       <div class="g-seg p" style="left:${pos(x.ppStart)}%;width:${pos(pE) - pos(x.ppStart)}%;background:${s.color}"></div>
       <div class="g-done" style="left:${pos(cS)}%;width:${(pos(pE) - pos(cS)) * prog}%"></div>
+      ${P.exams ? `<div class="g-today" title="exam" style="left:${pos(P.exams[s.id])}%;background:#111;width:4px"></div>` : ''}
       <div class="g-today" style="left:${pos(today)}%"></div></div></div>`;
   }).join('');
-  return `<div class="card"><b>Timeline to 15 Jan</b>
-    <div class="legend"><span><i style="background:#999;opacity:.4"></i>content</span><span><i style="background:#999"></i>past papers only</span><span><i style="background:rgba(15,42,42,.65)"></i>your progress</span><span><i style="background:var(--bad);width:3px"></i>today</span></div>
+  return `<div class="card"><b>Timeline to ${fmt(END, { day: 'numeric', month: 'short' })}</b>
+    <div class="legend"><span><i style="background:#999;opacity:.4"></i>content</span><span><i style="background:#999"></i>past papers only</span><span><i style="background:rgba(15,42,42,.65)"></i>your progress</span><span><i style="background:var(--bad);width:3px"></i>today</span><span><i style="background:#555;width:4px"></i>exam</span></div>
     <div class="gantt">${rows}</div>
-    <div class="g-axis"><span>10 Dec</span><span>19 Dec</span><span>1 Jan</span><span>15 Jan 🎯</span></div></div>`;
+    <div class="g-axis"><span>${fmt(start, { day: 'numeric', month: 'short' })}</span><span>1 Jan</span><span>20 Jan</span><span>${fmt(END, { day: 'numeric', month: 'short' })} 🎯</span></div></div>`;
 }
 
+function weekTag(ds) {
+  const ex = P.exams ? P.subjects.filter(s => ds.includes(P.exams[s.id])).map(s => s.short) : [];
+  const vac = P.vacation && ds.some(d => d >= P.vacation[0] && d <= P.vacation[1]);
+  return (vac ? ' · 🌴 vacation' : '') + (ex.length ? ` · 🎯 exam: ${ex.join(', ')}` : '');
+}
 function vPlan() {
   const dates = Object.keys(DAYS).sort();
   const weeks = {};
   dates.forEach(d => { const dt = parse(d); const mon = iso(new Date(dt.getFullYear(), dt.getMonth(), dt.getDate() - ((dt.getDay() + 6) % 7))); (weeks[mon] = weeks[mon] || []).push(d); });
-  return `<h1>Plan</h1><p class="sub">Content first → past papers only (Acc + Law from 1 Jan, others from 4 Jan) → Accounting exam 15 Jan. Rescheduled blocks show 🔁. You can tick any task on any day.</p>
+  return `<h1>Plan</h1><p class="sub">Content first → past papers only (2–3 weeks before each exam) → exam. Rescheduled blocks show 🔁. You can tick any task on any day.</p>
   ${gantt()}
   ${P.notes.map(n => `<p class="small">• ${esc(n)}</p>`).join('')}
-  ${Object.entries(weeks).map(([mon, ds]) => `<div class="week"><h3>Week of ${fmt(mon, { day: 'numeric', month: 'short' })}${ds.some(d => d >= '2027-01-04') ? ' · past papers' : ds.some(d => d >= '2027-01-01') ? ' · past papers start' : ds.some(d => d >= '2026-12-24' && d <= '2027-01-07') ? ' · 🌴 vacation' : ''}</h3>
+  ${Object.entries(weeks).map(([mon, ds]) => `<div class="week"><h3>Week of ${fmt(mon, { day: 'numeric', month: 'short' })}${weekTag(ds)}</h3>
     ${ds.map(d => {
       const list = DAYS[d].map(i => T[i]);
       const tick = list.filter(t => !['note', 'exam'].includes(t.kind));
@@ -494,8 +504,9 @@ function render(top = false) {
   const v = $('#view');
   v.innerHTML = tab === 'subjects' ? vSubjects() : tab === 'plan' ? vPlan() : tab === 'log' ? vLog() : vToday();
   bindTasks(v);
-  const d = diffDays(today, P.examDay);
-  $('#count').textContent = d > 0 ? `🧾 Acc exam in ${d}d` : d === 0 ? '🧾 Exam today' : 'Exams period';
+  const nx = P.exams ? P.subjects.filter(s => P.exams[s.id] >= today).sort((a, b) => P.exams[a.id].localeCompare(P.exams[b.id]))[0] : null;
+  const d = nx ? diffDays(today, P.exams[nx.id]) : -1;
+  $('#count').textContent = !nx ? 'Exams done 🎉' : d === 0 ? `${nx.emoji} ${nx.short} exam today` : `${nx.emoji} ${nx.short} exam in ${d}d`;
   if ($('#logBtn')) $('#logBtn').onclick = () => openLog();
   if (tab === 'today') {
     $('#prevD').onclick = () => { viewDay = addDays(viewDay, -1); render(true); };
