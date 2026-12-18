@@ -397,6 +397,8 @@ function vToday() {
   ${viewDay === today ? (() => { const ex = Object.values(T).filter(t => t.isExtra && (!isDone(t.id) || S.done[t.id].on === today)); return ex.length ? `<div class="card" style="border-left:5px solid var(--blue);margin-top:14px"><b>➕ Extra — whenever you find time (${ex.filter(t => !isDone(t.id)).length})</b><p class="small">Not scheduled on a day. Do one when you have a free hour or finish early. Tick it when done.</p><div class="tasks">${ex.map(t => taskHTML(t)).join('')}</div></div>` : ''; })() : ''}
   ${viewDay === today && !closed && tick.length ? '<button class="btn ok wide" style="margin-top:14px" id="endBtn">✅ That\'s all for today</button>' : ''}
   ${viewDay === today && closed ? '<button class="btn ghost wide" style="margin-top:14px" id="endBtn">✅ Day closed — review again</button>' : ''}
+  ${viewDay === today ? `<button class="btn ${closed ? 'ok' : 'ghost'} wide" style="margin-top:8px" id="sendNow">📤 Send to Claude (updates your calendar)</button>` : ''}
+  ${viewDay === today && !S.reportTo ? '<div class="card" style="margin-top:10px"><b>✉️ One-time setup</b><p class="small">Add your e-mail so “Send to Claude” works. It stays on this device only.</p><button class="btn wide" id="mailSet2">Add my e-mail</button></div>' : ''}
   <button class="btn ghost wide" style="margin-top:10px" id="logBtn">📝 I did something else / extra</button>
   <p class="small" style="text-align:center;margin-top:10px">Tap a task for the exact ecoreps instructions. Anything you don't tick is rescheduled when you close the day (or automatically the next morning). Send the day to Claude and your Google Calendar follows.</p>`;
 }
@@ -517,7 +519,8 @@ function vLog() {
   return `<h1>Log & report</h1><p class="sub">When you study something other than the plan, log it here. Then send the report to Claude: it updates the plan and your Google Calendar.</p>
   <button class="btn wide" id="logBtn">📝 Log work I did</button>
   <div class="card"><b>📤 Report to Claude</b><p class="small">Copies what you ticked, what you did instead, what the dashboard rescheduled, and the status per subject${S.lastReport ? ` since your last report (${fmt(S.lastReport)})` : ''}. Paste it into Claude Code.</p>
-    <div class="row"><button class="btn ok grow" id="repBtn">Copy report</button><button class="btn ghost" id="repShow">Preview</button></div>
+    <button class="btn ok wide" id="sendLog" style="margin-bottom:8px">📤 Send to Claude by e-mail (updates your calendar)</button>
+    <div class="row"><button class="btn ghost grow" id="repBtn">Copy report</button><button class="btn ghost" id="repShow">Preview</button></div>
     <textarea id="repTxt" style="display:none;margin-top:10px;min-height:220px;font-size:13px" readonly></textarea></div>
   <h2>Logged work</h2>
   <div class="card loglist">${logs.map(l => `<div class="it"><div class="row"><b class="grow">${SUB[l.subj] ? SUB[l.subj].emoji + ' ' + SUB[l.subj].short : 'Other'} · ${l.min} min</b><span class="small">${fmt(l.on)}</span><button class="btn sm ghost" data-del="${l.id}">✕</button></div>
@@ -547,6 +550,8 @@ function render(top = false) {
     if ($('#toToday')) $('#toToday').onclick = () => { viewDay = today; render(); };
     if ($('#endBtn')) $('#endBtn').onclick = () => openEndDay(today);
     if ($('#sendDayBtn')) $('#sendDayBtn').onclick = () => sendDay(unsentDay());
+    if ($('#sendNow')) $('#sendNow').onclick = () => sendDay(today);
+    if ($('#mailSet2')) $('#mailSet2').onclick = () => { const v = (prompt('Your e-mail address (the day reports go to your own inbox; saved on this device only):') || '').trim(); if (/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v)) { S.reportTo = v; save(); render(); toast('Saved'); } else toast('No valid e-mail'); };
     if ($('#seenMv')) $('#seenMv').onclick = () => { S.seenMoves = S.moveLog.length; save(); render(); };
   }
   if (tab === 'log') {
@@ -559,6 +564,7 @@ function render(top = false) {
     v.querySelectorAll('[data-del]').forEach(b => b.onclick = () => { if (!confirm('Delete this log entry?')) return; S.logs = S.logs.filter(l => l.id !== b.dataset.del); save(); render(); });
     $('#exp').onclick = () => { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([JSON.stringify(S, null, 1)], { type: 'application/json' })); a.download = `hsg-tracker-${today}.json`; a.click(); };
     $('#imp').onchange = e => { const f = e.target.files[0]; if (!f) return; f.text().then(t => { try { const o = JSON.parse(t); if (!o.done) throw 0; localStorage.setItem(KEY, t); location.reload(); } catch (_) { toast('Not a valid backup'); } }); };
+    $('#sendLog').onclick = () => sendDay(today);
     $('#mailSet').onclick = () => { const v = (prompt('E-mail address for the day reports (saved on this device only):', S.reportTo || '') || '').trim(); if (/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v)) { S.reportTo = v; save(); render(); toast('Saved'); } };
     $('#unmv').onclick = () => { if (confirm('Put every task back on its original day? (Ticks are kept.)')) { S.moved = {}; S.usedCatch = {}; S.moveLog = []; S.seenMoves = 0; save(); location.reload(); } };
     $('#rst').onclick = () => { if (confirm('Delete ALL progress? Export a backup first if unsure.')) { localStorage.removeItem(KEY); location.reload(); } };
