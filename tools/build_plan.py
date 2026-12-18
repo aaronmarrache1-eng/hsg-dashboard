@@ -428,6 +428,25 @@ while day < END:
     add(day, {"id": f"fc-{day}", "subj": None, "kind": "flash", "phase": None, "title": title, "desc": desc, "start": "", "end": "", "min": m})
     day += timedelta(days=1)
 
+# --- 18 Dec (today, last teaching day): merged in from the Google Calendar (user, 18 Dec).
+# The calendar already had 4 study blocks today. Those 4 tasks move here from their v3 slots, and each freed
+# slot becomes a Catch-up block, so anything not done today has a place to go (nothing cut).
+TODAY = D(2026, 12, 18)
+EARLY = {"ba-s01": ("12:45", "14:00"), "pol-d01": ("14:15", "15:45"), "pol-d02": ("16:00", "17:30"), "acc-s03": ("17:30", "18:30")}
+for t in [x for x in tasks if x["id"] in EARLY]:
+    od, oa, ob = t["date"], t["start"], t["end"]
+    days[od].remove(t["id"])
+    add(D(*map(int, od.split("-"))), {"id": f"catchup-{od}-{oa.replace(':','')}", "subj": None, "kind": "catchup", "phase": None,
+        "title": "Catch-up: finish what slipped", "desc": "Free slot (its block was done early, on 18 Dec). Finish anything overdue first; nothing overdue → your weakest topic or flashcards.",
+        "start": oa, "end": ob, "min": mins(oa, ob)})
+    a_, b_ = EARLY[t["id"]]
+    t.update(start=a_, end=b_, min=mins(a_, b_))
+    tasks.remove(t); add(TODAY, t)
+for cid, a_, b_, title in (("class-2026-12-18-micro", "08:15", "10:00", "🏫 Micro exercises (class)"), ("class-2026-12-18-ba", "10:15", "12:00", "🏫 BA exercises (class)")):
+    add(TODAY, {"id": cid, "subj": None, "kind": "note", "phase": None, "title": title, "desc": "Class at HSG.", "start": a_, "end": b_, "min": mins(a_, b_)})
+add(TODAY, {"id": "de-2026-12-18", "subj": None, "kind": "routine", "phase": None, "title": "🇩🇪 German 30 min (Deutsch A1 app)", "desc": "Daily German.", "start": "", "end": "", "min": 30})
+add(TODAY, {"id": "fc-2026-12-18", "subj": None, "kind": "flash", "phase": None, "title": "🃏 Flashcard review (20 min)", "desc": "Flashcards for today's subjects (BA, PolSci, Accounting) + 5 min Micro Digressions.", "start": "", "end": "", "min": 20})
+
 order = {t["id"]: t for t in tasks}
 for d_, ids in days.items():
     ids.sort(key=lambda i: (order[i]["start"] != "", order[i]["start"]))
@@ -443,9 +462,9 @@ last_content = {s: max(t["date"] for t in tasks if t["subj"] == s and t["phase"]
 late = {s: d for s, d in last_content.items() if d > str(CONTENT_DEADLINE[s])}
 
 plan = {
-    "version": "2026-12-18.3",
-    "replannedOn": "2026-12-19",  # app: drop in-browser moves made under an older plan
-    "start": str(START), "ppStart": {s: str(v) for s, v in PP_START.items()}, "examDay": str(END), "end": str(END),
+    "version": "2026-12-18.4",
+    "replannedOn": "2026-12-18",  # app: drop in-browser moves made under an older plan
+    "start": str(TODAY), "ppStart": {s: str(v) for s, v in PP_START.items()}, "examDay": str(END), "end": str(END),
     "exams": {s: str(v) for s, v in EXAMS.items()}, "ppEndBy": {s: str(v) for s, v in PP_END.items()},
     "contentDeadline": {s: str(v) for s, v in CONTENT_DEADLINE.items()}, "ppEnd": str(END - timedelta(days=1)),
     "vacation": [str(VAC_FROM), str(VAC_TO)],
