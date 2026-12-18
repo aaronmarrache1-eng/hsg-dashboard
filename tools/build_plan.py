@@ -50,17 +50,17 @@ MATH = [
 # full exams 2022 + AS 2023, solutions in parts E-G). User (18 Dec): brief slide review BEFORE each workbook part.
 # Content = 3 brief slide reviews + workbook AS 2012-2018 + the liability sets. The newer cases (AS 2019-2021) and the two
 # full exams count as past papers (they are old exams) and go into the past-paper window.
-WB = "Workbook: solve each case on paper with the claim method (who wants what from whom on what grounds) + statute first, then check against the solutions part"
+WB = "Workbook in Claude Code: type /law-case {blk} (then /law-case next after each case). Answer each case like the exam: claim method (who wants what from whom on what legal basis), requirements one by one with the article, subsumption, conclusion. Claude grades it against the markscheme (structure, articles, key terms) and shows the model answer"
 LAW = [
     ("law-r01", "Law slides review (brief) 1: conclusion, validity, agency", "Skim YOUR lecture slides fast (max ~75 min, no notes rewriting): conclusion of contract + GTC, capacity, voidness (art. 19/20 CO), contestability (art. 21–31 CO), agency (art. 32–40 CO). Then workbook part A (Instructions on Solving Cases, p. 5–13): learn the 6-step test scheme + the agency scheme."),
-    ("law-b01", "Law Workbook: Contract Law AS 2012", WB + " (exercises p. 15, solutions p. 209). Missed rules → flashcards."),
-    ("law-b02", "Law Workbook: Contract Law AS 2013 + 2014", WB + " (p. 29 + 39, solutions p. 217 + 225). Missed rules → flashcards."),
+    ("law-b01", "Law Workbook: Contract Law AS 2012", WB.format(blk="law-b01") + " (7 cases, workbook p. 15). Missed rules → flashcards."),
+    ("law-b02", "Law Workbook: Contract Law AS 2013 + 2014", WB.format(blk="law-b02") + " (12 cases, p. 29 + 39). Missed rules → flashcards."),
     ("law-r02", "Law slides review (brief) 2: contract types, performance, breach", "Skim the slides fast (max ~75 min): contract qualification (sale, work, mandate, innominate), performance (art. 68 ff. CO), default, warranty for defects, art. 97 + 101 CO. Then workbook test scheme steps 4–6 once more."),
-    ("law-b03", "Law Workbook: Contract Law AS 2015 + 2016", WB + " (p. 49 + 59, solutions p. 231 + 237). Missed rules → flashcards."),
-    ("law-b04", "Law Workbook: Contract Law AS 2017 + 2018", WB + " (p. 73 + 83, solutions p. 245 + 253). Missed rules → flashcards."),
+    ("law-b03", "Law Workbook: Contract Law AS 2015 + 2016", WB.format(blk="law-b03") + " (10 cases, p. 49 + 59). Missed rules → flashcards."),
+    ("law-b04", "Law Workbook: Contract Law AS 2017 + 2018", WB.format(blk="law-b04") + " (12 cases, p. 73 + 83). Missed rules → flashcards."),
     ("law-r03", "Law slides review (brief) 3: liability / tort", "Skim the liability slides fast (max ~75 min): art. 41 ff. CO (fault liability: damage, unlawfulness, causation, fault), causal liabilities (art. 55, 56, 58 CO, product liability), contract vs tort (art. 97 vs 41). Write the tort scheme on one page."),
-    ("law-b05", "Law Workbook: Liability Spring 2020 + Autumn 2021", WB + " (part C p. 143 + 147, solutions part F p. 293 + 295)."),
-    ("law-b06", "Law Workbook: Liability Spring 2022 NHP + Spring 2022", WB + " (p. 151 + 155, solutions p. 297 + 299). Then write out every article chain you used onto flashcards."),
+    ("law-b05", "Law Workbook: Liability Spring 2020 + Autumn 2021", WB.format(blk="law-b05") + " (part C p. 143 + 147)."),
+    ("law-b06", "Law Workbook: Liability Spring 2022 NHP + Spring 2022", WB.format(blk="law-b06") + " (p. 151 + 155). Then /law-case status: put your most-missed articles onto flashcards."),
 ]
 # BA: all slides + readings, the case studies, then the mock and iterations.
 BA = [
@@ -465,7 +465,7 @@ last_content = {s: max(t["date"] for t in tasks if t["subj"] == s and t["phase"]
 late = {s: d for s, d in last_content.items() if d > str(CONTENT_DEADLINE[s])}
 
 plan = {
-    "version": "2026-12-18.7",
+    "version": "2026-12-18.8",
     "replannedOn": "2026-12-18",  # app: drop in-browser moves made under an older plan
     "start": str(TODAY), "ppStart": {s: str(v) for s, v in PP_START.items()}, "examDay": str(END), "end": str(END),
     "exams": {s: str(v) for s, v in EXAMS.items()}, "ppEndBy": {s: str(v) for s, v in PP_END.items()},
