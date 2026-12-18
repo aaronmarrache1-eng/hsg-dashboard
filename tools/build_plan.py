@@ -434,7 +434,8 @@ while day < END:
 TODAY = D(2026, 12, 18)
 # 18 Dec ~18:00 (user): none of today's 4 blocks got done (only the exercise classes), so they go back to their
 # v3 slots, which are free: BA 1 → 19 Dec 15:45, Acc 5+6 → 21 Dec 13:30, PolSci DLU 1 → 11 Jan, DLU 2 → 13 Jan.
-EARLY = {}
+# 18:00 (user): has 2h tonight → BA slides 1 moves to 18:00–20:00 today; its 19 Dec 15:45 slot becomes a Catch-up.
+EARLY = {"ba-s01": ("18:00", "20:00")}
 for t in [x for x in tasks if x["id"] in EARLY]:
     od, oa, ob = t["date"], t["start"], t["end"]
     days[od].remove(t["id"])
@@ -464,7 +465,7 @@ last_content = {s: max(t["date"] for t in tasks if t["subj"] == s and t["phase"]
 late = {s: d for s, d in last_content.items() if d > str(CONTENT_DEADLINE[s])}
 
 plan = {
-    "version": "2026-12-18.5",
+    "version": "2026-12-18.6",
     "replannedOn": "2026-12-18",  # app: drop in-browser moves made under an older plan
     "start": str(TODAY), "ppStart": {s: str(v) for s, v in PP_START.items()}, "examDay": str(END), "end": str(END),
     "exams": {s: str(v) for s, v in EXAMS.items()}, "ppEndBy": {s: str(v) for s, v in PP_END.items()},
