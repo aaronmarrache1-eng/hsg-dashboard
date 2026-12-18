@@ -111,3 +111,10 @@ textarea{min-height:80px;resize:vertical}
 .finish{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:10px}
 .finish div{background:var(--bg);border-radius:10px;padding:6px 8px;display:flex;flex-direction:column}
 .finish b{font-size:13.5px}
+
+.fcard{background:#faf8ff;border:2px solid #e6dcfa;border-radius:16px;padding:18px;margin-top:8px;min-height:180px;white-space:pre-line;font-size:17px;line-height:1.45}
+.fcard .fq{font-weight:700}.fcard hr{border:0;border-top:2px dashed #e6dcfa;margin:14px 0}
+.rate{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:12px}
+.rate .btn{flex-direction:column;gap:2px;padding:10px 4px}.rate .btn small{font-weight:500;font-size:11px;opacity:.85}
+.rate .btn:not(.bad):not(.warn):not(.ok){background:var(--blue)}
+.btn:disabled{opacity:.4}

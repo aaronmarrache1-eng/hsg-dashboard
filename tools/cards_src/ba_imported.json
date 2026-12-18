@@ -1,0 +1,2338 @@
+[
+{
+"id": "ba-9689dcaa",
+"s": "ba",
+"t": "L7 Marketing I",
+"u": "ba-s05",
+"q": "Possible value propositions\nValue proposition matrix (Value × Price): name the four value propositions. (all labels hidden)",
+"a": "More value, more price: More for more (e.g. Globus)\nMore value, same price: More for the same (e.g. Coop, Migros)\nSame value, less price: The same for less (e.g. Denner)\nLess value, much less price: Less for much less (e.g. Aldi, Lidl)\nThe \"???\" cells (more for less; same for same) are not sustainable or not a real proposition."
+},
+{
+"id": "ba-74261ffa",
+"s": "ba",
+"t": "L7 Marketing I",
+"u": "ba-s05",
+"q": "Possible value propositions: what goes under “Value: more · Price: more”?",
+"a": "More for more"
+},
+{
+"id": "ba-2ae5d6bd",
+"s": "ba",
+"t": "L7 Marketing I",
+"u": "ba-s05",
+"q": "Possible value propositions: what goes under “Value: more · Price: the same”?",
+"a": "More for the same"
+},
+{
+"id": "ba-2ea46637",
+"s": "ba",
+"t": "L7 Marketing I",
+"u": "ba-s05",
+"q": "Possible value propositions: what goes under “Value: the same · Price: less”?",
+"a": "The same for less"
+},
+{
+"id": "ba-68623f14",
+"s": "ba",
+"t": "L7 Marketing I",
+"u": "ba-s05",
+"q": "Possible value propositions: what goes under “Value: less · Price: less”?",
+"a": "Less for much less"
+},
+{
+"id": "ba-d2d570a1",
+"s": "ba",
+"t": "L7 Marketing I",
+"u": "ba-s05",
+"q": "Segmentation, targeting, differentiation, positioning\nSTDP framework: name the two phases, the centre goal and the four steps with what each does. (all labels hidden)",
+"a": "Select customers to serve:\n1. Segmentation: divide the total market into smaller segments\n2. Targeting: select the segment(s) to enter\nDecide on a value proposition:\n3. Differentiation: differentiate the market offering to create superior customer value\n4. Positioning: position the offering in the minds of target customers\nCentre: Create value for customers"
+},
+{
+"id": "ba-10c10b4f",
+"s": "ba",
+"t": "L7 Marketing I",
+"u": "ba-s05",
+"q": "Segmentation, targeting, differentiation, positioning: what goes under “Step 1”?",
+"a": "1. Segmentation: divide the total market into smaller segments"
+},
+{
+"id": "ba-b9875d7f",
+"s": "ba",
+"t": "L7 Marketing I",
+"u": "ba-s05",
+"q": "Segmentation, targeting, differentiation, positioning: what goes under “Step 2”?",
+"a": "2. Targeting: select the segment or segments to enter"
+},
+{
+"id": "ba-64047c46",
+"s": "ba",
+"t": "L7 Marketing I",
+"u": "ba-s05",
+"q": "Segmentation, targeting, differentiation, positioning: what goes under “Step 3”?",
+"a": "3. Differentiation: differentiate the market offering to create superior customer value"
+},
+{
+"id": "ba-01716ca3",
+"s": "ba",
+"t": "L7 Marketing I",
+"u": "ba-s05",
+"q": "Segmentation, targeting, differentiation, positioning: what goes under “Step 4”?",
+"a": "4. Positioning: position the market offering in the minds of target customers"
+},
+{
+"id": "ba-c13a6d5e",
+"s": "ba",
+"t": "L7 Marketing I",
+"u": "ba-s05",
+"q": "Creating and capturing value with marketing\nMarketing process: name the five stages (top row). (all labels hidden)",
+"a": "1. Understand the marketplace → 2. Design a marketing strategy → 3. Construct the marketing mix → 4. Engage and delight customers → 5. Marketing return on investment\nStages 1–4 create value for customers; stage 5 captures value from customers."
+},
+{
+"id": "ba-90666f6c",
+"s": "ba",
+"t": "L7 Marketing I",
+"u": "ba-s05",
+"q": "Differentiation towards competition\nDifferentiation towards competition: name the two strategies, what customers say in each zone, and the axis labels. (all labels hidden)",
+"a": "Left: \"Price / Volume Strategy\" → \"Purchase because it is cheaper\" (price advantage)\nRight: \"Preference Strategy\" → \"Purchase because it is better\" (value advantage)\nMiddle: \"Neither cheaper nor better\" → \"No purchase because it is neither cheaper nor better\""
+},
+{
+"id": "ba-ab2f280a",
+"s": "ba",
+"t": "L7 Marketing I",
+"u": "ba-s05",
+"q": "Optimal segmentation intensity\nOptimal segmentation intensity: name the two cost axes, the optimum and the three curves. (all labels hidden)",
+"a": "Left axis: Loss of profit from failure to segment · Right axis: Segmentation costs\nCurves: segmentation costs (rise with intensity), costs of profit lost (fall with intensity), overall costs of segmentation (U-shape)\nOptimal segmentation = minimum of the overall cost curve."
+},
+{
+"id": "ba-046f7234",
+"s": "ba",
+"t": "L7 Marketing I",
+"u": "ba-s05",
+"q": "Jobs: functional, emotional, social needs\nJobs-to-be-done: name the three types of needs and the question behind each. (all labels hidden)",
+"a": "Functional needs: What do I want to accomplish? (outcomes, efficiency, convenience, performance)\nEmotional needs: How do I want to feel? (enjoyment, confidence, security, excitement)\nSocial needs: How do I want others to see me? (status, belonging, recognition, identity)"
+},
+{
+"id": "ba-8015de2b",
+"s": "ba",
+"t": "L7 Marketing I",
+"u": "ba-s05",
+"q": "From positioning to brand image\nFrom positioning to brand image: name the three main boxes, the three channels in the middle, and the two head labels. (all labels hidden)",
+"a": "Positioning (how we see ourselves) → Communication and experience → Brand image (how customers see us)\nChannels: Marketing mix (product, promotion, place, price) · Brand experiences (usage, service, customer journeys) · External signals (reviews, word of mouth, media)"
+},
+{
+"id": "ba-ecc87f21",
+"s": "ba",
+"t": "L7 Marketing I",
+"u": "ba-s05",
+"q": "STDP (segmentation → positioning)\nExplain how to use the STDP process to design a marketing strategy. Give an example from the lecture.",
+"a": "What it's for: Designing a customer-driven marketing strategy = choosing whom to serve and how to create superior value.\n\nHow to use it:• Segment: split the market into groups with similar needs (geographic, demographic, psychographic, behavioural; e.g. with cluster analysis). Check the criteria: relevant to buying behaviour, actionable, measurable, accessible, stable, economically viable.\n• Target: pick segment(s) by market size, handling costs, strategic significance, fit and competition, and explicitly exclude other customers.\n• Differentiate: define points-of-parity (match competitors) and points-of-difference (unique, relevant, based on core competences).\n• Position: communicate it through marketing mix, brand experiences and external signals so that the brand image matches the positioning.\nExample (lecture): Patagonia. Points-of-parity: outdoor clothing, durability, functionality. Points-of-difference: environmental commitment, repair-oriented.\nExample (lecture): holiday market clustered into 4 segments (rest & relaxation, family holiday, curious hedonism, social matters) along push/pull motives."
+},
+{
+"id": "ba-9c75c24f",
+"s": "ba",
+"t": "L7 Marketing I",
+"u": "ba-s05",
+"q": "Value proposition matrix\nExplain how to use the value proposition matrix to position an offer against competitors. Give an example.",
+"a": "What it's for: Shows the possible combinations of value (benefits) and price, i.e. the answer to \"why should the customer buy from us?\"\n\nHow to use it:• Place your offer and competitors by value delivered vs. price charged.\n• Pick a winning proposition: more for more, more for the same, the same for less, or less for much less.\n• Avoid the \"???\" cells: same for same gives no reason to buy (\"neither cheaper nor better\"); more for less is hard to sustain.\n• Different segments can get different propositions.\nExample (lecture, Swiss retail): Globus = more for more · Coop/Migros = more for the same · Denner = the same for less · Aldi/Lidl = less for much less."
+},
+{
+"id": "ba-cc407eaf",
+"s": "ba",
+"t": "L7 Marketing I",
+"u": "ba-s05",
+"q": "Marketing myopia: what goes wrong (railroad example)?",
+"a": "Company defines itself by its product (\"railroad business\") instead of the customer need (\"transportation\") → it ignores substitutes (cars, trucks, airplanes) → others fill the growing need → customers move away → the company declines even though demand grew."
+},
+{
+"id": "ba-699d0700",
+"s": "ba",
+"t": "L7 Marketing I",
+"u": "ba-s05",
+"q": "Segmentation intensity: what happens as you segment more finely?",
+"a": "Smaller segments → better fit with needs → profit lost from not segmenting ↓, but segmentation costs ↑ (more programmes, less scale) → overall cost is U-shaped → optimum at the minimum, not at maximum segmentation."
+},
+{
+"id": "ba-4b974902",
+"s": "ba",
+"t": "L7 Marketing I",
+"u": "ba-s05",
+"q": "Differentiation: why do offers \"stuck in the middle\" fail?",
+"a": "Offer is neither cheaper (no price advantage) nor better (no value advantage) → no reason to buy → \"no purchase\" → low market success. Success needs either a price/volume strategy or a preference strategy."
+},
+{
+"id": "ba-be845d4a",
+"s": "ba",
+"t": "L7 Marketing I",
+"u": "ba-s05",
+"q": "From positioning to brand image: put the chain in order.",
+"a": "Positioning (how we see ourselves) → communication & experience (marketing mix, brand experiences, external signals) → brand image (how customers see us). Brand image, not objective quality, drives preference (Pepsi vs. Coke: blind test favours Pepsi, branded test favours Coke)."
+},
+{
+"id": "ba-55d582fc",
+"s": "ba",
+"t": "L7 Marketing I",
+"u": "ba-s05",
+"q": "Marketing (definition)",
+"a": "A process by which companies create value for customers and build strong customer relationships in order to capture value from customers in return."
+},
+{
+"id": "ba-8ef78233",
+"s": "ba",
+"t": "L7 Marketing I",
+"u": "ba-s05",
+"q": "Dual value creation",
+"a": "Marketing must create value for the customer and value for the company at the same time."
+},
+{
+"id": "ba-47944a33",
+"s": "ba",
+"t": "L7 Marketing I",
+"u": "ba-s05",
+"q": "Marketing as a corporate function vs. strategic orientation",
+"a": "Corporate function: one department with goals, strategies, measures, controlling.\nStrategic orientation (\"market orientation\"): the whole company is aligned to customers, competition and society."
+},
+{
+"id": "ba-3beeb400",
+"s": "ba",
+"t": "L7 Marketing I",
+"u": "ba-s05",
+"q": "Drucker on business purpose",
+"a": "The only valid purpose of a business is to create a customer; marketing is the whole business seen from the customer's point of view."
+},
+{
+"id": "ba-b0d4226c",
+"s": "ba",
+"t": "L7 Marketing I",
+"u": "ba-s05",
+"q": "Marketing myopia (Levitt)",
+"a": "Management's failure to recognise the scope of its business: defining the market by the product instead of the customer need."
+},
+{
+"id": "ba-8404339d",
+"s": "ba",
+"t": "L7 Marketing I",
+"u": "ba-s05",
+"q": "Understand the marketplace: two aspects",
+"a": "1. Market definition: in which market do we (want to) operate?\n2. Relevance of needs: which needs besides price drive the buying decision?"
+},
+{
+"id": "ba-f5d1143c",
+"s": "ba",
+"t": "L7 Marketing I",
+"u": "ba-s05",
+"q": "Jobs-to-be-done",
+"a": "People \"hire\" products to get a job done. Focus on what customers want to achieve in a situation, not on products. Jobs persist; solutions evolve."
+},
+{
+"id": "ba-46c62cf0",
+"s": "ba",
+"t": "L7 Marketing I",
+"u": "ba-s05",
+"q": "Mass marketing vs. segment-oriented marketing",
+"a": "Mass: one offer for the whole market.\nSegment-oriented: tailored offers for groups with similar needs."
+},
+{
+"id": "ba-3368c217",
+"s": "ba",
+"t": "L7 Marketing I",
+"u": "ba-s05",
+"q": "Benefits of differentiated marketing",
+"a": "Recognition in the market · customer involvement · higher customer value · higher marketing efficiency."
+},
+{
+"id": "ba-c2a863f4",
+"s": "ba",
+"t": "L7 Marketing I",
+"u": "ba-s05",
+"q": "Criteria for a successful segmentation",
+"a": "Relevance to buying behaviour · actionability · measurability · accessibility · stability over time · economic viability."
+},
+{
+"id": "ba-7b88ac62",
+"s": "ba",
+"t": "L7 Marketing I",
+"u": "ba-s05",
+"q": "Four segmentation approaches",
+"a": "Geographic (nations, regions, cities) · Demographic (age, life-cycle, gender, income…) · Psychographic (social class, lifestyle, personality) · Behavioural (occasions, benefits sought, user status, usage rate, loyalty)."
+},
+{
+"id": "ba-a2be6734",
+"s": "ba",
+"t": "L7 Marketing I",
+"u": "ba-s05",
+"q": "Cluster analysis (segmentation)",
+"a": "Multivariate method that groups customers by similarity of needs: maximum homogeneity within clusters, maximum heterogeneity between clusters."
+},
+{
+"id": "ba-5270a646",
+"s": "ba",
+"t": "L7 Marketing I",
+"u": "ba-s05",
+"q": "Criteria for choosing target segments",
+"a": "Market size (capacity, potential, volume, share) · handling costs · strategic significance; also fit, competition, existing relationships."
+},
+{
+"id": "ba-792e7850",
+"s": "ba",
+"t": "L7 Marketing I",
+"u": "ba-s05",
+"q": "Successful targeting: 3 steps",
+"a": "1. Segment the market → 2. Select target customers → 3. Exclude other customers (\"not doing it all\")."
+},
+{
+"id": "ba-a2613fa8",
+"s": "ba",
+"t": "L7 Marketing I",
+"u": "ba-s05",
+"q": "Unique customer value",
+"a": "Where relevant needs meet your own solution and are not covered by the competition."
+},
+{
+"id": "ba-692776eb",
+"s": "ba",
+"t": "L7 Marketing I",
+"u": "ba-s05",
+"q": "Points-of-parity vs. points-of-difference",
+"a": "POP: attributes shared with competitors (category or direct rivals); goal: neutralise competitors' PODs.\nPOD: attributes customers believe competitors do not offer; relevant to the target group, based on core competences."
+},
+{
+"id": "ba-ed105264",
+"s": "ba",
+"t": "L7 Marketing I",
+"u": "ba-s05",
+"q": "Brand functions for customers",
+"a": "Risk reduction · information efficiency · image (emotional and self-expressive). Image matters more in B2C; risk reduction and information efficiency matter more in B2B."
+},
+{
+"id": "ba-bdd7d22b",
+"s": "ba",
+"t": "L1 Fundamentals of Organizing",
+"u": "ba-s01",
+"q": "St. Gallen Management Model (SGMM)\nFill in the St. Gallen Management Model: environment, stakeholders & what each exchanges, ordering dimensions, processes, development modes. (all labels hidden)",
+"a": "Environment: Society, Nature, Technology, Politics, Law\nStakeholders: Competitors, Investors, Suppliers, Clients, State, Employees, Media\nWhat each stakeholder exchanges: Markt Share, Interests, Orders, Value, Taxes, Salary, Information\nOrdering dimensions: Governance, Strategy, Structure, Culture\nProcesses: Management Processes, Business Processes, Support Processes\nDevelopment modes: Renewal, Optimization\nCore of the model: Value Creation Processes"
+},
+{
+"id": "ba-af393b4a",
+"s": "ba",
+"t": "L1 Fundamentals of Organizing",
+"u": "ba-s01",
+"q": "St. Gallen Management Model (SGMM): what goes under “Environment”?",
+"a": "Society, Nature, Technology, Politics, Law"
+},
+{
+"id": "ba-2114f070",
+"s": "ba",
+"t": "L1 Fundamentals of Organizing",
+"u": "ba-s01",
+"q": "St. Gallen Management Model (SGMM): what goes under “Stakeholders”?",
+"a": "Competitors, Investors, Suppliers, Clients, State, Employees, Media"
+},
+{
+"id": "ba-fd6f0432",
+"s": "ba",
+"t": "L1 Fundamentals of Organizing",
+"u": "ba-s01",
+"q": "St. Gallen Management Model (SGMM): what goes under “What each stakeholder exchanges”?",
+"a": "Markt Share, Interests, Orders, Value, Taxes, Salary, Information"
+},
+{
+"id": "ba-85bdad0d",
+"s": "ba",
+"t": "L1 Fundamentals of Organizing",
+"u": "ba-s01",
+"q": "St. Gallen Management Model (SGMM): what goes under “Ordering dimensions”?",
+"a": "Governance, Strategy, Structure, Culture"
+},
+{
+"id": "ba-e31d912c",
+"s": "ba",
+"t": "L1 Fundamentals of Organizing",
+"u": "ba-s01",
+"q": "St. Gallen Management Model (SGMM): what goes under “Processes”?",
+"a": "Management Processes, Business Processes, Support Processes"
+},
+{
+"id": "ba-624e78d0",
+"s": "ba",
+"t": "L1 Fundamentals of Organizing",
+"u": "ba-s01",
+"q": "St. Gallen Management Model (SGMM): what goes under “Development modes”?",
+"a": "Renewal, Optimization"
+},
+{
+"id": "ba-f531cc9c",
+"s": "ba",
+"t": "L1 Fundamentals of Organizing",
+"u": "ba-s01",
+"q": "St. Gallen Management Model (SGMM): what goes under “Core of the model”?",
+"a": "Value Creation Processes"
+},
+{
+"id": "ba-8a40ce4f",
+"s": "ba",
+"t": "L5 Innovation I",
+"u": "ba-s04",
+"q": "Ansoff Matrix\nAnsoff Matrix: name the four growth strategies (Products: existing/new × Markets: existing/new). (all labels hidden)",
+"a": "Existing product, existing market: Market Penetration\nNew product, existing market: Product Development\nExisting product, new market: Market Development\nNew product, new market: Diversification"
+},
+{
+"id": "ba-d872e649",
+"s": "ba",
+"t": "L5 Innovation I",
+"u": "ba-s04",
+"q": "Ansoff Matrix: what goes under “Existing product, existing market”?",
+"a": "Market Penetration"
+},
+{
+"id": "ba-26bf9e13",
+"s": "ba",
+"t": "L5 Innovation I",
+"u": "ba-s04",
+"q": "Ansoff Matrix: what goes under “New product, existing market”?",
+"a": "Product Development"
+},
+{
+"id": "ba-82ff2832",
+"s": "ba",
+"t": "L5 Innovation I",
+"u": "ba-s04",
+"q": "Ansoff Matrix: what goes under “Existing product, new market”?",
+"a": "Market Development"
+},
+{
+"id": "ba-3031c92a",
+"s": "ba",
+"t": "L5 Innovation I",
+"u": "ba-s04",
+"q": "Ansoff Matrix: what goes under “New product, new market”?",
+"a": "Diversification"
+},
+{
+"id": "ba-8b94a997",
+"s": "ba",
+"t": "L4 Strategy II",
+"u": "ba-s03",
+"q": "SWOT analysis matrix\nSWOT matrix: name the rows/columns and the guiding question of each quadrant. (all labels hidden)",
+"a": "Rows / columns: Strengths, Weaknesses, Opportunities, Threats, Internal + Current, External + Future\nStrengths × Opportunities: Which resources and capabilities are defensible against competition in the long run?\nStrengths × Threats: Which key resources and capabilities could be imitated or substituted by competitors?\nWeaknesses × Opportunities: Which critical resources and capabilities do we lack that we could build or acquire?\nWeaknesses × Threats: Which critical resources or capabilities do competitors have that we depend on but cannot access?"
+},
+{
+"id": "ba-25902eca",
+"s": "ba",
+"t": "L4 Strategy II",
+"u": "ba-s03",
+"q": "SWOT analysis matrix: what goes under “Rows / columns”?",
+"a": "Strengths, Weaknesses, Opportunities, Threats, Internal + Current, External + Future"
+},
+{
+"id": "ba-58637b68",
+"s": "ba",
+"t": "L4 Strategy II",
+"u": "ba-s03",
+"q": "SWOT analysis matrix: what goes under “Strengths × Opportunities”?",
+"a": "Which resources and capabilities are defensible against competition in the long run?"
+},
+{
+"id": "ba-00b31daf",
+"s": "ba",
+"t": "L4 Strategy II",
+"u": "ba-s03",
+"q": "SWOT analysis matrix: what goes under “Strengths × Threats”?",
+"a": "Which key resources and capabilities could be imitated or substituted by competitors?"
+},
+{
+"id": "ba-42cb6541",
+"s": "ba",
+"t": "L4 Strategy II",
+"u": "ba-s03",
+"q": "SWOT analysis matrix: what goes under “Weaknesses × Opportunities”?",
+"a": "Which critical resources and capabilities do we lack that we could build or acquire?"
+},
+{
+"id": "ba-caf293a3",
+"s": "ba",
+"t": "L4 Strategy II",
+"u": "ba-s03",
+"q": "SWOT analysis matrix: what goes under “Weaknesses × Threats”?",
+"a": "Which critical resources or capabilities do competitors have that we depend on but cannot access?"
+},
+{
+"id": "ba-f98cfa95",
+"s": "ba",
+"t": "L6 Innovation II",
+"u": "ba-s04",
+"q": "Ecosystem matrix (Adner & Kapoor)\nEcosystem matrix (Adner & Kapoor): name both axes and the four substitution outcomes. (all labels hidden)",
+"a": "Axes: Ecosystem Extension Opportunity (Old Technology), Ecosystem Emergence Challenge (New Technology)\nLow emergence challenge, low extension opportunity: Fast Substitution\nLow emergence challenge, high extension opportunity: Prolonged Coexistence\nHigh emergence challenge, low extension opportunity: Delayed Takeoff\nHigh emergence challenge, high extension opportunity: Slowest Substitution"
+},
+{
+"id": "ba-9bc4dc1f",
+"s": "ba",
+"t": "L6 Innovation II",
+"u": "ba-s04",
+"q": "Ecosystem matrix (Adner & Kapoor): what goes under “Axes”?",
+"a": "Ecosystem Extension Opportunity (Old Technology), Ecosystem Emergence Challenge (New Technology)"
+},
+{
+"id": "ba-3e33375c",
+"s": "ba",
+"t": "L6 Innovation II",
+"u": "ba-s04",
+"q": "Ecosystem matrix (Adner & Kapoor): what goes under “Low emergence challenge, low extension opportunity”?",
+"a": "Fast Substitution"
+},
+{
+"id": "ba-848cb0ea",
+"s": "ba",
+"t": "L6 Innovation II",
+"u": "ba-s04",
+"q": "Ecosystem matrix (Adner & Kapoor): what goes under “Low emergence challenge, high extension opportunity”?",
+"a": "Prolonged Coexistence"
+},
+{
+"id": "ba-70938577",
+"s": "ba",
+"t": "L6 Innovation II",
+"u": "ba-s04",
+"q": "Ecosystem matrix (Adner & Kapoor): what goes under “High emergence challenge, low extension opportunity”?",
+"a": "Delayed Takeoff"
+},
+{
+"id": "ba-4069bd9b",
+"s": "ba",
+"t": "L6 Innovation II",
+"u": "ba-s04",
+"q": "Ecosystem matrix (Adner & Kapoor): what goes under “High emergence challenge, high extension opportunity”?",
+"a": "Slowest Substitution"
+},
+{
+"id": "ba-9a1fa2c8",
+"s": "ba",
+"t": "L4 Strategy II",
+"u": "ba-s03",
+"q": "VRIN framework\nVRIN: which four attributes must a resource have to be a source of competitive advantage? (all labels hidden)",
+"a": "Attractive features / high-in-demand: Valuable\nOnly a few firms possess / control access: Rare\nExpensive or difficult to imitate: Inimitable\nNo equivalent alternative available: Non-substitutable"
+},
+{
+"id": "ba-dd968cd2",
+"s": "ba",
+"t": "L4 Strategy II",
+"u": "ba-s03",
+"q": "VRIN framework: what goes under “Attractive features / high-in-demand”?",
+"a": "Valuable"
+},
+{
+"id": "ba-d7833a4f",
+"s": "ba",
+"t": "L4 Strategy II",
+"u": "ba-s03",
+"q": "VRIN framework: what goes under “Only a few firms possess / control access”?",
+"a": "Rare"
+},
+{
+"id": "ba-6e7161d9",
+"s": "ba",
+"t": "L4 Strategy II",
+"u": "ba-s03",
+"q": "VRIN framework: what goes under “Expensive or difficult to imitate”?",
+"a": "Inimitable"
+},
+{
+"id": "ba-db9562ed",
+"s": "ba",
+"t": "L4 Strategy II",
+"u": "ba-s03",
+"q": "VRIN framework: what goes under “No equivalent alternative available”?",
+"a": "Non-substitutable"
+},
+{
+"id": "ba-6a8739c4",
+"s": "ba",
+"t": "L4 Strategy II",
+"u": "ba-s03",
+"q": "VRIN and competitive outcomes\nCompetitive analysis (Barney): name the four questions in order and the outcome when the answer is \"No\" at each step. (all labels hidden)",
+"a": "Questions: Valuable?, Rare?, Inimitable?, Non-substitutable?\nNot valuable →: Competitive disadvantage\nValuable but not rare →: Competitive parity\nNot inimitable / not non-substitutable →: Temporary competitive advantage\nAll four = yes →: Sustainable Competitive Advantage"
+},
+{
+"id": "ba-7c7effcd",
+"s": "ba",
+"t": "L4 Strategy II",
+"u": "ba-s03",
+"q": "VRIN and competitive outcomes: what goes under “Questions”?",
+"a": "Valuable?, Rare?, Inimitable?, Non-substitutable?"
+},
+{
+"id": "ba-dd862b11",
+"s": "ba",
+"t": "L4 Strategy II",
+"u": "ba-s03",
+"q": "VRIN and competitive outcomes: what goes under “Not valuable →”?",
+"a": "Competitive disadvantage"
+},
+{
+"id": "ba-03505526",
+"s": "ba",
+"t": "L4 Strategy II",
+"u": "ba-s03",
+"q": "VRIN and competitive outcomes: what goes under “Valuable but not rare →”?",
+"a": "Competitive parity"
+},
+{
+"id": "ba-cd99e18b",
+"s": "ba",
+"t": "L4 Strategy II",
+"u": "ba-s03",
+"q": "VRIN and competitive outcomes: what goes under “Not inimitable / not non-substitutable →”?",
+"a": "Temporary competitive advantage"
+},
+{
+"id": "ba-603e1095",
+"s": "ba",
+"t": "L4 Strategy II",
+"u": "ba-s03",
+"q": "VRIN and competitive outcomes: what goes under “All four = yes →”?",
+"a": "Sustainable Competitive Advantage"
+},
+{
+"id": "ba-aaa501f2",
+"s": "ba",
+"t": "L5 Innovation I",
+"u": "ba-s04",
+"q": "VRIO + absorptive capacity\nUpdated model (Barney 1995): name the four VRIO elements and what is added to them. (all labels hidden)",
+"a": "VRIO: Valuable, Rare, Organized (to capture value), Inimitable\nAdded element: Absorptive Capacity"
+},
+{
+"id": "ba-4195a8e6",
+"s": "ba",
+"t": "L5 Innovation I",
+"u": "ba-s04",
+"q": "VRIO + absorptive capacity: what goes under “VRIO”?",
+"a": "Valuable, Rare, Organized (to capture value), Inimitable"
+},
+{
+"id": "ba-3dba0996",
+"s": "ba",
+"t": "L5 Innovation I",
+"u": "ba-s04",
+"q": "VRIO + absorptive capacity: what goes under “Added element”?",
+"a": "Absorptive Capacity"
+},
+{
+"id": "ba-e4453f03",
+"s": "ba",
+"t": "L3 Strategy I",
+"u": "ba-s03",
+"q": "Porter's five forces\nPorter's five forces: name all five forces and their sub-labels. (all labels hidden)",
+"a": "Centre: Industry Rivalry, Competitive Intensity\nTop: Threat of New Entry, Emergence of New Rivals\nLeft: Supplier Power, Bargaining Power of Critical Suppliers\nRight: Buyer Power, Bargaining Power of Key Customers\nBottom: Threat of Substitution, Alternative Products"
+},
+{
+"id": "ba-c626af86",
+"s": "ba",
+"t": "L3 Strategy I",
+"u": "ba-s03",
+"q": "Porter's five forces: what goes under “Centre”?",
+"a": "Industry Rivalry, Competitive Intensity"
+},
+{
+"id": "ba-f95442f3",
+"s": "ba",
+"t": "L3 Strategy I",
+"u": "ba-s03",
+"q": "Porter's five forces: what goes under “Top”?",
+"a": "Threat of New Entry, Emergence of New Rivals"
+},
+{
+"id": "ba-cf4751e2",
+"s": "ba",
+"t": "L3 Strategy I",
+"u": "ba-s03",
+"q": "Porter's five forces: what goes under “Left”?",
+"a": "Supplier Power, Bargaining Power of Critical Suppliers"
+},
+{
+"id": "ba-d12bda96",
+"s": "ba",
+"t": "L3 Strategy I",
+"u": "ba-s03",
+"q": "Porter's five forces: what goes under “Right”?",
+"a": "Buyer Power, Bargaining Power of Key Customers"
+},
+{
+"id": "ba-e145b7b9",
+"s": "ba",
+"t": "L3 Strategy I",
+"u": "ba-s03",
+"q": "Porter's five forces: what goes under “Bottom”?",
+"a": "Threat of Substitution, Alternative Products"
+},
+{
+"id": "ba-5dee6ca2",
+"s": "ba",
+"t": "L3 Strategy I",
+"u": "ba-s03",
+"q": "PESTEL model\nPESTEL: name the six factors and their examples (and the three inner rings). (all labels hidden)",
+"a": "Political: Political, Government Policy, Political Stability, Fiscal Policy\nEconomic: Economic, Economic growth, Exchange rates, Interest rates\nSocial: Social, Population, Demographics, Lifestyle\nTechnological: Technological, Technology Development, Automation, R&D Activities\nEnvironmental: Environmental, Weather, Climate, Environmental Policy\nLegal: Legal, Labor Law, Consumer Protection, Occupational Safety and Health Law\nInner rings: Industry, Strategic Group, Firm"
+},
+{
+"id": "ba-291f0e14",
+"s": "ba",
+"t": "L3 Strategy I",
+"u": "ba-s03",
+"q": "PESTEL model: what goes under “Political”?",
+"a": "Political, Government Policy, Political Stability, Fiscal Policy"
+},
+{
+"id": "ba-8bf2611e",
+"s": "ba",
+"t": "L3 Strategy I",
+"u": "ba-s03",
+"q": "PESTEL model: what goes under “Economic”?",
+"a": "Economic, Economic growth, Exchange rates, Interest rates"
+},
+{
+"id": "ba-e0143152",
+"s": "ba",
+"t": "L3 Strategy I",
+"u": "ba-s03",
+"q": "PESTEL model: what goes under “Social”?",
+"a": "Social, Population, Demographics, Lifestyle"
+},
+{
+"id": "ba-234cd66d",
+"s": "ba",
+"t": "L3 Strategy I",
+"u": "ba-s03",
+"q": "PESTEL model: what goes under “Technological”?",
+"a": "Technological, Technology Development, Automation, R&D Activities"
+},
+{
+"id": "ba-a5537cc0",
+"s": "ba",
+"t": "L3 Strategy I",
+"u": "ba-s03",
+"q": "PESTEL model: what goes under “Environmental”?",
+"a": "Environmental, Weather, Climate, Environmental Policy"
+},
+{
+"id": "ba-5fb0aebf",
+"s": "ba",
+"t": "L3 Strategy I",
+"u": "ba-s03",
+"q": "PESTEL model: what goes under “Legal”?",
+"a": "Legal, Labor Law, Consumer Protection, Occupational Safety and Health Law"
+},
+{
+"id": "ba-262d3b7d",
+"s": "ba",
+"t": "L3 Strategy I",
+"u": "ba-s03",
+"q": "PESTEL model: what goes under “Inner rings”?",
+"a": "Industry, Strategic Group, Firm"
+},
+{
+"id": "ba-34018f0b",
+"s": "ba",
+"t": "L1 Fundamentals of Organizing",
+"u": "ba-s01",
+"q": "Market vs. hierarchy (make or buy)\nTransaction cost graph: label the two curves and the costs of each. (all labels hidden)",
+"a": "Curves: Market, (buy), Hierarchy, (make)\nMarket costs: Costs for initiation, negotiation, execution, monitoring, and adjustment\nHierarchy costs: Costs for internal coordination, inefficiency due to a lack of competitive pressure, and risk taking\nx-axis: Scale, scope, and complexity of transaction"
+},
+{
+"id": "ba-8660d941",
+"s": "ba",
+"t": "L1 Fundamentals of Organizing",
+"u": "ba-s01",
+"q": "Market vs. hierarchy (make or buy): what goes under “Curves”?",
+"a": "Market, (buy), Hierarchy, (make)"
+},
+{
+"id": "ba-8c0ca01b",
+"s": "ba",
+"t": "L1 Fundamentals of Organizing",
+"u": "ba-s01",
+"q": "Market vs. hierarchy (make or buy): what goes under “Market costs”?",
+"a": "Costs for initiation, negotiation, execution, monitoring, and adjustment"
+},
+{
+"id": "ba-c7774e01",
+"s": "ba",
+"t": "L1 Fundamentals of Organizing",
+"u": "ba-s01",
+"q": "Market vs. hierarchy (make or buy): what goes under “Hierarchy costs”?",
+"a": "Costs for internal coordination, inefficiency due to a lack of competitive pressure, and risk taking"
+},
+{
+"id": "ba-a679641b",
+"s": "ba",
+"t": "L1 Fundamentals of Organizing",
+"u": "ba-s01",
+"q": "Market vs. hierarchy (make or buy): what goes under “x-axis”?",
+"a": "Scale, scope, and complexity of transaction"
+},
+{
+"id": "ba-cf9da749",
+"s": "ba",
+"t": "L2 Interorganizational Relationships",
+"u": "ba-s02",
+"q": "Hybrid governance (Williamson)\nWilliamson graph: label the three governance forms, their costs, and the x-axis. (all labels hidden)",
+"a": "Market: Cost of contracting, Market\nHybrid: Cost of cooperation, Hybrid\nHierarchy: Cost of organizing, Hierarchy\nx-axis: Asset specificity"
+},
+{
+"id": "ba-29f20972",
+"s": "ba",
+"t": "L2 Interorganizational Relationships",
+"u": "ba-s02",
+"q": "Hybrid governance (Williamson): what goes under “Market”?",
+"a": "Cost of contracting, Market"
+},
+{
+"id": "ba-c4c02489",
+"s": "ba",
+"t": "L2 Interorganizational Relationships",
+"u": "ba-s02",
+"q": "Hybrid governance (Williamson): what goes under “Hybrid”?",
+"a": "Cost of cooperation, Hybrid"
+},
+{
+"id": "ba-bce2eca8",
+"s": "ba",
+"t": "L2 Interorganizational Relationships",
+"u": "ba-s02",
+"q": "Hybrid governance (Williamson): what goes under “Hierarchy”?",
+"a": "Cost of organizing, Hierarchy"
+},
+{
+"id": "ba-1465888d",
+"s": "ba",
+"t": "L2 Interorganizational Relationships",
+"u": "ba-s02",
+"q": "Hybrid governance (Williamson): what goes under “x-axis”?",
+"a": "Asset specificity"
+},
+{
+"id": "ba-a33af86d",
+"s": "ba",
+"t": "L2 Interorganizational Relationships",
+"u": "ba-s02",
+"q": "Economies of scale, scope, learning & network effects\nName each type of economies from its mechanism and example. (all labels hidden)",
+"a": "Fixed costs spread over more units: Economies of scale\nShared resources/capabilities: Economies of scope\nLearning-curve effects: Economies of learning\nDemand-side economies of scale: Network effects"
+},
+{
+"id": "ba-1fa79d3a",
+"s": "ba",
+"t": "L2 Interorganizational Relationships",
+"u": "ba-s02",
+"q": "Economies of scale, scope, learning & network effects: what goes under “Fixed costs spread over more units”?",
+"a": "Economies of scale"
+},
+{
+"id": "ba-d6df5707",
+"s": "ba",
+"t": "L2 Interorganizational Relationships",
+"u": "ba-s02",
+"q": "Economies of scale, scope, learning & network effects: what goes under “Shared resources/capabilities”?",
+"a": "Economies of scope"
+},
+{
+"id": "ba-08aaa13e",
+"s": "ba",
+"t": "L2 Interorganizational Relationships",
+"u": "ba-s02",
+"q": "Economies of scale, scope, learning & network effects: what goes under “Learning-curve effects”?",
+"a": "Economies of learning"
+},
+{
+"id": "ba-9aed3ce0",
+"s": "ba",
+"t": "L2 Interorganizational Relationships",
+"u": "ba-s02",
+"q": "Economies of scale, scope, learning & network effects: what goes under “Demand-side economies of scale”?",
+"a": "Network effects"
+},
+{
+"id": "ba-d098f70a",
+"s": "ba",
+"t": "L4 Strategy II",
+"u": "ba-s03",
+"q": "Porter's value chain\nPorter's value chain: name the support activities, primary activities, and the outcome labels. (all labels hidden)",
+"a": "Support activities: Firm Infrastructure, (General Management), Human Resource Management, Technology Development, Procurement\nPrimary activities: Inbound Logistics, Operations, Outbound Logistics, Sales & Marketing, Service & Support\nLabels: Support Activities, Primary Activities, Cost Advantage?, Quality Advantage?"
+},
+{
+"id": "ba-097b459a",
+"s": "ba",
+"t": "L4 Strategy II",
+"u": "ba-s03",
+"q": "Porter's value chain: what goes under “Support activities”?",
+"a": "Firm Infrastructure, (General Management), Human Resource Management, Technology Development, Procurement"
+},
+{
+"id": "ba-7e29d523",
+"s": "ba",
+"t": "L4 Strategy II",
+"u": "ba-s03",
+"q": "Porter's value chain: what goes under “Primary activities”?",
+"a": "Inbound Logistics, Operations, Outbound Logistics, Sales & Marketing, Service & Support"
+},
+{
+"id": "ba-fc861964",
+"s": "ba",
+"t": "L4 Strategy II",
+"u": "ba-s03",
+"q": "Porter's value chain: what goes under “Labels”?",
+"a": "Support Activities, Primary Activities, Cost Advantage?, Quality Advantage?"
+},
+{
+"id": "ba-eca319b5",
+"s": "ba",
+"t": "L6 Innovation II",
+"u": "ba-s04",
+"q": "Rogers' adopter categories\nRogers' diffusion curve: name the five adopter categories and their percentages. (all labels hidden)",
+"a": "Categories: Innovators, Early adopters, Early majority, Late majority, Laggards\nPercentages: 2,5%, 13,5%, 34%, 16%"
+},
+{
+"id": "ba-549a31c6",
+"s": "ba",
+"t": "L6 Innovation II",
+"u": "ba-s04",
+"q": "Rogers' adopter categories: what goes under “Categories”?",
+"a": "Innovators, Early adopters, Early majority, Late majority, Laggards"
+},
+{
+"id": "ba-2635b2e0",
+"s": "ba",
+"t": "L6 Innovation II",
+"u": "ba-s04",
+"q": "Rogers' adopter categories: what goes under “Percentages”?",
+"a": "2,5%, 13,5%, 34%, 16%"
+},
+{
+"id": "ba-fbde19df",
+"s": "ba",
+"t": "L1 Fundamentals of Organizing",
+"u": "ba-s01",
+"q": "Value creation process\nValue creation process: inputs, transformation, outputs, and the definition of value. (all labels hidden)",
+"a": "Labor, Knowledge, Capital, Materials, Transformation Process, Products, Services, Solutions, Perceived Value, the benefit that customers attribute to a product, minus the costs of all the steps required to produce it."
+},
+{
+"id": "ba-b3a67c70",
+"s": "ba",
+"t": "L1 Fundamentals of Organizing",
+"u": "ba-s01",
+"q": "Disciplines of business administration\nName the seven disciplines of business administration around the value creation process. (all labels hidden)",
+"a": "Research & Development, Strategy, Marketing, Operations, Accounting & Control, Organizational Behavior"
+},
+{
+"id": "ba-8ffd00b4",
+"s": "ba",
+"t": "L1 Fundamentals of Organizing",
+"u": "ba-s01",
+"q": "The economic problem\nThe economic problem organizations solve: fill in the labels. (all labels hidden)",
+"a": "Needs and Desires, regularly exceed, Available Resources, Firms"
+},
+{
+"id": "ba-0b137e16",
+"s": "ba",
+"t": "L1 Fundamentals of Organizing",
+"u": "ba-s01",
+"q": "Assumptions of neoclassical economics\nList the four assumptions of neoclassical economics. (all labels hidden)",
+"a": "Homogeneous goods, Many sellers and buyers without market power, Complete information about prices, qualities, and alternative courses of action, Absence of transaction costs"
+},
+{
+"id": "ba-d20db906",
+"s": "ba",
+"t": "L1 Fundamentals of Organizing",
+"u": "ba-s01",
+"q": "Vertical integration\nVertical integration: name the three options shown (and the two economies below). (all labels hidden)",
+"a": "No integration, Forward integration, Backward integration, Economies of Scope, Economies of Learning"
+},
+{
+"id": "ba-5666b075",
+"s": "ba",
+"t": "L1 Fundamentals of Organizing",
+"u": "ba-s01",
+"q": "Drivers of transaction costs & hold-up\nName the three factors that influence transaction costs and the problem they lead to. (all labels hidden)",
+"a": "Asset Specificity, Uncertainty, Frequency, Hold-up Problem:"
+},
+{
+"id": "ba-144b9544",
+"s": "ba",
+"t": "L1 Fundamentals of Organizing",
+"u": "ba-s01",
+"q": "Hold-up game\nHold-up game: what is the subgame-perfect Nash equilibrium and which problem results? (all labels hidden)",
+"a": "exploits, does not invest, Underinvestment problem"
+},
+{
+"id": "ba-7d15b95f",
+"s": "ba",
+"t": "L2 Interorganizational Relationships",
+"u": "ba-s02",
+"q": "Forms of interorganizational governance\nName the five hybrid forms between market and hierarchy (low → high formal integration). (all labels hidden)",
+"a": "Consortium, Nonequity Alliance, Equity Alliance, Joint Venture, Merger & Acquisition, Hybrid"
+},
+{
+"id": "ba-c2dff65f",
+"s": "ba",
+"t": "L2 Interorganizational Relationships",
+"u": "ba-s02",
+"q": "Alliance governance mechanisms\nName the three alliance governance mechanisms. (all labels hidden)",
+"a": "Contracts, Trust & Reputation, Relational Norms"
+},
+{
+"id": "ba-82cea50b",
+"s": "ba",
+"t": "L2 Interorganizational Relationships",
+"u": "ba-s02",
+"q": "Contractual termination provisions\nName the three types of contractual termination provisions. (all labels hidden)",
+"a": "No contractual termination provisions, Unconditional termination rights, Conditional termination rights"
+},
+{
+"id": "ba-4af43d4f",
+"s": "ba",
+"t": "L2 Interorganizational Relationships",
+"u": "ba-s02",
+"q": "Termination rights trade-off\nTermination rights trade-off: what is on each side of the seesaw? (all labels hidden)",
+"a": "Safeguarding, Flexibility, Contracting costs, Instability"
+},
+{
+"id": "ba-02b9f778",
+"s": "ba",
+"t": "L2 Interorganizational Relationships",
+"u": "ba-s02",
+"q": "Interaction, dyad, portfolio, net, network\nLevels of network analysis (Ritter & Gemünden): name each level from its description. (all labels hidden)",
+"a": "Interaction, Dyad, Portfolio, Net, Network"
+},
+{
+"id": "ba-fb73901a",
+"s": "ba",
+"t": "L2 Interorganizational Relationships",
+"u": "ba-s02",
+"q": "Platform functions\nName the three ways digital platforms reduce transaction costs, and what each avoids/minimizes. (all labels hidden)",
+"a": "Match Making, Market Making, Trust Building, Reduces transaction costs, Avoids Adverse Selection, Minimizes Moral Hazard"
+},
+{
+"id": "ba-15ddb701",
+"s": "ba",
+"t": "L2 Interorganizational Relationships",
+"u": "ba-s02",
+"q": "One-sided vs. two-sided platform\nWhich platform type is shown at the top and which at the bottom? (all labels hidden)",
+"a": "One-Sided Platform, Two-Sided Platform"
+},
+{
+"id": "ba-b30fb5d0",
+"s": "ba",
+"t": "L2 Interorganizational Relationships",
+"u": "ba-s02",
+"q": "Direct vs. indirect network effects\nName both types of network effects and on which market side value increases. (all labels hidden)",
+"a": "Direct Network Effects, Indirect Network Effects, same market side, opposite market side"
+},
+{
+"id": "ba-88c7be5f",
+"s": "ba",
+"t": "L2 Interorganizational Relationships",
+"u": "ba-s02",
+"q": "Intermediation (Baligh & Richartz)\nIntermediation: how many transactions without and with an intermediary? What are the cost savings? (all labels hidden)",
+"a": "Without intermediary: m × n | with intermediary: m + n → cost savings = (m × n) − (m + n)"
+},
+{
+"id": "ba-6fdf8478",
+"s": "ba",
+"t": "L2 Interorganizational Relationships",
+"u": "ba-s02",
+"q": "Winner-takes-all dynamics\nWinner-takes-all: what is the positive feedback loop, and what are the counterforces? (all labels hidden)",
+"a": "More users attract more providers, More providers increase the value for users, multi-homing, (in)compatibility, data portability, and regulation"
+},
+{
+"id": "ba-686b6eca",
+"s": "ba",
+"t": "L3 Strategy I",
+"u": "ba-s03",
+"q": "What strategy is (and is not)\nWhat strategy is: name the five elements, and what strategy is NOT. (all labels hidden)",
+"a": "Activities designed to achieve unique market positioning., Decisions about what to do and what not to do, Differentiation from competitors, Capturing value in a sustainable way, Long-term commitments that are often irreversible, Operational effectiveness"
+},
+{
+"id": "ba-71bf2926",
+"s": "ba",
+"t": "L3 Strategy I",
+"u": "ba-s03",
+"q": "Core of strategy (Rumelt)\nThe core of strategy (Rumelt): three elements. (all labels hidden)",
+"a": "Rich Diagnosis, Guiding Policy, Coherent Action"
+},
+{
+"id": "ba-10ff8926",
+"s": "ba",
+"t": "L3 Strategy I",
+"u": "ba-s03",
+"q": "Economic moat\nEconomic moat: name the five sources of sustainable competitive advantage. (all labels hidden)",
+"a": "Economic Moat, Intangible Assets, Cost Advantage, Switching Costs, Network Effects, Efficient Scale"
+},
+{
+"id": "ba-213671c0",
+"s": "ba",
+"t": "L4 Strategy II",
+"u": "ba-s03",
+"q": "Market-based view vs. resource-based view\nName both views and the starting point of each chain. (all labels hidden)",
+"a": "Market-based view / industrial economics, Resource-based view, Industry Structure, A firm's resources and capabilities"
+},
+{
+"id": "ba-f55692ea",
+"s": "ba",
+"t": "L4 Strategy II",
+"u": "ba-s03",
+"q": "Tangible and intangible resources\nClassify resources: two types and their sub-categories. (all labels hidden)",
+"a": "Tangible, Intangible, Current Assets, Fixed Assets, Real Estate and Buildings, Personnel / Staff, Organizational, Relational, Technological"
+},
+{
+"id": "ba-4f4ccc0f",
+"s": "ba",
+"t": "L4 Strategy II",
+"u": "ba-s03",
+"q": "Explicit vs. tacit knowledge\nKnowledge-based view: name the two types of knowledge. (all labels hidden)",
+"a": "Explicit Knowledge, Tacit Knowledge"
+},
+{
+"id": "ba-b3092675",
+"s": "ba",
+"t": "L4 Strategy II",
+"u": "ba-s03",
+"q": "Dynamic capabilities\nDynamic capabilities (Teece): name the three steps. (all labels hidden)",
+"a": "Sensing, Seizing, Reconfiguring"
+},
+{
+"id": "ba-c5b1ea15",
+"s": "ba",
+"t": "L4 Strategy II",
+"u": "ba-s03",
+"q": "Absorptive capacity process\nAbsorptive capacity (Cohen & Levinthal): name the four steps. (all labels hidden)",
+"a": "Acquire, Assimilate, Transform, Exploit"
+},
+{
+"id": "ba-43f9663d",
+"s": "ba",
+"t": "L5 Innovation I",
+"u": "ba-s04",
+"q": "Types of ambidexterity\nName the three types of ambidexterity from their descriptions. (all labels hidden)",
+"a": "Sequential, Structural, Contextual"
+},
+{
+"id": "ba-de4ce03a",
+"s": "ba",
+"t": "L5 Innovation I",
+"u": "ba-s04",
+"q": "Ambidexterity → multidexterity\nMultidexterity: which three activities are combined, and what is each pairing called? (all labels hidden)",
+"a": "Exploitation, Exploration, Digital Transformation, Ambidexterity, Multidexterity"
+},
+{
+"id": "ba-125cff65",
+"s": "ba",
+"t": "L5 Innovation I",
+"u": "ba-s04",
+"q": "Ambidexterity: exploitation and exploration\nAmbidexterity combines which two activities? Which type of innovation goes with each? (all labels hidden)",
+"a": "Exploitation, Exploration, incremental innovation, radical innovation"
+},
+{
+"id": "ba-da313cfd",
+"s": "ba",
+"t": "L5 Innovation I",
+"u": "ba-s04",
+"q": "Diversification–performance curve (Palich et al.)\nDiversification–performance curve: label the three points on the x-axis. (all labels hidden)",
+"a": "Single, Related, Unrelated"
+},
+{
+"id": "ba-8a932e5c",
+"s": "ba",
+"t": "L5 Innovation I",
+"u": "ba-s04",
+"q": "Open innovation: outside-in and inside-out\nOpen innovation: name both directions and what each means. (all labels hidden)",
+"a": "Outside-in, External Knowledge Integration, Inside out, External Knowledge Utilization"
+},
+{
+"id": "ba-e395646d",
+"s": "ba",
+"t": "L6 Innovation II",
+"u": "ba-s04",
+"q": "Kondratieff cycles\nKondratieff cycles: which technologies drove each wave (1800, 1850, 1900, 1950, 1990)? (all labels hidden)",
+"a": "1800 steam engine, cotton, construction · 1850 railway, steel · 1900 electrotechnology, chemicals · 1950 petrochemicals, automobiles · 1990 information technology"
+},
+{
+"id": "ba-6a67520a",
+"s": "ba",
+"t": "L6 Innovation II",
+"u": "ba-s04",
+"q": "Adoption decision process\nRogers' adoption decision process: name the five stages in order. (all labels hidden)",
+"a": "Knowledge, Persuasion, Decision, Implementation, Confirmation"
+},
+{
+"id": "ba-627380d0",
+"s": "ba",
+"t": "L6 Innovation II",
+"u": "ba-s04",
+"q": "Cycle of dominant design\nCycle of dominant design (Anderson & Tushman): name the four phases. (all labels hidden)",
+"a": "Technological Discontinuity, Era of Ferment, Dominant Design, Era of Incremental Change"
+},
+{
+"id": "ba-57ed4289",
+"s": "ba",
+"t": "L6 Innovation II",
+"u": "ba-s04",
+"q": "Window of opportunity\nWindow of opportunity (Suarez et al.): label the two curves, the two peaks, and the period between them. (all labels hidden)",
+"a": "Window of Opportunity, Number of Categories, Number of Firms, Dominant Category, Dominant Design"
+},
+{
+"id": "ba-ca67cf8b",
+"s": "ba",
+"t": "L6 Innovation II",
+"u": "ba-s04",
+"q": "Technology S-curves (Adner & Kapoor)\nTechnology S-curves: label the two technologies and the two ecosystem forces. (all labels hidden)",
+"a": "Extension Opportunity (old tech), Emergence Challenge (new tech), Old Technology, New Technology"
+},
+{
+"id": "ba-a3055deb",
+"s": "ba",
+"t": "L1 Fundamentals of Organizing",
+"u": "ba-s01",
+"q": "Value creation process",
+"a": "Transformation of resources (labor, knowledge, capital, materials) into products, services, and solutions with a perceived value."
+},
+{
+"id": "ba-c1b68557",
+"s": "ba",
+"t": "L1 Fundamentals of Organizing",
+"u": "ba-s01",
+"q": "Disciplines of business administration (7)",
+"a": "Research & development, strategy, marketing, value creation, operations, accounting & control, organizational behavior."
+},
+{
+"id": "ba-df509ffb",
+"s": "ba",
+"t": "L1 Fundamentals of Organizing",
+"u": "ba-s01",
+"q": "St. Gallen Management Model (SGMM)",
+"a": "Value creation processes operating within a complex system of stakeholders."
+},
+{
+"id": "ba-9f954e3c",
+"s": "ba",
+"t": "L1 Fundamentals of Organizing",
+"u": "ba-s01",
+"q": "SGMM: Environment (5 spheres)",
+"a": "Society, nature, technology, politics, law."
+},
+{
+"id": "ba-cc49f9f1",
+"s": "ba",
+"t": "L1 Fundamentals of Organizing",
+"u": "ba-s01",
+"q": "SGMM: Stakeholders and what each one exchanges",
+"a": "Competitors → market share\nInvestors → interests\nSuppliers → orders\nState → taxes\nClients → value\nEmployees → salary\nMedia → information"
+},
+{
+"id": "ba-44d31f30",
+"s": "ba",
+"t": "L1 Fundamentals of Organizing",
+"u": "ba-s01",
+"q": "SGMM: Ordering dimensions (4)",
+"a": "Governance, strategy, structure, culture."
+},
+{
+"id": "ba-7896c126",
+"s": "ba",
+"t": "L1 Fundamentals of Organizing",
+"u": "ba-s01",
+"q": "SGMM: Processes (3)",
+"a": "Management processes, business processes, support processes."
+},
+{
+"id": "ba-5cb2cc52",
+"s": "ba",
+"t": "L1 Fundamentals of Organizing",
+"u": "ba-s01",
+"q": "SGMM: Development modes (2)",
+"a": "Renewal, optimization."
+},
+{
+"id": "ba-d9c5d6f3",
+"s": "ba",
+"t": "L1 Fundamentals of Organizing",
+"u": "ba-s01",
+"q": "Economic problem",
+"a": "Needs and desires regularly exceed available resources; firms coordinate value creation processes to meet demand with limited resources."
+},
+{
+"id": "ba-e3705569",
+"s": "ba",
+"t": "L1 Fundamentals of Organizing",
+"u": "ba-s01",
+"q": "Division of labor and specialization",
+"a": "Source of organizational efficiency (Adam Smith)."
+},
+{
+"id": "ba-f67e3382",
+"s": "ba",
+"t": "L1 Fundamentals of Organizing",
+"u": "ba-s01",
+"q": "Economies of scale vs. economies of learning (L1 short version)",
+"a": "Scale: advantages of size.\nLearning: advantages of practice."
+},
+{
+"id": "ba-ee6af760",
+"s": "ba",
+"t": "L1 Fundamentals of Organizing",
+"u": "ba-s01",
+"q": "Business administration (as a science)",
+"a": "An empirical science dedicated to identifying the patterns of human behavior that drive business success; the goal is to derive generalizable insights."
+},
+{
+"id": "ba-e1d58295",
+"s": "ba",
+"t": "L1 Fundamentals of Organizing",
+"u": "ba-s01",
+"q": "Assumptions of neoclassical economics (4)",
+"a": "1. Homogeneous goods\n2. Many sellers and buyers without market power\n3. Complete information about prices, qualities, and alternative courses of action\n4. Absence of transaction costs"
+},
+{
+"id": "ba-9f3609cc",
+"s": "ba",
+"t": "L1 Fundamentals of Organizing",
+"u": "ba-s01",
+"q": "Transaction costs",
+"a": "Costs incurred by every transaction for initiation, negotiation, execution, monitoring, and adjustment."
+},
+{
+"id": "ba-114a1149",
+"s": "ba",
+"t": "L1 Fundamentals of Organizing",
+"u": "ba-s01",
+"q": "Transaction cost economics (Coase)",
+"a": "Whether a transaction occurs through the market (externally sourced) or within the firm (internally sourced) depends on where transaction costs are lower."
+},
+{
+"id": "ba-aa2eb262",
+"s": "ba",
+"t": "L1 Fundamentals of Organizing",
+"u": "ba-s01",
+"q": "Market (buy): which costs?",
+"a": "Costs for initiation, negotiation, execution, monitoring, and adjustment."
+},
+{
+"id": "ba-50d8c8e6",
+"s": "ba",
+"t": "L1 Fundamentals of Organizing",
+"u": "ba-s01",
+"q": "Hierarchy (make): which costs?",
+"a": "Costs for internal coordination, inefficiency due to a lack of competitive pressure, and risk taking."
+},
+{
+"id": "ba-549924c0",
+"s": "ba",
+"t": "L1 Fundamentals of Organizing",
+"u": "ba-s01",
+"q": "No integration",
+"a": "The firm covers only its own stage of the value chain."
+},
+{
+"id": "ba-63ff7152",
+"s": "ba",
+"t": "L1 Fundamentals of Organizing",
+"u": "ba-s01",
+"q": "Forward integration",
+"a": "The firm also takes over the following stage of the value chain (downstream)."
+},
+{
+"id": "ba-75095516",
+"s": "ba",
+"t": "L1 Fundamentals of Organizing",
+"u": "ba-s01",
+"q": "Backward integration",
+"a": "The firm also takes over the preceding stage of the value chain (upstream)."
+},
+{
+"id": "ba-351f0384",
+"s": "ba",
+"t": "L1 Fundamentals of Organizing",
+"u": "ba-s01",
+"q": "Economies of scope",
+"a": "Producing multiple related products together is cheaper than producing them separately (shared resources/capabilities)."
+},
+{
+"id": "ba-04cf77d7",
+"s": "ba",
+"t": "L1 Fundamentals of Organizing",
+"u": "ba-s01",
+"q": "Asset specificity",
+"a": "Degree to which investments or services can be used only for a specific transaction."
+},
+{
+"id": "ba-8fc84ece",
+"s": "ba",
+"t": "L1 Fundamentals of Organizing",
+"u": "ba-s01",
+"q": "Uncertainty (transaction cost driver)",
+"a": "Degree to which the future conditions, actions, or outcomes of a transaction cannot be reliably predicted."
+},
+{
+"id": "ba-f301aa3e",
+"s": "ba",
+"t": "L1 Fundamentals of Organizing",
+"u": "ba-s01",
+"q": "Frequency (transaction cost driver)",
+"a": "Number of times or the regularity with which a specific transaction is repeated."
+},
+{
+"id": "ba-1741d57a",
+"s": "ba",
+"t": "L1 Fundamentals of Organizing",
+"u": "ba-s01",
+"q": "Hold-up problem",
+"a": "When asset specificity is high, one party may be exposed to the other party's opportunism after an investment has been made. The other party can demand a renegotiation because switching would be too costly."
+},
+{
+"id": "ba-e8fc49fc",
+"s": "ba",
+"t": "L1 Fundamentals of Organizing",
+"u": "ba-s01",
+"q": "Subgame-perfect Nash equilibrium of the hold-up game",
+"a": "B exploits, so A does not invest."
+},
+{
+"id": "ba-6dfd386f",
+"s": "ba",
+"t": "L1 Fundamentals of Organizing",
+"u": "ba-s01",
+"q": "Underinvestment problem",
+"a": "The supplier does not make the transaction-specific investment because it anticipates being exploited."
+},
+{
+"id": "ba-20c9ad31",
+"s": "ba",
+"t": "L2 Interorganizational Relationships",
+"u": "ba-s02",
+"q": "Hybrid governance",
+"a": "Form of governance between market and hierarchy (Williamson, 1985)."
+},
+{
+"id": "ba-d797dd6a",
+"s": "ba",
+"t": "L2 Interorganizational Relationships",
+"u": "ba-s02",
+"q": "Williamson: cost type of market, hybrid, hierarchy",
+"a": "Market → cost of contracting\nHybrid → cost of cooperation\nHierarchy → cost of organizing"
+},
+{
+"id": "ba-a80f94ee",
+"s": "ba",
+"t": "L2 Interorganizational Relationships",
+"u": "ba-s02",
+"q": "Consortium",
+"a": "Several partners pool their resources for a joint, often capital-intensive project."
+},
+{
+"id": "ba-3b8120c7",
+"s": "ba",
+"t": "L2 Interorganizational Relationships",
+"u": "ba-s02",
+"q": "Nonequity alliance",
+"a": "Contractual cooperation without equity participation: licenses, supply agreements, R&D partnerships."
+},
+{
+"id": "ba-3b32b554",
+"s": "ba",
+"t": "L2 Interorganizational Relationships",
+"u": "ba-s02",
+"q": "Equity alliance",
+"a": "Contractual cooperation involving mutual or unilateral equity participation."
+},
+{
+"id": "ba-1d002a5e",
+"s": "ba",
+"t": "L2 Interorganizational Relationships",
+"u": "ba-s02",
+"q": "Joint venture",
+"a": "A jointly established company with shared ownership and risk."
+},
+{
+"id": "ba-a29e4d2f",
+"s": "ba",
+"t": "L2 Interorganizational Relationships",
+"u": "ba-s02",
+"q": "Merger & acquisition",
+"a": "Combining into a single entity or integrating one into the other."
+},
+{
+"id": "ba-1a02a380",
+"s": "ba",
+"t": "L2 Interorganizational Relationships",
+"u": "ba-s02",
+"q": "Strategic alliance (Gulati, 1995)",
+"a": "A purposive relationship between two or more legally independent firms that involves the exchange, sharing, or co-development of resources or capabilities to jointly fulfill tasks and achieve mutually relevant benefits."
+},
+{
+"id": "ba-bc3baba9",
+"s": "ba",
+"t": "L2 Interorganizational Relationships",
+"u": "ba-s02",
+"q": "Alliance governance: Contracts",
+"a": "Explicit rules govern contributions, returns, exit options, and dispute resolution."
+},
+{
+"id": "ba-ced5a2f6",
+"s": "ba",
+"t": "L2 Interorganizational Relationships",
+"u": "ba-s02",
+"q": "Alliance governance: Trust & reputation",
+"a": "Repeated interactions build trust and reliability."
+},
+{
+"id": "ba-cc5d21c0",
+"s": "ba",
+"t": "L2 Interorganizational Relationships",
+"u": "ba-s02",
+"q": "Alliance governance: Relational norms",
+"a": "Shared values and norms create clarity regarding fair behavior, even in unforeseen situations."
+},
+{
+"id": "ba-892130ee",
+"s": "ba",
+"t": "L2 Interorganizational Relationships",
+"u": "ba-s02",
+"q": "No contractual termination provisions",
+"a": "Terminate only in the event of a material breach; otherwise, claims for damages may be asserted."
+},
+{
+"id": "ba-c6823855",
+"s": "ba",
+"t": "L2 Interorganizational Relationships",
+"u": "ba-s02",
+"q": "Conditional termination rights",
+"a": "Terminate for specified reasons that both parties agree on ex ante."
+},
+{
+"id": "ba-9b3712fb",
+"s": "ba",
+"t": "L2 Interorganizational Relationships",
+"u": "ba-s02",
+"q": "Unconditional termination rights",
+"a": "Terminate for any or no reason, possibly contingent on a period of notice."
+},
+{
+"id": "ba-23899823",
+"s": "ba",
+"t": "L2 Interorganizational Relationships",
+"u": "ba-s02",
+"q": "Termination rights trade-off",
+"a": "Safeguarding and flexibility versus contracting costs and instability."
+},
+{
+"id": "ba-586fd546",
+"s": "ba",
+"t": "L2 Interorganizational Relationships",
+"u": "ba-s02",
+"q": "Interaction",
+"a": "A single exchange."
+},
+{
+"id": "ba-508f4b45",
+"s": "ba",
+"t": "L2 Interorganizational Relationships",
+"u": "ba-s02",
+"q": "Portfolio",
+"a": "Similar relationships a firm has with other organizations."
+},
+{
+"id": "ba-5b8177fa",
+"s": "ba",
+"t": "L2 Interorganizational Relationships",
+"u": "ba-s02",
+"q": "Network (Ritter & Gemünden, 2003)",
+"a": "A whole structure of an industry or market."
+},
+{
+"id": "ba-91cfa44a",
+"s": "ba",
+"t": "L2 Interorganizational Relationships",
+"u": "ba-s02",
+"q": "Match making (platform function)",
+"a": "Connects buyers and sellers who would otherwise struggle to find each other; reduces search costs (algorithms, filters, recommendations). → Reduces transaction costs."
+},
+{
+"id": "ba-3dd6fffa",
+"s": "ba",
+"t": "L2 Interorganizational Relationships",
+"u": "ba-s02",
+"q": "Market making (platform function)",
+"a": "Sets the rules, prices, and standards that let transactions happen smoothly; balances supply and demand. → Avoids adverse selection."
+},
+{
+"id": "ba-a39fb289",
+"s": "ba",
+"t": "L2 Interorganizational Relationships",
+"u": "ba-s02",
+"q": "Trust building (platform function)",
+"a": "Reduces uncertainty between strangers (ratings, reviews, verification); enforces accountability (guarantees, dispute resolution, reputation systems). → Minimizes moral hazard."
+},
+{
+"id": "ba-8a07efc6",
+"s": "ba",
+"t": "L2 Interorganizational Relationships",
+"u": "ba-s02",
+"q": "One-sided platform",
+"a": "Bundles almost exclusively self-produced content; facilitates transactions with only one external side (e.g., Disney+)."
+},
+{
+"id": "ba-da65ec5d",
+"s": "ba",
+"t": "L2 Interorganizational Relationships",
+"u": "ba-s02",
+"q": "Two-sided platform",
+"a": "Connects independent suppliers (complementors) and customers; creates indirect network effects between both sides (e.g., booking.com)."
+},
+{
+"id": "ba-85b40767",
+"s": "ba",
+"t": "L2 Interorganizational Relationships",
+"u": "ba-s02",
+"q": "Economies of scale (full definition)",
+"a": "Average cost per unit falls as total output volume increases (fixed costs spread over more units)."
+},
+{
+"id": "ba-9a4362b2",
+"s": "ba",
+"t": "L2 Interorganizational Relationships",
+"u": "ba-s02",
+"q": "Economies of learning (full definition)",
+"a": "Unit costs fall as cumulative production experience grows (learning curve effects)."
+},
+{
+"id": "ba-9fc49fd3",
+"s": "ba",
+"t": "L2 Interorganizational Relationships",
+"u": "ba-s02",
+"q": "Network effects",
+"a": "Demand-side economies of scale: a product/service becomes more valuable as more people use it (marginal utility increase)."
+},
+{
+"id": "ba-5c76d7d0",
+"s": "ba",
+"t": "L2 Interorganizational Relationships",
+"u": "ba-s02",
+"q": "Direct network effects (+ formula)",
+"a": "Value increases with the number of users on the same market side (e.g., WhatsApp).\nConnections: n × (n − 1) / 2"
+},
+{
+"id": "ba-4b5a1528",
+"s": "ba",
+"t": "L2 Interorganizational Relationships",
+"u": "ba-s02",
+"q": "Indirect network effects (+ formula)",
+"a": "Value increases with the number of users on the opposite market side (e.g., Airbnb).\nConnections: m × n"
+},
+{
+"id": "ba-b79a2732",
+"s": "ba",
+"t": "L2 Interorganizational Relationships",
+"u": "ba-s02",
+"q": "Intermediation (Baligh & Richartz, 1964)",
+"a": "Without intermediary: m × n transactions\nWith intermediary: m + n transactions\nCost savings: (m × n) − (m + n)"
+},
+{
+"id": "ba-8a07a33f",
+"s": "ba",
+"t": "L2 Interorganizational Relationships",
+"u": "ba-s02",
+"q": "Winner-takes-all dynamics",
+"a": "Positive feedback loop: more users attract more providers, and more providers increase value for users → concentration and lock-in."
+},
+{
+"id": "ba-402339be",
+"s": "ba",
+"t": "L2 Interorganizational Relationships",
+"u": "ba-s02",
+"q": "Counterforces to winner-takes-all (4)",
+"a": "Multi-homing, (in)compatibility, data portability, regulation."
+},
+{
+"id": "ba-b6df3995",
+"s": "ba",
+"t": "L3 Strategy I",
+"u": "ba-s03",
+"q": "Strategy",
+"a": "Serves to gain and maintain a competitive advantage: activities designed to achieve unique market positioning; decisions about what to do and what not to do; differentiation from competitors; capturing value in a sustainable way; long-term commitments that are often irreversible."
+},
+{
+"id": "ba-efadcf5f",
+"s": "ba",
+"t": "L3 Strategy I",
+"u": "ba-s03",
+"q": "What is NOT a strategy (Porter)?",
+"a": "Operational effectiveness is not a strategy."
+},
+{
+"id": "ba-3e267de9",
+"s": "ba",
+"t": "L3 Strategy I",
+"u": "ba-s03",
+"q": "Core of strategy (Rumelt)",
+"a": "Rich diagnosis, guiding policy, coherent action."
+},
+{
+"id": "ba-47d18419",
+"s": "ba",
+"t": "L3 Strategy I",
+"u": "ba-s03",
+"q": "Five forces model",
+"a": "Explains why some industries are more profitable than others (Porter): industry rivalry, threat of new entry, threat of substitution, supplier power, buyer power."
+},
+{
+"id": "ba-bce1f2c2",
+"s": "ba",
+"t": "L3 Strategy I",
+"u": "ba-s03",
+"q": "Industry rivalry: when is it high?",
+"a": "Many competitors; companies similar in size; slow or shrinking industry growth; high exit barriers; contractual obligations; geographic/historical ties; products are direct substitutes."
+},
+{
+"id": "ba-71ad6463",
+"s": "ba",
+"t": "L3 Strategy I",
+"u": "ba-s03",
+"q": "Threat of new entry: when is it high?",
+"a": "Low customer switching costs; low capital requirements; retaliation unlikely; incumbents lack proprietary technology, established brands, or exclusive distribution channels."
+},
+{
+"id": "ba-006d8844",
+"s": "ba",
+"t": "L3 Strategy I",
+"u": "ba-s03",
+"q": "Threat of substitution: when is it high?",
+"a": "The substitute offers good value for money, and the customer's switching costs to the substitute are low."
+},
+{
+"id": "ba-1f221e8b",
+"s": "ba",
+"t": "L3 Strategy I",
+"u": "ba-s03",
+"q": "Supplier power: when is it strong?",
+"a": "Forward integration is a credible threat; no substitutes for the supplier's products; products are differentiated; firms face high switching costs; the product is an important input for the buyer."
+},
+{
+"id": "ba-c4a20a59",
+"s": "ba",
+"t": "L3 Strategy I",
+"u": "ba-s03",
+"q": "Buyer power: when is it strong?",
+"a": "Few, large buyers; buyers purchase large quantities; standardized products; little or no switching costs; credible backward integration; buyer has complete information."
+},
+{
+"id": "ba-b7df6dbf",
+"s": "ba",
+"t": "L3 Strategy I",
+"u": "ba-s03",
+"q": "PESTEL model",
+"a": "Sociopolitical environment that affects a firm's competitive advantage (around firm, strategic group, industry): Political, Economic, Social, Technological, Environmental, Legal."
+},
+{
+"id": "ba-9f07c046",
+"s": "ba",
+"t": "L3 Strategy I",
+"u": "ba-s03",
+"q": "PESTEL: Political / Economic examples",
+"a": "Political: government policy, political stability, fiscal policy.\nEconomic: economic growth, exchange rates, interest rates."
+},
+{
+"id": "ba-6e456daf",
+"s": "ba",
+"t": "L3 Strategy I",
+"u": "ba-s03",
+"q": "PESTEL: Social / Technological examples",
+"a": "Social: population, demographics, lifestyle.\nTechnological: technology development, automation, R&D activities."
+},
+{
+"id": "ba-40d7d153",
+"s": "ba",
+"t": "L3 Strategy I",
+"u": "ba-s03",
+"q": "PESTEL: Environmental / Legal examples",
+"a": "Environmental: weather, climate, environmental policy.\nLegal: labor law, consumer protection, occupational safety and health law."
+},
+{
+"id": "ba-3ad4dc96",
+"s": "ba",
+"t": "L3 Strategy I",
+"u": "ba-s03",
+"q": "M&A as market consolidation",
+"a": "According to Porter's model, M&As reduce competition and concentrate market power."
+},
+{
+"id": "ba-a01de09e",
+"s": "ba",
+"t": "L3 Strategy I",
+"u": "ba-s03",
+"q": "Economic moat: definition and 5 sources",
+"a": "Sustainable competitive advantage.\nSources: intangible assets, cost advantage, switching costs, network effects, efficient scale."
+},
+{
+"id": "ba-4df5acd0",
+"s": "ba",
+"t": "L4 Strategy II",
+"u": "ba-s03",
+"q": "Market-based view (industrial economics, Porter): causal chain",
+"a": "Industry structure → competitive advantage → performance."
+},
+{
+"id": "ba-f1e70a1c",
+"s": "ba",
+"t": "L4 Strategy II",
+"u": "ba-s03",
+"q": "Resource-based view (RBV, Barney): causal chain",
+"a": "A firm's resources and capabilities → competitive advantage → performance."
+},
+{
+"id": "ba-e5490908",
+"s": "ba",
+"t": "L4 Strategy II",
+"u": "ba-s03",
+"q": "Resource-based view (RBV)",
+"a": "A firm's unique resources and capabilities are key to achieving and sustaining competitive advantage. Explains why performance differs even within the same industry. (\"Building a castle with stones only you have.\")"
+},
+{
+"id": "ba-cf94684d",
+"s": "ba",
+"t": "L4 Strategy II",
+"u": "ba-s03",
+"q": "Tangible resources (3)",
+"a": "Current assets (funds, cash), fixed assets (machinery, equipment), real estate and buildings."
+},
+{
+"id": "ba-f7817323",
+"s": "ba",
+"t": "L4 Strategy II",
+"u": "ba-s03",
+"q": "Intangible resources (4)",
+"a": "Personnel/staff, organizational (routines, processes), relational (networks, relationships), technological (intellectual property)."
+},
+{
+"id": "ba-f416a1a2",
+"s": "ba",
+"t": "L4 Strategy II",
+"u": "ba-s03",
+"q": "Firm according to the RBV",
+"a": "A unique bundle of resources, capabilities, and core competencies."
+},
+{
+"id": "ba-18c7c090",
+"s": "ba",
+"t": "L4 Strategy II",
+"u": "ba-s03",
+"q": "Resource heterogeneity",
+"a": "Organizations are unique collections of physical, human, and intangible assets; different firms possess different mixes of capabilities even within the same industry."
+},
+{
+"id": "ba-379708df",
+"s": "ba",
+"t": "L4 Strategy II",
+"u": "ba-s03",
+"q": "Resource immobility",
+"a": "Strategic resources and capabilities do not easily move or transfer between companies, especially sticky intangibles like brand equity or culture."
+},
+{
+"id": "ba-c20daec6",
+"s": "ba",
+"t": "L4 Strategy II",
+"u": "ba-s03",
+"q": "Porter's value chain: support activities (4)",
+"a": "Firm infrastructure (general management), human resource management, technology development, procurement."
+},
+{
+"id": "ba-a11a7b6a",
+"s": "ba",
+"t": "L4 Strategy II",
+"u": "ba-s03",
+"q": "Porter's value chain: primary activities (5)",
+"a": "Inbound logistics, operations, outbound logistics, sales & marketing, service & support."
+},
+{
+"id": "ba-4b8bdf9f",
+"s": "ba",
+"t": "L4 Strategy II",
+"u": "ba-s03",
+"q": "Value chain: two possible sources of advantage",
+"a": "Cost advantage or quality advantage → margin / customer value."
+},
+{
+"id": "ba-07790771",
+"s": "ba",
+"t": "L4 Strategy II",
+"u": "ba-s03",
+"q": "VRIN (Barney, 1991)",
+"a": "A resource is a source of competitive advantage if it is Valuable, Rare, Inimitable, Non-substitutable."
+},
+{
+"id": "ba-6c65f70d",
+"s": "ba",
+"t": "L4 Strategy II",
+"u": "ba-s03",
+"q": "Valuable (VRIN)",
+"a": "Attractive features; high-in-demand characteristics."
+},
+{
+"id": "ba-f6d7db4f",
+"s": "ba",
+"t": "L4 Strategy II",
+"u": "ba-s03",
+"q": "Rare (VRIN)",
+"a": "Only a few companies possess or control access; the firm can effectively restrict access."
+},
+{
+"id": "ba-c0016bc7",
+"s": "ba",
+"t": "L4 Strategy II",
+"u": "ba-s03",
+"q": "Inimitable (VRIN)",
+"a": "Expensive or difficult to imitate; cannot be easily developed or purchased on the market."
+},
+{
+"id": "ba-0c4ebd0d",
+"s": "ba",
+"t": "L4 Strategy II",
+"u": "ba-s03",
+"q": "Non-substitutable (VRIN)",
+"a": "No other resource can offer the same strategic value; no equivalent alternative is available."
+},
+{
+"id": "ba-09469f47",
+"s": "ba",
+"t": "L4 Strategy II",
+"u": "ba-s03",
+"q": "Competitive analysis: outcome if a resource is NOT valuable",
+"a": "Competitive disadvantage."
+},
+{
+"id": "ba-9c32f472",
+"s": "ba",
+"t": "L4 Strategy II",
+"u": "ba-s03",
+"q": "Competitive analysis: outcome if valuable but NOT rare",
+"a": "Competitive parity."
+},
+{
+"id": "ba-0d8fd351",
+"s": "ba",
+"t": "L4 Strategy II",
+"u": "ba-s03",
+"q": "Competitive analysis: outcome if valuable & rare but NOT inimitable (or NOT non-substitutable)",
+"a": "Temporary competitive advantage."
+},
+{
+"id": "ba-9d8edfa0",
+"s": "ba",
+"t": "L4 Strategy II",
+"u": "ba-s03",
+"q": "Competitive analysis: outcome if V + R + I + N",
+"a": "Sustainable competitive advantage."
+},
+{
+"id": "ba-330647c1",
+"s": "ba",
+"t": "L4 Strategy II",
+"u": "ba-s03",
+"q": "Knowledge-based view (Grant, 1996)",
+"a": "The most important strategic resource is knowledge; concerned with coordinating knowledge within (or between) firms and the costs of transacting knowledge."
+},
+{
+"id": "ba-aaf7e65e",
+"s": "ba",
+"t": "L4 Strategy II",
+"u": "ba-s03",
+"q": "Explicit knowledge",
+"a": "Knowledge that can be formalized, codified, written down, and easily transferred across individuals and organizations."
+},
+{
+"id": "ba-bfa41562",
+"s": "ba",
+"t": "L4 Strategy II",
+"u": "ba-s03",
+"q": "Tacit knowledge",
+"a": "Knowledge that is highly personal, experiential, and deeply rooted in action, routines, and context."
+},
+{
+"id": "ba-580c6a05",
+"s": "ba",
+"t": "L4 Strategy II",
+"u": "ba-s03",
+"q": "Dynamic capability (Teece et al., 1997)",
+"a": "\"The firm's ability to integrate, build, and reconfigure internal and external competences to address rapidly changing environments.\""
+},
+{
+"id": "ba-4dcb4f79",
+"s": "ba",
+"t": "L4 Strategy II",
+"u": "ba-s03",
+"q": "Metacompetence (dynamic capabilities)",
+"a": "A firm's ability to redeploy its resources in a targeted manner."
+},
+{
+"id": "ba-755c4a2f",
+"s": "ba",
+"t": "L4 Strategy II",
+"u": "ba-s03",
+"q": "Sensing / Seizing / Reconfiguring",
+"a": "Sensing: opportunities and threats outside the organization.\nSeizing: new business models or investments to capture value.\nReconfiguring: the organization's asset alignment and structures."
+},
+{
+"id": "ba-fa7955e4",
+"s": "ba",
+"t": "L4 Strategy II",
+"u": "ba-s03",
+"q": "Absorptive capacity (Cohen & Levinthal, 1990)",
+"a": "A firm's ability to recognize the value of new external information; basis for dynamic capabilities; self-reinforcing.\nSteps: acquire → assimilate → transform → exploit."
+},
+{
+"id": "ba-694032bd",
+"s": "ba",
+"t": "L4 Strategy II",
+"u": "ba-s03",
+"q": "SWOT: Strengths × Opportunities question",
+"a": "Which resources and capabilities are defensible against competition in the long run?"
+},
+{
+"id": "ba-faa5a056",
+"s": "ba",
+"t": "L4 Strategy II",
+"u": "ba-s03",
+"q": "SWOT: Strengths × Threats question",
+"a": "Which key resources and capabilities could be imitated or substituted by competitors?"
+},
+{
+"id": "ba-32b96fd6",
+"s": "ba",
+"t": "L4 Strategy II",
+"u": "ba-s03",
+"q": "SWOT: Weaknesses × Opportunities question",
+"a": "Which critical resources and capabilities do we lack that we could build or acquire?"
+},
+{
+"id": "ba-55d479b5",
+"s": "ba",
+"t": "L4 Strategy II",
+"u": "ba-s03",
+"q": "SWOT: Weaknesses × Threats question",
+"a": "Which critical resources or capabilities do competitors have that we depend on but cannot access?"
+},
+{
+"id": "ba-ab6cf0fe",
+"s": "ba",
+"t": "L4 Strategy II",
+"u": "ba-s03",
+"q": "SWOT: what is internal/current vs. external/future?",
+"a": "Internal + current: strengths and weaknesses (firm's resources and capabilities).\nExternal + future: opportunities and threats (industry and environmental developments)."
+},
+{
+"id": "ba-e2f03050",
+"s": "ba",
+"t": "L4 Strategy II",
+"u": "ba-s03",
+"q": "Variance decomposition analysis",
+"a": "Reveals how much of the variance in firm performance is explained by external (industry) vs. internal (firm) factors."
+},
+{
+"id": "ba-38babe97",
+"s": "ba",
+"t": "L4 Strategy II",
+"u": "ba-s03",
+"q": "Industry effects vs. firm effects: main finding",
+"a": "Firm characteristics explain the largest share of performance variance; classification schemes that group similar firms show stronger industry effects (Eshraghi & Vanneste, 2026)."
+},
+{
+"id": "ba-e8490f1b",
+"s": "ba",
+"t": "L5 Innovation I",
+"u": "ba-s04",
+"q": "VRIO (Barney, 1995)",
+"a": "Valuable, Rare, Inimitable, Organized (to capture value); combined with absorptive capacity in the updated model."
+},
+{
+"id": "ba-a0feb8d5",
+"s": "ba",
+"t": "L5 Innovation I",
+"u": "ba-s04",
+"q": "Ambidexterity",
+"a": "The simultaneous exploitation and exploration of opportunities; a core tension in the SGMM (renewal vs. optimization)."
+},
+{
+"id": "ba-b1960778",
+"s": "ba",
+"t": "L5 Innovation I",
+"u": "ba-s04",
+"q": "Exploitation",
+"a": "Building on what already exists → incremental innovation."
+},
+{
+"id": "ba-da8593ef",
+"s": "ba",
+"t": "L5 Innovation I",
+"u": "ba-s04",
+"q": "Exploration",
+"a": "Discovering new things → radical innovation."
+},
+{
+"id": "ba-6f26c3eb",
+"s": "ba",
+"t": "L5 Innovation I",
+"u": "ba-s04",
+"q": "Sequential ambidexterity",
+"a": "The organization temporarily shifts its entire focus over time, cycling between exploration and exploitation (temporal separation). E.g., HP, NASA."
+},
+{
+"id": "ba-26c8059a",
+"s": "ba",
+"t": "L5 Innovation I",
+"u": "ba-s04",
+"q": "Structural ambidexterity",
+"a": "The organization physically or organizationally separates exploratory and exploitative activities into distinct units with their own culture and structures. E.g., AWS, USA Today."
+},
+{
+"id": "ba-f183287f",
+"s": "ba",
+"t": "L5 Innovation I",
+"u": "ba-s04",
+"q": "Contextual ambidexterity",
+"a": "A supportive culture empowers individual employees to divide their own time between exploratory and exploitative tasks. E.g., DBS, Toyota."
+},
+{
+"id": "ba-cc331895",
+"s": "ba",
+"t": "L5 Innovation I",
+"u": "ba-s04",
+"q": "Multidexterity (Heracleous & Reeves, 2025)",
+"a": "Exploitation + exploration + digital transformation (integrating digital technologies)."
+},
+{
+"id": "ba-75047e3f",
+"s": "ba",
+"t": "L5 Innovation I",
+"u": "ba-s04",
+"q": "Ansoff Matrix: 4 growth strategies",
+"a": "Existing product / existing market → Market penetration\nNew product / existing market → Product development\nExisting product / new market → Market development\nNew product / new market → Diversification"
+},
+{
+"id": "ba-c9b2ea2e",
+"s": "ba",
+"t": "L5 Innovation I",
+"u": "ba-s04",
+"q": "Curvilinearity of diversification–performance (Palich et al., 2000)",
+"a": "Inverted U: performance rises from single-business to related diversification, then falls with unrelated diversification."
+},
+{
+"id": "ba-7d506104",
+"s": "ba",
+"t": "L5 Innovation I",
+"u": "ba-s04",
+"q": "Single-business vs. related vs. unrelated diversification",
+"a": "Single: one business. Related: diversification into businesses linked to the core. Unrelated: into businesses with no link (lowest performance on the curve)."
+},
+{
+"id": "ba-188852e8",
+"s": "ba",
+"t": "L5 Innovation I",
+"u": "ba-s04",
+"q": "Open innovation",
+"a": "Expands the idea-generation process beyond firm boundaries."
+},
+{
+"id": "ba-56c2b881",
+"s": "ba",
+"t": "L5 Innovation I",
+"u": "ba-s04",
+"q": "Outside-in (open innovation)",
+"a": "External knowledge integration: knowledge and ideas enter the firm from the outside (e.g., LEGO Ideas)."
+},
+{
+"id": "ba-bae1f646",
+"s": "ba",
+"t": "L5 Innovation I",
+"u": "ba-s04",
+"q": "Inside-out (open innovation)",
+"a": "External knowledge utilization: knowledge and ideas from within the firm flow outwards."
+},
+{
+"id": "ba-109a85c2",
+"s": "ba",
+"t": "L5 Innovation I",
+"u": "ba-s04",
+"q": "Business model innovation",
+"a": "Besides products and markets, the business model itself changes (e.g., IKEA: self-assembly, self-service, flat-pack, modular design)."
+},
+{
+"id": "ba-1d80cdd4",
+"s": "ba",
+"t": "L5 Innovation I",
+"u": "ba-s04",
+"q": "Business Model Canvas",
+"a": "Tool for describing and innovating business models (Osterwalder & Pigneur, 2010)."
+},
+{
+"id": "ba-3cdb46f0",
+"s": "ba",
+"t": "L6 Innovation II",
+"u": "ba-s04",
+"q": "Innovation (Schumpeter; Roberts)",
+"a": "Invention + commercialization (invention, then marketing)."
+},
+{
+"id": "ba-a5fdec79",
+"s": "ba",
+"t": "L6 Innovation II",
+"u": "ba-s04",
+"q": "Creative destruction (Schumpeter)",
+"a": "Explains economic growth; innovation as the driving force of prosperity."
+},
+{
+"id": "ba-bfcb6921",
+"s": "ba",
+"t": "L6 Innovation II",
+"u": "ba-s04",
+"q": "Kondratieff cycles",
+"a": "Long waves (prosperity, recession, depression, recovery), each driven by new technologies:\n1800 steam engine, cotton, construction\n1850 railway, steel\n1900 electrotechnology, chemicals\n1950 petrochemicals, automobiles\n1990 information technology"
+},
+{
+"id": "ba-d1a7aac2",
+"s": "ba",
+"t": "L6 Innovation II",
+"u": "ba-s04",
+"q": "Industrial policy",
+"a": "Politics and law influence transitions between technological waves: subsidies, investments in infrastructure/education/research, IP enforcement, patent protection."
+},
+{
+"id": "ba-70cab149",
+"s": "ba",
+"t": "L6 Innovation II",
+"u": "ba-s04",
+"q": "Rogers' diffusion model",
+"a": "Individuals differ in their willingness to adopt new technologies, which explains S-curves (Rogers, 2003)."
+},
+{
+"id": "ba-fe4a9e8f",
+"s": "ba",
+"t": "L6 Innovation II",
+"u": "ba-s04",
+"q": "Adopter categories + percentages",
+"a": "Innovators 2.5%, early adopters 13.5%, early majority 34%, late majority 34%, laggards 16%."
+},
+{
+"id": "ba-4be58f17",
+"s": "ba",
+"t": "L6 Innovation II",
+"u": "ba-s04",
+"q": "Adoption decision process (5 stages)",
+"a": "Knowledge → persuasion → decision → implementation → confirmation."
+},
+{
+"id": "ba-166c4c37",
+"s": "ba",
+"t": "L6 Innovation II",
+"u": "ba-s04",
+"q": "Cycle of dominant design (Anderson & Tushman, 1990)",
+"a": "Technological discontinuity → era of ferment → dominant design → era of incremental change → (next discontinuity)."
+},
+{
+"id": "ba-14ac6994",
+"s": "ba",
+"t": "L6 Innovation II",
+"u": "ba-s04",
+"q": "Era of ferment",
+"a": "Phase of experimentation that follows a technological discontinuity."
+},
+{
+"id": "ba-5951d673",
+"s": "ba",
+"t": "L6 Innovation II",
+"u": "ba-s04",
+"q": "Dominant design",
+"a": "The design that emerges from the era of ferment."
+},
+{
+"id": "ba-8b1ea573",
+"s": "ba",
+"t": "L6 Innovation II",
+"u": "ba-s04",
+"q": "Era of incremental change",
+"a": "Phase of consolidation after the dominant design, until the next technological discontinuity."
+},
+{
+"id": "ba-32144963",
+"s": "ba",
+"t": "L6 Innovation II",
+"u": "ba-s04",
+"q": "Window of opportunity (Suarez, Grodal & Gotsopoulos, 2015)",
+"a": "Period between the dominant category (peak in number of categories) and the dominant design (peak in number of firms). After the dominant design, competition intensifies."
+},
+{
+"id": "ba-68aae630",
+"s": "ba",
+"t": "L6 Innovation II",
+"u": "ba-s04",
+"q": "Disruptive innovation (Christensen)",
+"a": "Not about the novelty or radicality of a technology; innovators can be pushed out of the market by overdelivering on demands."
+},
+{
+"id": "ba-56e88be8",
+"s": "ba",
+"t": "L6 Innovation II",
+"u": "ba-s04",
+"q": "Sustaining innovation",
+"a": "Incremental or radical innovation by which the incumbent raises performance toward the upper end of the market, beyond what customers can actually use."
+},
+{
+"id": "ba-b2c2ef3b",
+"s": "ba",
+"t": "L6 Innovation II",
+"u": "ba-s04",
+"q": "Disruptor",
+"a": "Enters at the performance demands of the lower end of the market and moves up the market."
+},
+{
+"id": "ba-0c6d1582",
+"s": "ba",
+"t": "L6 Innovation II",
+"u": "ba-s04",
+"q": "Elements of disruptive innovation theory (King & Baatartogtokh, 2015)",
+"a": "1. Incumbents improve performance through continuous innovation\n2. Performance exceeds average customer expectations\n3. Incumbents could respond but choose not to (focus on high end)\n4. Incumbents come under pressure from disruptors moving up-market"
+},
+{
+"id": "ba-a067e39c",
+"s": "ba",
+"t": "L6 Innovation II",
+"u": "ba-s04",
+"q": "Ecosystem perspective (Adner & Kapoor)",
+"a": "The ability to build and extend ecosystems influences the speed of substitution."
+},
+{
+"id": "ba-866885fb",
+"s": "ba",
+"t": "L6 Innovation II",
+"u": "ba-s04",
+"q": "Ecosystem emergence challenge",
+"a": "Bottlenecks the ecosystem of the new technology must overcome (supply chains, infrastructure, scalability, cost)."
+},
+{
+"id": "ba-5a1d34b2",
+"s": "ba",
+"t": "L6 Innovation II",
+"u": "ba-s04",
+"q": "Ecosystem extension opportunity",
+"a": "Room the old technology still has to improve within its ecosystem."
+},
+{
+"id": "ba-27f21b4f",
+"s": "ba",
+"t": "L6 Innovation II",
+"u": "ba-s04",
+"q": "Ecosystem matrix: 4 outcomes",
+"a": "Low emergence, low extension → Fast substitution (SSD vs. HDD)\nLow emergence, high extension → Prolonged coexistence (EV vs. ICE)\nHigh emergence, low extension → Delayed takeoff (hydrogen)\nHigh emergence, high extension → Slowest substitution (solid-state batteries)"
+},
+{
+"id": "ba-011a5f61",
+"s": "ba",
+"t": "L6 Innovation II",
+"u": "ba-s04",
+"q": "Technology S-curves (Adner & Kapoor, 2015)",
+"a": "Technical and realized performance of old vs. new technology over time; the emergence challenge delays the new technology, the extension opportunity prolongs the old one."
+}
+]

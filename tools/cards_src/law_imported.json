@@ -1,0 +1,2330 @@
+[
+{
+"id": "law-986597fe",
+"s": "law",
+"t": "0 Method",
+"u": "law-r01",
+"q": "Case-solving: the 4 opening questions of every contract case (the claims method)?",
+"a": "Who wants what from whom on what grounds?\n• Who = claimant (e.g., buyer of a defective item)\n• What = the remedy (damages, rescission, reduction, performance…)\n• From whom = usually the contract partner (not the agent/employee who negotiated)\n• On what grounds = the legal basis (contract → which type → which article)"
+},
+{
+"id": "law-85a16bf8",
+"s": "law",
+"t": "0 Method",
+"u": "law-r01",
+"q": "Case-solving scheme: the 6 steps for 'Does a contract exist / what follows?'",
+"a": "1. Which parties might have concluded a contract?\n2. Valid conclusion? (CO 1 ff.: offer/acceptance CO 3 ff., capacity to act CC 11 ff., agency CO 32 ff.)\n3. Is the contract void? (CO 19/20)\n4. Type of contract (nominate / innominate)?\n5. Performance according to contract? (CO 68 ff.) → if not: type of breach\n6. Is the contract contestable? (CO 21, 23 ff., 28, 29 f.)"
+},
+{
+"id": "law-690292b3",
+"s": "law",
+"t": "0 Method",
+"u": "law-r01",
+"q": "Common mistake in Step 4 (type of contract)?",
+"a": "Classifying the contract wrongly. If the type is wrong, you open the wrong Specific Part rules (e.g., sales CO 197 ff. instead of work CO 367 ff.) and cannot reach the right solution. Always classify first."
+},
+{
+"id": "law-03a60cfa",
+"s": "law",
+"t": "0 Method",
+"u": "law-r01",
+"q": "Common mistake with impossibility in Step 3?",
+"a": "Treating subjective (initial) impossibility as voidness. Only initial objective impossibility makes the contract void (CO 20). Subjective impossibility → contract valid → damages CO 97 ff."
+},
+{
+"id": "law-568d1522",
+"s": "law",
+"t": "0 Method",
+"u": "law-r01",
+"q": "Step 5: the 3 types of breach of contract and where to look",
+"a": "• Default (late/no performance, still possible): CO 102 ff. (sales: CO 190 f., 214 f.)\n• Impossibility: initial objective → CO 20; at fault → CO 97; not at fault → CO 119 (sales: + CO 185)\n• Bad performance (defect): sales CO 197 ff., lease CO 258 ff., work CO 367 ff.; otherwise CO 97\n+ Breach of ancillary obligations → CO 97 I"
+},
+{
+"id": "law-489b7ca2",
+"s": "law",
+"t": "0 Method",
+"u": "law-r01",
+"q": "Default scheme in 4 boxes (CO 102–109)",
+"a": "Obligation due → reminder (CO 102 I) → time limit for subsequent performance (CO 107 I) → obligee's options (CO 107 II / 109).\nExceptions: no reminder (CO 102 II), no time limit (CO 108)."
+},
+{
+"id": "law-7dc47bbf",
+"s": "law",
+"t": "0 Method",
+"u": "law-r01",
+"q": "Exam writing tip: how much to explain?",
+"a": "Only what the case raises. Example: buyer's chair breaks → don't discuss capacity/form/unlawfulness at length; one line ('A valid sales contract exists, CO 184') then go to the issue (defect → CO 197 ff.). Points come from the problem, not from the checklist."
+},
+{
+"id": "law-6fe68f58",
+"s": "law",
+"t": "1 Conclusion of contract",
+"u": "law-r01",
+"q": "The 5 conditions for a valid (and non-contestable) contract",
+"a": "1. Consensus (CO 1)\n2. Form respected (CO 11 ff.)\n3. Capacity to act (CC 12 ff.)\n4. Permissible content — not unlawful/immoral/impossible (CO 19/20)\n5. Not contestable: no unfair advantage (CO 21), no defect of intent (CO 23 ff.), valid agency (CO 32 ff.)"
+},
+{
+"id": "law-b64d0125",
+"s": "law",
+"t": "1 Conclusion of contract",
+"u": "law-r01",
+"q": "Where: conclusion of contract by offer and acceptance?",
+"a": "CO 1 (mutual expression of intent), CO 3–10 (offer, acceptance, deadlines)."
+},
+{
+"id": "law-efcfdbb4",
+"s": "law",
+"t": "1 Conclusion of contract",
+"u": "law-r01",
+"q": "Consensus flowchart: actual intents match → ?",
+"a": "Natural consensus → contract exists with what both actually wanted (even if the wording was wrong — 'falsa demonstratio non nocet')."
+},
+{
+"id": "law-5f04c18e",
+"s": "law",
+"t": "1 Conclusion of contract",
+"u": "law-r01",
+"q": "Consensus flowchart: actual intents don't match → what next?",
+"a": "Do the declarations match?\n• Yes → apply the principle of trust: would a reasonable third party understand the declaration as one party did? Yes → normative consensus (contract, possibly contestable for error). No → hidden dissent (no contract).\n• No → open dissent (no contract)."
+},
+{
+"id": "law-faffac2f",
+"s": "law",
+"t": "1 Conclusion of contract",
+"u": "law-r01",
+"q": "Normative consensus — definition",
+"a": "Contract exists because the declarations, interpreted under the principle of trust (how a reasonable recipient would understand them), match — even though one party actually meant something else. That party can then try to contest for error (CO 24)."
+},
+{
+"id": "law-752006bc",
+"s": "law",
+"t": "1 Conclusion of contract",
+"u": "law-r01",
+"q": "Open dissent vs. hidden dissent?",
+"a": "• Open: the parties' declarations obviously don't match → no contract.\n• Hidden: declarations seem to match but are objectively ambiguous, and each party understood them differently, and neither understanding prevails under the principle of trust → no contract."
+},
+{
+"id": "law-e281d292",
+"s": "law",
+"t": "1 Conclusion of contract",
+"u": "law-r01",
+"q": "Case: Anton wants the 'Powerfly' but by mistake says 'Verve+'. Patrik confirms 'Verve+'. Result?",
+"a": "Declarations match (Verve+), a reasonable third party would understand Verve+ → normative consensus on the Verve+. Anton can contest for error in declaration (CO 24 I no. 2)."
+},
+{
+"id": "law-aee222e6",
+"s": "law",
+"t": "1 Conclusion of contract",
+"u": "law-r01",
+"q": "Case: Anton orders the 'Powerfly', Patrik absentmindedly confirms but understood 'Verve+'. Result?",
+"a": "Objectively, Patrik confirmed what Anton ordered → contract for the Powerfly (principle of trust). Patrik's side can contest for error in declaration (CO 24 I no. 2)."
+},
+{
+"id": "law-0cacab82",
+"s": "law",
+"t": "1 Conclusion of contract",
+"u": "law-r01",
+"q": "Case: Anton orders the Powerfly with fast-charging battery; Patrik knowingly 'confirms' with a standard battery. Result?",
+"a": "Offer (fast battery) and reply (standard battery) differ → reply is a counter-offer, not an acceptance → no contract (unless Anton accepts the counter-offer, e.g. by taking the bike)."
+},
+{
+"id": "law-005034c0",
+"s": "law",
+"t": "1 Conclusion of contract",
+"u": "law-r01",
+"q": "Case: Anton emails 'Verve+' by mistake, but Patrik realises it's a typo (Anton asked about the Powerfly before) and prepares a Powerfly. Result?",
+"a": "Both actually wanted the Powerfly → natural consensus on the Powerfly. The wrong word doesn't matter."
+},
+{
+"id": "law-58db3df1",
+"s": "law",
+"t": "1 Conclusion of contract",
+"u": "law-r01",
+"q": "Essentialia negotii — what and where?",
+"a": "The essential elements on which the parties must agree for a contract (e.g., object and price in a sale). Secondary points (payment/delivery terms, warranty) can be filled in by the court/law — CO 2."
+},
+{
+"id": "law-255bfcd5",
+"s": "law",
+"t": "1 Conclusion of contract",
+"u": "law-r01",
+"q": "Pacta sunt servanda — meaning?",
+"a": "Contracts must be kept. Regretting a contract later is no reason to get out of it."
+},
+{
+"id": "law-d6b6f823",
+"s": "law",
+"t": "1 Conclusion of contract",
+"u": "law-r01",
+"q": "Where: contract with unlawful, immoral or (initially objectively) impossible content?",
+"a": "CO 20 I → void (CO 19 = freedom of content within the limits of the law). Partial nullity: CO 20 II."
+},
+{
+"id": "law-ec3b0669",
+"s": "law",
+"t": "1 Conclusion of contract",
+"u": "law-r01",
+"q": "Case: Flora pays Eric CHF 100 (half upfront) to beat up her ex. Valid?",
+"a": "No — unlawful/immoral content → void (CO 20 I). (Getting the CHF 50 back: unjust enrichment, but CO 66 bars reclaiming what was given for an unlawful/immoral purpose.)"
+},
+{
+"id": "law-a7285a21",
+"s": "law",
+"t": "1 Conclusion of contract",
+"u": "law-r01",
+"q": "Principle on form + the 2 exceptions?",
+"a": "Freedom of form (CO 11 I). Exceptions:\n1. Statutory form requirement (CO 11)\n2. Contractually reserved form (CO 16) — if the parties agreed on written form, they're presumed not bound before it is met."
+},
+{
+"id": "law-d6beddf2",
+"s": "law",
+"t": "1 Conclusion of contract",
+"u": "law-r01",
+"q": "The 3 levels of special form",
+"a": "1. Simple written form: written declaration + handwritten signature (CO 13/14) (qualified electronic signature equivalent)\n2. Qualified written form: as above + extra requirements (e.g., handwritten parts, official form)\n3. Public deed: notarisation (e.g., sale of land, CC 657 / CO 216)"
+},
+{
+"id": "law-b349b2ca",
+"s": "law",
+"t": "1 Conclusion of contract",
+"u": "law-r01",
+"q": "Case: Alpha and Beta agree from the start that the contract is to be in writing; they agree orally, Beta then refuses to sign. Contract?",
+"a": "No. Reserved written form (CO 16 I) → presumption that the parties don't want to be bound before signing."
+},
+{
+"id": "law-602a3078",
+"s": "law",
+"t": "1 Conclusion of contract",
+"u": "law-r01",
+"q": "Simulation — what is it and where?",
+"a": "Parties state a sham content (e.g., price CHF 1.8m in the deed) but actually agree on another (CHF 2.5m). CO 18: the true common intent counts, not the simulated wording. The simulated deal is void; the hidden deal is valid only if its own form requirements are met (problem with public deeds for land)."
+},
+{
+"id": "law-4cc3bbf1",
+"s": "law",
+"t": "1 Conclusion of contract",
+"u": "law-r01",
+"q": "Act of commitment vs. act of performance",
+"a": "• Commitment: by concluding the contract, the parties promise to perform (obligation arises).\n• Performance: the obligor actually performs (e.g., transfers ownership).\n→ You can buy a bike not yet built, and you only become owner when ownership is transferred (chattel: transfer of possession)."
+},
+{
+"id": "law-60001c42",
+"s": "law",
+"t": "1 Conclusion of contract",
+"u": "law-r01",
+"q": "Grounds for the creation of obligations",
+"a": "1. Legal transaction (contract) — CO 1 ff.\n2. Tort — CO 41 ff.\n3. Unjust enrichment — CO 62 ff.\n4. Other: culpa in contrahendo, agency without authority (CO 419 ff.), other legal obligations"
+},
+{
+"id": "law-498035bf",
+"s": "law",
+"t": "1 Conclusion of contract",
+"u": "law-r01",
+"q": "Legal capacity vs. capacity to act — where and what?",
+"a": "• Legal capacity (CC 11): ability to have rights and obligations — every person.\n• Capacity to act (CC 12): ability to create rights/obligations by one's own acts — requires age of majority + capacity of judgment (CC 13)."
+},
+{
+"id": "law-7a268c0d",
+"s": "law",
+"t": "1 Conclusion of contract",
+"u": "law-r01",
+"q": "Where: capacity to act (conditions)?",
+"a": "CC 13 (of age + capable of judgment), CC 14 (age of majority = 18), CC 16 (capacity of judgment), CC 17 (no capacity: minors & persons incapable of judgment), CC 18 (acts of persons incapable of judgment → no legal effect), CC 19 ff. (limited incapacity)."
+},
+{
+"id": "law-97860d3e",
+"s": "law",
+"t": "1 Conclusion of contract",
+"u": "law-r01",
+"q": "Capacity of judgment (CC 16) — when lacking?",
+"a": "When a person lacks the capacity to act rationally because of being under age, mental disability, mental disorder, intoxication or similar circumstances. Assessed for the specific act."
+},
+{
+"id": "law-f1f01be0",
+"s": "law",
+"t": "1 Conclusion of contract",
+"u": "law-r01",
+"q": "Minor capable of judgment concludes a contract: status?",
+"a": "Limited incapacity to act → contract pending until the legal representative approves (CC 19 I, can be tacit/in advance). If not approved → void, restitution (CC 19b).\nNo consent needed: free advantages, minor everyday transactions (CC 19 II); own wages (CC 323 I)."
+},
+{
+"id": "law-e189b87a",
+"s": "law",
+"t": "1 Conclusion of contract",
+"u": "law-r01",
+"q": "Case: Béatrice, heavily drunk, buys Anton's laptop for CHF 1,000. Valid?",
+"a": "No — incapable of judgment (CC 16, intoxication) → no capacity to act (CC 17) → no legal effect (CC 18) → contract void."
+},
+{
+"id": "law-0f0c0aa5",
+"s": "law",
+"t": "1 Conclusion of contract",
+"u": "law-r01",
+"q": "Case: Sandro (17) buys a Rolex for CHF 10,300. Valid, void, pending or contestable?",
+"a": "Pending — minor capable of judgment (CC 19 I); needs parents' approval. Not an everyday transaction (CC 19 II)."
+},
+{
+"id": "law-6b494910",
+"s": "law",
+"t": "1 Conclusion of contract",
+"u": "law-r01",
+"q": "Who is the contract partner when a salesperson of Sports Ltd. sells a bike?",
+"a": "Sports Ltd. (legal entity, has legal personality) — not the salesperson, the managing director or the shareholders."
+},
+{
+"id": "law-0fbea7c2",
+"s": "law",
+"t": "1 Conclusion of contract",
+"u": "law-r01",
+"q": "Legal persons — which have legal personality and which not?",
+"a": "With: natural persons; legal entities = corporate entities (Ltd., LLC) and independent bodies (foundations).\nWithout: partnerships (simple, general, limited partnerships)."
+},
+{
+"id": "law-20365d7c",
+"s": "law",
+"t": "2 Defects of intent & agency",
+"u": "law-r01",
+"q": "Where: unfair advantage?",
+"a": "CO 21. Contestation within 1 year of concluding the contract (CO 21 II)."
+},
+{
+"id": "law-d1b76f8a",
+"s": "law",
+"t": "2 Defects of intent & agency",
+"u": "law-r01",
+"q": "Requirements of unfair advantage (CO 21)",
+"a": "1. Clear discrepancy between performance and counter-performance (objective)\n2. A state of weakness (straitened circumstances, inexperience, thoughtlessness) …\n3. … that is exploited by the other party (subjective)"
+},
+{
+"id": "law-110f857a",
+"s": "law",
+"t": "2 Defects of intent & agency",
+"u": "law-r01",
+"q": "Case: Pharmacist sells migraine pills at 11 p.m. for CHF 120 (normal CHF 14.95) to a desperate buyer. Remedy?",
+"a": "Unfair advantage (CO 21): clear discrepancy + emergency situation exploited → contestable within 1 year."
+},
+{
+"id": "law-2bfe7624",
+"s": "law",
+"t": "2 Defects of intent & agency",
+"u": "law-r01",
+"q": "Where: error (all types)?",
+"a": "CO 23–27: CO 23 (fundamental error → not bound), CO 24 (which errors are fundamental), CO 25 (good faith), CO 26 (damages for negligent error), CO 27 (transmission error). Deadline: CO 31."
+},
+{
+"id": "law-f852306d",
+"s": "law",
+"t": "2 Defects of intent & agency",
+"u": "law-r01",
+"q": "Error in declaration vs. error in motive?",
+"a": "• Error in declaration: what one says differs from what one wants (slip of the tongue, wrong click). CO 24 I nos. 1–3.\n• Error in motive: the will itself is formed on a wrong belief. Only fundamental as a basic error (CO 24 I no. 4); simple error in motive isn't (CO 24 II)."
+},
+{
+"id": "law-41045e95",
+"s": "law",
+"t": "2 Defects of intent & agency",
+"u": "law-r01",
+"q": "Error in declaration is fundamental when it concerns… (CO 24 I nos. 1–3)",
+"a": "1. The type of contract\n2. The subject matter or the person (other object/person)\n3. The scope of performance (considerably larger/smaller than intended)"
+},
+{
+"id": "law-e6542760",
+"s": "law",
+"t": "2 Defects of intent & agency",
+"u": "law-r01",
+"q": "Basic error (CO 24 I no. 4) — 3 requirements",
+"a": "Error about specific facts considered in good faith a necessary basis of the contract:\n1. Subjective materiality (for this party it was decisive)\n2. Objective materiality (reasonable in business dealings)\n3. Recognisability for the counterparty"
+},
+{
+"id": "law-7e1bd005",
+"s": "law",
+"t": "2 Defects of intent & agency",
+"u": "law-r01",
+"q": "Calculation error — consequence?",
+"a": "Not contestable; simply corrected (CO 24 III). E.g., agreed 10% discount on 12,000 but only 800 deducted → invoice corrected to 1,200 discount."
+},
+{
+"id": "law-02c3ff76",
+"s": "law",
+"t": "2 Defects of intent & agency",
+"u": "law-r01",
+"q": "Case: invoking an error contrary to good faith (Maxime lets the tailor make two suits, then contests)?",
+"a": "Inadmissible — CO 25. Here: he must accept the contract as he understood/permitted it."
+},
+{
+"id": "law-54daab19",
+"s": "law",
+"t": "2 Defects of intent & agency",
+"u": "law-r01",
+"q": "Negligent error — what can the other party claim?",
+"a": "CO 26: the party who contests and was negligent owes damages (negative interest, e.g., Maria's rented parking space)."
+},
+{
+"id": "law-fa0d2363",
+"s": "law",
+"t": "2 Defects of intent & agency",
+"u": "law-r01",
+"q": "Fraud (CO 28) — key difference to error?",
+"a": "Party induced by wilful deception isn't bound even if the error is not fundamental. Fraud by a third party: only if the counterparty knew/should have known (CO 28 II)."
+},
+{
+"id": "law-e53cc821",
+"s": "law",
+"t": "2 Defects of intent & agency",
+"u": "law-r01",
+"q": "Case: dealer rolled back the odometer (60,000 shown, 120,000 real). Remedy for Lisa?",
+"a": "Contract valid but contestable for fraud (CO 28) — within 1 year of discovery (CO 31). (Also warranty claims CO 197 ff. possible.)"
+},
+{
+"id": "law-c7343ed6",
+"s": "law",
+"t": "2 Defects of intent & agency",
+"u": "law-r01",
+"q": "Duress — where and what?",
+"a": "CO 29–30: party who contracts under well-founded fear from a threat (by the other party or a third party) isn't bound. Threat to enforce a legitimate right only counts if used to extract excessive advantages (CO 30 II)."
+},
+{
+"id": "law-b7ad1ffa",
+"s": "law",
+"t": "2 Defects of intent & agency",
+"u": "law-r01",
+"q": "Case: Lara threatens to tell Daniel's wife about his affair unless he sells his car for CHF 5,000. Daniel's remedy?",
+"a": "Telling the truth is allowed, but using it to force an advantageous deal is unlawful → duress (CO 29 f.) → Daniel can contest within 1 year after the duress ends (CO 31)."
+},
+{
+"id": "law-cf14e0db",
+"s": "law",
+"t": "2 Defects of intent & agency",
+"u": "law-r01",
+"q": "CO 31: deadline to contest (error / fraud / duress)?",
+"a": "1 year, counted from:\n• error → its discovery\n• fraud → its discovery\n• duress → the end of the duress\nIf not contested in time → contract deemed approved."
+},
+{
+"id": "law-66300c34",
+"s": "law",
+"t": "2 Defects of intent & agency",
+"u": "law-r01",
+"q": "Where: agency / representation?",
+"a": "CO 32–40 (CO 32 direct agency, 33 scope of authority, 34 revocation, 37 agent unaware of extinction, 38 ratification, 39 liability of agent without authority)."
+},
+{
+"id": "law-fe8d5d16",
+"s": "law",
+"t": "2 Defects of intent & agency",
+"u": "law-r01",
+"q": "4 requirements of direct agency",
+"a": "1. Authority (power of attorney or by law)\n2. Acting in the name of the principal (CO 32)\n3. Transaction allows agency (not strictly personal)\n4. Agent capable of judgment"
+},
+{
+"id": "law-7a3d6773",
+"s": "law",
+"t": "2 Defects of intent & agency",
+"u": "law-r01",
+"q": "Sources of authority?",
+"a": "• Power of attorney = authorisation by legal transaction (CO 33 II)\n• By law (e.g., CC 55 II organs of legal entities, CC 304 parents, CO 394 ff. …)"
+},
+{
+"id": "law-72592128",
+"s": "law",
+"t": "2 Defects of intent & agency",
+"u": "law-r01",
+"q": "Acting 'in the name of another' — when is it met? (CO 32)",
+"a": "• Explicit declaration\n• Implied declaration (from circumstances, CO 32 II)\n• Third party is indifferent to whom they contract with (CO 32 II, e.g., cash purchases of everyday goods)"
+},
+{
+"id": "law-bb6ecc11",
+"s": "law",
+"t": "2 Defects of intent & agency",
+"u": "law-r01",
+"q": "Effect of valid agency?",
+"a": "Rights and obligations arise directly for the principal, not the agent (CO 32 I)."
+},
+{
+"id": "law-c8873cd1",
+"s": "law",
+"t": "2 Defects of intent & agency",
+"u": "law-r01",
+"q": "Protection of good-faith third parties despite lack of authority (agency by estoppel) — 3 cases",
+"a": "1. Notification of authority to the third party (CO 33 III) — appearance of authority\n2. Revocation of the power of attorney not communicated to the third party who was notified (CO 34 III)\n3. Agent unaware of the extinction of authority (CO 37 I)"
+},
+{
+"id": "law-6164d188",
+"s": "law",
+"t": "2 Defects of intent & agency",
+"u": "law-r01",
+"q": "Agent acts without authority — consequences?",
+"a": "• Principal can ratify (CO 38) → bound.\n• If not ratified → agent liable to the third party (CO 39): negative interest; if agent at fault, positive interest possible."
+},
+{
+"id": "law-57bf2f48",
+"s": "law",
+"t": "2 Defects of intent & agency",
+"u": "law-r01",
+"q": "Case: Paul has bought pastries every Friday in the lecturer's name; the lecturer now refuses the bill. Must he pay?",
+"a": "Yes — by tolerating the practice, the lecturer created an appearance of authority (implied notification, CO 33 III / agency by estoppel). The good-faith bakery is protected."
+},
+{
+"id": "law-ae6a72d7",
+"s": "law",
+"t": "2 Defects of intent & agency",
+"u": "law-r01",
+"q": "Case: Lawyer Magda (told not to settle below 50k) settles for 40k. Binding?",
+"a": "Yes in principle: the external authority (power to settle) counts towards Daniel; the internal instruction (≥50k) only binds Magda internally (unless Daniel knew of the limit). Magda may be liable to Anna."
+},
+{
+"id": "law-4165986f",
+"s": "law",
+"t": "2 Defects of intent & agency",
+"u": "law-r01",
+"q": "Case: Anna gave Emma a copy of Magda's power of attorney, then revoked it without telling Emma. Magda settles. Binding?",
+"a": "Yes — revocation not communicated to the third party who was notified (CO 34 III). Variation: Anna tells Emma → no longer protected → not binding (unless ratified, CO 38)."
+},
+{
+"id": "law-6c9da4cd",
+"s": "law",
+"t": "2 Defects of intent & agency",
+"u": "law-r01",
+"q": "Case: Carla wrongly believes she's authorised and orders chairs; X Ltd. refuses to ratify. Diego spent 1,000 (prep) and lost 3,000 profit. What can Diego claim and from whom?",
+"a": "From Carla under CO 39: negative interest (CHF 1,000). Alternative where Carla knew she had no authority (fault) → positive interest possible (CHF 3,000 lost profit)."
+},
+{
+"id": "law-e2592e5d",
+"s": "law",
+"t": "2 Defects of intent & agency",
+"u": "law-r01",
+"q": "Procuration (registered power of attorney) — where and scope?",
+"a": "CO 458 ff. Registered in the commercial register; authorised signatory can do all legal transactions within the scope of the owner's business (CO 459)."
+},
+{
+"id": "law-9d70a598",
+"s": "law",
+"t": "2 Defects of intent & agency",
+"u": "law-r01",
+"q": "Self-dealing — 2 types and consequence?",
+"a": "• Self-contracting: agent contracts with himself (bank buys the house it should sell).\n• Double agency: agent represents both parties.\n→ Contract is pending (needs principal's approval), unless no risk of conflict (e.g., market price)."
+},
+{
+"id": "law-5b18a5f0",
+"s": "law",
+"t": "3 Performance & termination",
+"u": "law-r02",
+"q": "How is the content of a contract determined?",
+"a": "Primarily by what the parties agreed. If unclear → interpretation (wording + circumstances: drafts, previous performances, industry customs). First actual intent, then principle of trust."
+},
+{
+"id": "law-42706237",
+"s": "law",
+"t": "3 Performance & termination",
+"u": "law-r02",
+"q": "Sales contract — definition + where?",
+"a": "Transfer of ownership of an object in return for the purchase price — CO 184 ff."
+},
+{
+"id": "law-0dbabe21",
+"s": "law",
+"t": "3 Performance & termination",
+"u": "law-r02",
+"q": "Lease — definition + where?",
+"a": "Use of an object for a period of time in return for rent — CO 253 ff."
+},
+{
+"id": "law-076a2164",
+"s": "law",
+"t": "3 Performance & termination",
+"u": "law-r02",
+"q": "Fixed-term loan — definition + where?",
+"a": "Use of money or fungible goods for a period (often for interest); same kind & quantity returned — CO 312 ff."
+},
+{
+"id": "law-4db789e6",
+"s": "law",
+"t": "3 Performance & termination",
+"u": "law-r02",
+"q": "Employment contract — definition + where?",
+"a": "Performance of work in return for salary, employee subordinate to employer — CO 319 ff."
+},
+{
+"id": "law-aca0dd20",
+"s": "law",
+"t": "3 Performance & termination",
+"u": "law-r02",
+"q": "Work contract — definition + where?",
+"a": "Contractor owes a successful result (the work) for payment — CO 363 ff."
+},
+{
+"id": "law-0377ab5b",
+"s": "law",
+"t": "3 Performance & termination",
+"u": "law-r02",
+"q": "Mandate — definition + where?",
+"a": "Independent performance of services; diligent action owed, not success; paid or free — CO 394 ff."
+},
+{
+"id": "law-9004b470",
+"s": "law",
+"t": "3 Performance & termination",
+"u": "law-r02",
+"q": "Work contract vs. mandate vs. employment — the key distinguishing question",
+"a": "• Is a result owed? → work contract\n• Only diligent effort, independent? → mandate\n• Subordination (instructions, hours, integration)? → employment"
+},
+{
+"id": "law-e57844f6",
+"s": "law",
+"t": "3 Performance & termination",
+"u": "law-r02",
+"q": "Classify: I pay a ski shop CHF 80/month for a year, then return the skis.",
+"a": "Lease (CO 253) — use for a time against payment, then returned."
+},
+{
+"id": "law-39d3e3b1",
+"s": "law",
+"t": "3 Performance & termination",
+"u": "law-r02",
+"q": "Classify: I pay CHF 200/month for a year and then keep the skis.",
+"a": "Sales contract (instalment sale) — ownership acquired against price."
+},
+{
+"id": "law-4a22d385",
+"s": "law",
+"t": "3 Performance & termination",
+"u": "law-r02",
+"q": "Classify: my brother lends me money, I repay when I get paid.",
+"a": "Fixed-term loan (CO 312)."
+},
+{
+"id": "law-41030cbf",
+"s": "law",
+"t": "3 Performance & termination",
+"u": "law-r02",
+"q": "Classify: skis made especially for me / a doctor's check-up / a hotel stay.",
+"a": "Custom skis → work contract (CO 363). Doctor → mandate (CO 394). Hotel → innominate (mixed) contract."
+},
+{
+"id": "law-6739abc6",
+"s": "law",
+"t": "3 Performance & termination",
+"u": "law-r02",
+"q": "Obligor vs. obligee?",
+"a": "Obligor = owes the performance (debtor). Obligee = entitled to it (creditor). In a sale each party is both (seller: obligor of the item, obligee of the price)."
+},
+{
+"id": "law-b781c55b",
+"s": "law",
+"t": "3 Performance & termination",
+"u": "law-r02",
+"q": "Must the obligor perform in person?",
+"a": "No, unless the obligee's interests require it — CO 68. Obligor remains responsible for auxiliary persons (CO 101)."
+},
+{
+"id": "law-588e8eb3",
+"s": "law",
+"t": "3 Performance & termination",
+"u": "law-r02",
+"q": "Objective standard of correct performance per contract type",
+"a": "• Sale, lease, work: fitness for the designated purpose\n• Mandate: diligence of a careful mandatee in the same situation\n• Employment: diligence required by the job and the employee's characteristics"
+},
+{
+"id": "law-9881fe67",
+"s": "law",
+"t": "3 Performance & termination",
+"u": "law-r02",
+"q": "Where: place of performance?",
+"a": "CO 74. I: contract decides. II (default rules):\n• Money → obligee's domicile (debt to bring)\n• Specific object → where it was at conclusion\n• Generic objects & services → obligor's domicile (debt to collect)"
+},
+{
+"id": "law-db449773",
+"s": "law",
+"t": "3 Performance & termination",
+"u": "law-r02",
+"q": "'Dischargeable' vs. 'due'?",
+"a": "• Dischargeable: obligor may perform with discharging effect.\n• Due: obligee may demand and sue for performance."
+},
+{
+"id": "law-bfcd6cc7",
+"s": "law",
+"t": "3 Performance & termination",
+"u": "law-r02",
+"q": "Where: time of performance?",
+"a": "CO 75: agreement / nature of the relationship; otherwise immediately. Special rules: CO 213 (sales price), CO 257c (rent), CO 318 (loan), CO 323 (salary)."
+},
+{
+"id": "law-4d5c63ad",
+"s": "law",
+"t": "3 Performance & termination",
+"u": "law-r02",
+"q": "Senta: sofa available in about two months; she emails 'cancel if not within 10 days'. Effect?",
+"a": "None — sofa not yet due, Designer Furniture not in default (no CO 102/107 possible yet). Senta stays bound."
+},
+{
+"id": "law-a32d09a5",
+"s": "law",
+"t": "3 Performance & termination",
+"u": "law-r02",
+"q": "Senta's sofa: statutory place of performance for the sofa and for the price?",
+"a": "Sofa (if a generic good) → seller's domicile (CO 74 II no. 3); price (money) → seller's domicile as obligee (CO 74 II no. 1)."
+},
+{
+"id": "law-d10758f7",
+"s": "law",
+"t": "3 Performance & termination",
+"u": "law-r02",
+"q": "Where: assignment of claims?",
+"a": "CO 164 ff. Requirements: assignable claim (CO 164 I), identifiable claim, written declaration by the assignor (simple written form, CO 165 I)."
+},
+{
+"id": "law-ae1cf683",
+"s": "law",
+"t": "3 Performance & termination",
+"u": "law-r02",
+"q": "Assignment — does the obligor have to agree?",
+"a": "No. Change of obligee without the obligor's involvement; obligor can't object, but keeps defences against the assignee (CO 169). If he pays the old obligee in good faith before notice, he's discharged (CO 167)."
+},
+{
+"id": "law-6b7cf382",
+"s": "law",
+"t": "3 Performance & termination",
+"u": "law-r02",
+"q": "Assumption of debt — where and what's special?",
+"a": "CO 175 ff. Change of obligor → requires the obligee's consent (CO 176), because who pays matters to the obligee."
+},
+{
+"id": "law-1f0a981d",
+"s": "law",
+"t": "3 Performance & termination",
+"u": "law-r02",
+"q": "Transfer of a whole contract — requirement?",
+"a": "Consent of all three parties (leaving, entering and remaining). Not regulated generally in the CO."
+},
+{
+"id": "law-074f58c6",
+"s": "law",
+"t": "3 Performance & termination",
+"u": "law-r02",
+"q": "Spotless example: settle a debt by transferring its claim against Dirt LLC / Dirt's subsidiary takes over payments / new tenant takes over the cleaning contract. Which tools?",
+"a": "1. Assignment (CO 164) — Dirt's consent not needed.\n2. Assumption of debt — Spotless must consent (CO 176).\n3. Transfer of contract — all three must agree."
+},
+{
+"id": "law-e8189534",
+"s": "law",
+"t": "3 Performance & termination",
+"u": "law-r02",
+"q": "3 ways an obligation to perform can end",
+"a": "1. Extinction of a claim (performance, setoff, forfeiture, impossibility, by contract, novation, merger)\n2. Termination of the contract (expiry/notice, breach, changed circumstances)\n3. Prescription (claim exists but no longer enforceable)"
+},
+{
+"id": "law-47de6f46",
+"s": "law",
+"t": "3 Performance & termination",
+"u": "law-r02",
+"q": "Where: setoff + requirements?",
+"a": "CO 120 ff. Mutual claims between the same parties, identical in kind (in practice money), counterclaim due; by contract or unilateral declaration (CO 124)."
+},
+{
+"id": "law-3258fd39",
+"s": "law",
+"t": "3 Performance & termination",
+"u": "law-r02",
+"q": "Forfeiture — definition + example?",
+"a": "Loss of a right because a legal/contractual deadline expired. E.g., missing the deadline for notice of defects (CO 201, CO 370)."
+},
+{
+"id": "law-96a62dd8",
+"s": "law",
+"t": "3 Performance & termination",
+"u": "law-r02",
+"q": "Gundula: rent paid / paid twice in October so skips November / landlord waives November. Ground of extinction each time?",
+"a": "1. Performance 2. Setoff (CO 120) 3. Extinction by contract (remission, CO 115)"
+},
+{
+"id": "law-61b6a1ad",
+"s": "law",
+"t": "3 Performance & termination",
+"u": "law-r02",
+"q": "Work contract: special termination rights (CO 375–379)",
+"a": "• CO 375: cost estimate considerably exceeded → withdraw\n• CO 377: customer withdraws any time against full compensation of contractor\n• CO 378: impossibility due to customer's sphere → pay work done\n• CO 379: contractor's death/incapacity if personal → pay work done"
+},
+{
+"id": "law-89f90084",
+"s": "law",
+"t": "3 Performance & termination",
+"u": "law-r02",
+"q": "Work contract cases: kitchen house burns down / table no longer wanted / portrait painter dies / renovation cost 20k → 32k",
+"a": "1. House destroyed → CO 378 (impossibility from customer's side: pay work done)\n2. CO 377 (withdraw, full compensation)\n3. CO 379 (death of contractor)\n4. CO 375 (estimate considerably exceeded → withdraw or reduce)"
+},
+{
+"id": "law-cfaca409",
+"s": "law",
+"t": "3 Performance & termination",
+"u": "law-r02",
+"q": "Mandate: termination rights?",
+"a": "CO 404 I: either party can revoke/terminate at any time (mandatory). Inopportune timing → damages (CO 404 II). Ends by death, loss of capacity or bankruptcy (CO 405)."
+},
+{
+"id": "law-2764d9ed",
+"s": "law",
+"t": "3 Performance & termination",
+"u": "law-r02",
+"q": "Prescription: effect, and is it applied automatically?",
+"a": "Claim still exists but can no longer be enforced. The obligor must raise it — the court doesn't apply it on its own motion (CO 142)."
+},
+{
+"id": "law-5cd99d19",
+"s": "law",
+"t": "3 Performance & termination",
+"u": "law-r02",
+"q": "Where: interruption of prescription + effect?",
+"a": "CO 135: acknowledgment by the obligor (no. 1); debt enforcement, lawsuit etc. (no. 2). Effect: a new period starts (CO 137 I)."
+},
+{
+"id": "law-9f8288eb",
+"s": "law",
+"t": "3 Performance & termination",
+"u": "law-r02",
+"q": "Prevention/suspension of prescription — where + example?",
+"a": "CO 134: period doesn't start or is suspended, e.g., children's claims against parents during parental authority, claims between spouses during marriage."
+},
+{
+"id": "law-579864c5",
+"s": "law",
+"t": "3 Performance & termination",
+"u": "law-r02",
+"q": "General contractual prescription period?",
+"a": "10 years — CO 127 (all claims without a special rule, e.g., damages under CO 97, loans)."
+},
+{
+"id": "law-2c8c1c8d",
+"s": "law",
+"t": "3 Performance & termination",
+"u": "law-r02",
+"q": "5-year prescription (CO 128) applies to…",
+"a": "Periodic/service claims: rent (no. 1), food and lodging (no. 2), retail sale of everyday goods, craftsmen's work, medical/lawyer services, employment claims (no. 3)."
+},
+{
+"id": "law-1f4173fc",
+"s": "law",
+"t": "3 Performance & termination",
+"u": "law-r02",
+"q": "Prescription: personal injury or death (contract / tort)?",
+"a": "3 years from knowledge, max 20 years — CO 128a (contract), CO 60 Ibis (tort)."
+},
+{
+"id": "law-6cb536ef",
+"s": "law",
+"t": "3 Performance & termination",
+"u": "law-r02",
+"q": "Prescription: tort claims in general?",
+"a": "CO 60 I: 3 years from knowledge of damage and liable person, max 10 years from the harmful act."
+},
+{
+"id": "law-e613d8d9",
+"s": "law",
+"t": "3 Performance & termination",
+"u": "law-r02",
+"q": "Prescription: warranty claims (sale/work)?",
+"a": "2 years movables, 5 years immovables (and movables incorporated into a building) — CO 210 / CO 219a III / CO 371."
+},
+{
+"id": "law-a60fd49f",
+"s": "law",
+"t": "3 Performance & termination",
+"u": "law-r02",
+"q": "Case: Sophie writes 4 years after due date 'I know I owe you 8,000 and I'll pay it'. Effect?",
+"a": "Acknowledgment → interruption (CO 135 no. 1) → new 10-year period starts (CO 137)."
+},
+{
+"id": "law-64310e3a",
+"s": "law",
+"t": "3 Performance & termination",
+"u": "law-r02",
+"q": "Case: Jonas refuses to repay a loan 12 years after it became due, relying on time. Right?",
+"a": "Yes — loan claim prescribed after 10 years (CO 127), and Jonas raised the plea (CO 142)."
+},
+{
+"id": "law-ad867f06",
+"s": "law",
+"t": "3 Performance & termination",
+"u": "law-r02",
+"q": "Case: Noah files suit a few days before the limitation period ends. Effect?",
+"a": "Prescription interrupted (CO 135 no. 2) → new period starts."
+},
+{
+"id": "law-f84ea892",
+"s": "law",
+"t": "3 Performance & termination",
+"u": "law-r02",
+"q": "Case: 16-year-old Max lends his mother CHF 2,000. Period and start?",
+"a": "10 years (CO 127, loan) — but suspended while he is under her parental authority (CO 134 I no. 1), so it only starts running when he turns 18."
+},
+{
+"id": "law-64068b23",
+"s": "law",
+"t": "4 Sales, work, mandate, GTC",
+"u": "law-r02",
+"q": "Specific vs. generic goods?",
+"a": "• Specific: one particular object (exists once in that form) — e.g., Picasso's 'Guernica', a specific apartment, a used bike.\n• Generic: defined by category + quantity — e.g., 100 kg grade A wheat, 500 galvanised 6 mm screws, an iPhone 17 256 GB black."
+},
+{
+"id": "law-a454b282",
+"s": "law",
+"t": "4 Sales, work, mandate, GTC",
+"u": "law-r02",
+"q": "Seller's main obligations",
+"a": "1. Hand over the object and transfer ownership (chattel: possession; land: land register; claims: assignment)\n2. Deliver the correct object that is free of defects (CO 197)"
+},
+{
+"id": "law-54a6e591",
+"s": "law",
+"t": "4 Sales, work, mandate, GTC",
+"u": "law-r02",
+"q": "Buyer's main obligation?",
+"a": "Pay the purchase price (CO 184 I; due on handover, CO 213)."
+},
+{
+"id": "law-4b6c9670",
+"s": "law",
+"t": "4 Sales, work, mandate, GTC",
+"u": "law-r02",
+"q": "Where: seller's warranty for defects + 2 kinds of defect",
+"a": "CO 197: 1. lack of warranted characteristics; 2. other significant defects in quality (falls short of what the buyer may objectively expect)."
+},
+{
+"id": "law-800d1d7a",
+"s": "law",
+"t": "4 Sales, work, mandate, GTC",
+"u": "law-r02",
+"q": "Warranted characteristic — definition + limit?",
+"a": "Explicit/implied declaration that the object has certain objectively ascertainable characteristics the buyer may rely on in good faith, and which influenced the decision to buy. Mere advertising puffery ('best notebook on the planet') isn't a warranty."
+},
+{
+"id": "law-984f8784",
+"s": "law",
+"t": "4 Sales, work, mandate, GTC",
+"u": "law-r02",
+"q": "Warranty vs. guarantee?",
+"a": "• Warranty: promise about properties existing at delivery.\n• Guarantee: promise that properties will last for a period.\nMatters for notice and prescription periods (no notice period for a guarantee)."
+},
+{
+"id": "law-b464d417",
+"s": "law",
+"t": "4 Sales, work, mandate, GTC",
+"u": "law-r02",
+"q": "Other significant defect — 'substantiality' means?",
+"a": "The buyer would not have concluded the contract at all, or not on the same terms, had they known of the defect."
+},
+{
+"id": "law-7cf4db65",
+"s": "law",
+"t": "4 Sales, work, mandate, GTC",
+"u": "law-r02",
+"q": "Polo shirt: size S instead of M / missing button / correct M but too small for him. Which is what?",
+"a": "1. Wrong object (aliud) → non-performance\n2. Defect → warranty CO 197\n3. Neither — correct object, no defect; buyer's own risk"
+},
+{
+"id": "law-7e9a467e",
+"s": "law",
+"t": "4 Sales, work, mandate, GTC",
+"u": "law-r02",
+"q": "Price risk vs. delivery risk?",
+"a": "• Delivery risk: if performance becomes impossible without fault, the buyer's claim to the item ends (CO 119 I).\n• Price risk: does the buyer still have to pay? In principle no (CO 119 II), unless law/contract says otherwise (CO 119 III) → sales: CO 185."
+},
+{
+"id": "law-39eb4388",
+"s": "law",
+"t": "4 Sales, work, mandate, GTC",
+"u": "law-r02",
+"q": "Where: passing of risk in sales + rule?",
+"a": "CO 185: benefit and risk pass to the buyer on conclusion of the contract (I).\nGeneric goods: only once separated, and if to be shipped, once handed over for dispatch (II). Conditional contracts: on fulfilment of the condition (III)."
+},
+{
+"id": "law-96b9e1fd",
+"s": "law",
+"t": "4 Sales, work, mandate, GTC",
+"u": "law-r02",
+"q": "Gallé lamp (unique) sold Oct 3, pickup in a week; lightning destroys it Oct 5. Must Bertrand pay?",
+"a": "Yes. Specific good → risk passed at conclusion (CO 185 I, via CO 119 III). Seller freed from delivery (CO 119 I), buyer still owes the price."
+},
+{
+"id": "law-ec66bbb1",
+"s": "law",
+"t": "4 Sales, work, mandate, GTC",
+"u": "law-r02",
+"q": "Gallé lamp II: Anne's cleaner knocks it over. Consequences?",
+"a": "Not accidental — damage caused by an auxiliary person of the seller → Anne liable for damages (CO 97 + CO 101). CO 185 doesn't apply (only for accidental loss)."
+},
+{
+"id": "law-2156c465",
+"s": "law",
+"t": "4 Sales, work, mandate, GTC",
+"u": "law-r02",
+"q": "PlayStation shipped by SwissPost is stolen by a Post employee. New console? Pay price?",
+"a": "Generic good, handed over for dispatch → risk passed (CO 185 II). Boris must pay and has no claim to a new console."
+},
+{
+"id": "law-73f04fd1",
+"s": "law",
+"t": "4 Sales, work, mandate, GTC",
+"u": "law-r02",
+"q": "Louis: used bike (pick up later), raincoat put aside, backpack still to be treated then mailed. Fire destroys all. Pay?",
+"a": "• Bike = specific → risk passed → pay.\n• Raincoat = generic but separated → risk passed → pay.\n• Backpack = generic not yet separated/dispatched → seller bears risk → no payment."
+},
+{
+"id": "law-7fcaaef5",
+"s": "law",
+"t": "4 Sales, work, mandate, GTC",
+"u": "law-r02",
+"q": "Passing of risk checklist (3 questions)",
+"a": "1. Has the contract been concluded?\n2. Was the object destroyed by accident? (If by fault → CO 97)\n3. Has the risk passed to the buyer (CO 185)?"
+},
+{
+"id": "law-004be0e2",
+"s": "law",
+"t": "4 Sales, work, mandate, GTC",
+"u": "law-r02",
+"q": "Work contract: main obligations of each side",
+"a": "• Contractor: produce and deliver the work; responsible for success.\n• Customer: pay remuneration; accept the (correct) work."
+},
+{
+"id": "law-a83e102d",
+"s": "law",
+"t": "4 Sales, work, mandate, GTC",
+"u": "law-r02",
+"q": "Where: risk in work contracts?",
+"a": "CO 376: work destroyed by accident before delivery → contractor gets no payment (I), unless customer is in default of acceptance. Paid if caused by the customer's sphere — e.g., defective material supplied, method prescribed despite warning (III)."
+},
+{
+"id": "law-8c2ca362",
+"s": "law",
+"t": "4 Sales, work, mandate, GTC",
+"u": "law-r02",
+"q": "Mandate: obligations of each side",
+"a": "• Mandatee: act diligently and faithfully (no success owed, CO 398), give account and hand over everything received (CO 400).\n• Mandator: pay remuneration if agreed/customary, reimburse expenses, release from obligations, compensate damage (CO 402)."
+},
+{
+"id": "law-7785836c",
+"s": "law",
+"t": "4 Sales, work, mandate, GTC",
+"u": "law-r02",
+"q": "GTC — definition + legal nature?",
+"a": "Contract terms pre-formulated by one party for many contracts. Private, not law: they only apply if accepted as part of the contract."
+},
+{
+"id": "law-651ff119",
+"s": "law",
+"t": "4 Sales, work, mandate, GTC",
+"u": "law-r02",
+"q": "Why are GTC used?",
+"a": "Rationalisation; filling gaps; shifting risk (disclaimers/limitations); unilateral restriction of freedom of contract ('take it or leave it')."
+},
+{
+"id": "law-9e0a3db1",
+"s": "law",
+"t": "4 Sales, work, mandate, GTC",
+"u": "law-r02",
+"q": "3 levels of judicial review of GTC",
+"a": "1. Inclusion (consent)\n2. Interpretation\n3. Content"
+},
+{
+"id": "law-41634722",
+"s": "law",
+"t": "4 Sales, work, mandate, GTC",
+"u": "law-r02",
+"q": "GTC inclusion — requirements?",
+"a": "Before/at conclusion: other party informed that GTC apply, GTC accessible and legible. Individual agreements take precedence."
+},
+{
+"id": "law-de4ac2fc",
+"s": "law",
+"t": "4 Sales, work, mandate, GTC",
+"u": "law-r02",
+"q": "Rule of unusual clauses (DFT 138 III 411)?",
+"a": "A party who accepted GTC globally isn't bound by unusual/surprising clauses it didn't expect and that alter the contract's nature, unless specifically pointed out. E.g., insurance halving benefits for mental illness hidden in the text."
+},
+{
+"id": "law-856119a6",
+"s": "law",
+"t": "4 Sales, work, mandate, GTC",
+"u": "law-r02",
+"q": "Rule of unclear clauses?",
+"a": "In case of doubt, GTC are interpreted against the drafter (in dubio contra stipulatorem)."
+},
+{
+"id": "law-364a801c",
+"s": "law",
+"t": "4 Sales, work, mandate, GTC",
+"u": "law-r02",
+"q": "Content review of GTC — which mandatory provisions?",
+"a": "CO 100 I (no exclusion for intent/gross negligence), CO 199 (fraudulently concealed defects), CO 210 IV (minimum prescription periods), CO 404 (mandate termination), UCA 8 (unfair imbalance to the detriment of consumers)."
+},
+{
+"id": "law-6e0118fc",
+"s": "law",
+"t": "4 Sales, work, mandate, GTC",
+"u": "law-r02",
+"q": "UCA Art. 8 — what does it forbid?",
+"a": "Using GTC that create a considerable and unjustified imbalance between rights and obligations to the detriment of consumers, contrary to good faith."
+},
+{
+"id": "law-6439fdfa",
+"s": "law",
+"t": "4 Sales, work, mandate, GTC",
+"u": "law-r02",
+"q": "Elsa's laptop GTC printed on the back of the receipt after payment. Included?",
+"a": "No — inclusion must take place before/at conclusion; the contract was already concluded at the register."
+},
+{
+"id": "law-ddd20732",
+"s": "law",
+"t": "4 Sales, work, mandate, GTC",
+"u": "law-r02",
+"q": "GTC: 'After six months, any liability is excluded.' Valid?",
+"a": "Not for consumer sales: CO 210 IV — prescription can't be shortened below 2 years (1 year for used goods) for consumer goods. Also CO 100 I limits."
+},
+{
+"id": "law-83231db5",
+"s": "law",
+"t": "4 Sales, work, mandate, GTC",
+"u": "law-r02",
+"q": "Subaru: individual '5-year rust warranty' package vs. GTC 'liability for rust excluded'. Which wins?",
+"a": "The individual agreement — primacy of individual agreements over GTC."
+},
+{
+"id": "law-4a485514",
+"s": "law",
+"t": "5 Non-performance",
+"u": "law-r02",
+"q": "Default vs. impossibility vs. bad performance (definitions)",
+"a": "• Default: late or no performance while still possible.\n• Impossibility: performance no longer possible/reasonable.\n• Bad performance: correct object/service but defective."
+},
+{
+"id": "law-f2d1c003",
+"s": "law",
+"t": "5 Non-performance",
+"u": "law-r02",
+"q": "Where: general claim for damages for breach of contract?",
+"a": "CO 97 I."
+},
+{
+"id": "law-989697ca",
+"s": "law",
+"t": "5 Non-performance",
+"u": "law-r02",
+"q": "Requirements of CO 97 I",
+"a": "1. (Valid contract)\n2. Breach of contract\n3. Damage\n4. Legal (adequate) causation\n5. Fault — presumed; obligor must prove absence of fault"
+},
+{
+"id": "law-f719bfb8",
+"s": "law",
+"t": "5 Non-performance",
+"u": "law-r02",
+"q": "Damage — definition (difference theory)?",
+"a": "Involuntary reduction of assets: difference between the obligee's current assets and the assets they would have without the damaging event. Pure emotional distress isn't damage (→ moral compensation only in narrow cases, CO 47/49)."
+},
+{
+"id": "law-7fc9a2c8",
+"s": "law",
+"t": "5 Non-performance",
+"u": "law-r02",
+"q": "Sailboat with hole: repair costs / ruined holiday / renting a replacement boat. Recoverable?",
+"a": "Repair costs → yes (damage). Ruined vacation / distress → no (no financial loss). Rental of replacement → yes if reasonable (damage mitigation)."
+},
+{
+"id": "law-7da72b92",
+"s": "law",
+"t": "5 Non-performance",
+"u": "law-r02",
+"q": "Positive vs. negative contractual interest",
+"a": "• Positive: as if the contract had been duly performed (e.g., lost profit, higher cover price).\n• Negative: as if the contract had never been concluded (e.g., wasted expenses)."
+},
+{
+"id": "law-6ea6eef5",
+"s": "law",
+"t": "5 Non-performance",
+"u": "law-r02",
+"q": "Where: obligor's default — reminder?",
+"a": "CO 102 I: obligation due + reminder by obligee."
+},
+{
+"id": "law-19615fdd",
+"s": "law",
+"t": "5 Non-performance",
+"u": "law-r02",
+"q": "No reminder needed when… (CO 102 II)",
+"a": "• A certain due date was agreed (incl. fixed transactions) — e.g., 'delivery on Oct 1'\n• Due date fixed by a properly given notice of termination\n• Definitive refusal to perform"
+},
+{
+"id": "law-76600d3c",
+"s": "law",
+"t": "5 Non-performance",
+"u": "law-r02",
+"q": "What counts as a reminder?",
+"a": "A clear demand: 'We urge you to…', 'How much longer do we have to wait…?', a list of outstanding amounts after the deadline, a payment order (debt enforcement), a lawsuit, setting a time limit under CO 107. First reminder costs are borne by the obligee."
+},
+{
+"id": "law-da6560c7",
+"s": "law",
+"t": "5 Non-performance",
+"u": "law-r02",
+"q": "Legal consequences of default (general)",
+"a": "• CO 103: liability for accidental damage (regardless of fault)\n• CO 103/106: damages for late performance (fault required)\n• CO 104/105: 5% default interest on money debts\n• Synallagmatic contracts: CO 107–109 (needs a time limit)"
+},
+{
+"id": "law-91fc70b7",
+"s": "law",
+"t": "5 Non-performance",
+"u": "law-r02",
+"q": "CO 107: the obligee's 3 options after an unsuccessful time limit",
+"a": "1. Insist on performance + damages for delay\n2. Waive performance + damages = positive interest (CO 107 II)\n3. Withdraw + damages = negative interest (CO 109)\nOptions 2/3 must be declared without delay after the time limit expires."
+},
+{
+"id": "law-36bafca1",
+"s": "law",
+"t": "5 Non-performance",
+"u": "law-r02",
+"q": "Time limit for subsequent performance — formalities?",
+"a": "Must be 'reasonable' (too short → extended, still effective); no form; end date or period; can be combined with the reminder."
+},
+{
+"id": "law-be7dcf8f",
+"s": "law",
+"t": "5 Non-performance",
+"u": "law-r02",
+"q": "No time limit needed when… (CO 108)",
+"a": "1. Definitive refusal ('I won't deliver')\n2. Performance has become pointless (spring collection delivered in autumn)\n3. Relative fixed transaction (performance at a precise moment, e.g., share purchase before 12:00 on Oct 9)"
+},
+{
+"id": "law-bda1462e",
+"s": "law",
+"t": "5 Non-performance",
+"u": "law-r02",
+"q": "Withdrawal under CO 109 — consequences?",
+"a": "Both sides return what they received; obligee can claim damages for the negative interest if the obligor is at fault (CO 109 II)."
+},
+{
+"id": "law-4ff316b7",
+"s": "law",
+"t": "5 Non-performance",
+"u": "law-r02",
+"q": "Motorbike paid 8,000 upfront, not delivered; same bike costs 8,400 elsewhere. How should Anton proceed?",
+"a": "Remind (CO 102 I, no fixed date) + time limit (CO 107 I) → then waive performance + positive interest (CO 107 II): buy elsewhere and claim 8,000 back + 400 extra cost."
+},
+{
+"id": "law-ef5b8194",
+"s": "law",
+"t": "5 Non-performance",
+"u": "law-r02",
+"q": "Motorbike variant: elsewhere it's 7,400. Best option?",
+"a": "Withdraw (CO 109): get the 8,000 back and buy for 7,400 (no damage to claim)."
+},
+{
+"id": "law-0e82ff55",
+"s": "law",
+"t": "5 Non-performance",
+"u": "law-r02",
+"q": "Washing machine: pick-up agreed for March 25; seller says on March 23 it won't be ready before mid-April. In default since when?",
+"a": "From March 25 — certain due date, no reminder needed (CO 102 II). (The refusal could also be a definitive refusal.)"
+},
+{
+"id": "law-032ffa17",
+"s": "law",
+"t": "5 Non-performance",
+"u": "law-r02",
+"q": "Washing machine: laundromat costs, bus fare, compensation for lost time — recoverable?",
+"a": "Laundromat + bus costs → yes, damages for delay (CO 103 I / 97, fault presumed). Lost leisure time → no, it's not financial damage."
+},
+{
+"id": "law-bb805674",
+"s": "law",
+"t": "5 Non-performance",
+"u": "law-r02",
+"q": "Obligee's default — 3 requirements and where?",
+"a": "CO 91 ff.: 1. obligation dischargeable 2. performance duly offered 3. obligee unjustifiably refuses to accept/cooperate.\nEffect: obligor still owes performance but may deposit/sell (CO 92 ff.); risk passes to obligee."
+},
+{
+"id": "law-1f82782f",
+"s": "law",
+"t": "5 Non-performance",
+"u": "law-r02",
+"q": "Heating oil: André isn't there at the agreed time; on the way back Bettina's oil leaks out in an accident she didn't cause. Must André pay?",
+"a": "Yes — André is in obligee's default → risk passed to him."
+},
+{
+"id": "law-cd004875",
+"s": "law",
+"t": "5 Non-performance",
+"u": "law-r02",
+"q": "Impossibility overview: initial objective / initial subjective / subsequent at fault / subsequent not at fault",
+"a": "• Initial objective → contract void (CO 20) (possibly culpa in contrahendo)\n• Initial subjective → valid → damages, positive interest (CO 97)\n• Subsequent, at fault → damages (CO 97)\n• Subsequent, not at fault → obligation extinguished (CO 119); counter-performance falls away unless risk passed (CO 119 III / 185)"
+},
+{
+"id": "law-1ef7f4d0",
+"s": "law",
+"t": "5 Non-performance",
+"u": "law-r02",
+"q": "Objective vs. subjective impossibility?",
+"a": "Objective: no one can perform. Subjective: only this obligor can't (e.g., already sold the painting to C)."
+},
+{
+"id": "law-b74a0a8a",
+"s": "law",
+"t": "5 Non-performance",
+"u": "law-r02",
+"q": "Factual, legal and economic impossibility — examples",
+"a": "• Factual: container with car falls into the sea\n• Legal: building to be demolished becomes a listed monument\n• Economic: summit only reachable by helicopter after cable car failure (unreasonable effort)"
+},
+{
+"id": "law-c100540c",
+"s": "law",
+"t": "5 Non-performance",
+"u": "law-r02",
+"q": "Picasso sold to Tina: Leo sold it to someone else meanwhile. Consequence?",
+"a": "Subsequent subjective impossibility at fault → damages, positive interest (CO 97)."
+},
+{
+"id": "law-0c01bbb1",
+"s": "law",
+"t": "5 Non-performance",
+"u": "law-r02",
+"q": "Picasso: stolen despite top security / destroyed by a truck running a red light. Must Tina pay?",
+"a": "Not Leo's fault → Leo freed (CO 119 I). Specific good → risk passed at conclusion (CO 119 III + 185 I) → Tina still pays the price."
+},
+{
+"id": "law-a4c34d1a",
+"s": "law",
+"t": "5 Non-performance",
+"u": "law-r02",
+"q": "Picasso: destroyed by fire from Leo's cigarette?",
+"a": "Impossibility at fault → damages (CO 97)."
+},
+{
+"id": "law-8b1bdfe4",
+"s": "law",
+"t": "5 Non-performance",
+"u": "law-r02",
+"q": "Brick&Mortar: delivery late because Delivery Ltd.'s supplier is overbooked. Crane rental costs claimable?",
+"a": "Yes — default (fixed date, CO 102 II) → damages for delay (CO 103 / 97). Supplier's problems don't excuse Delivery Ltd. (its own risk/organisation)."
+},
+{
+"id": "law-ae9c15fe",
+"s": "law",
+"t": "6 Bad performance",
+"u": "law-r02",
+"q": "Aliud vs. peius — definitions",
+"a": "• Aliud: wrong object delivered (for generic goods: a different category) → non-performance (CO 102 ff.)\n• Peius: correct object but defective → bad performance (warranty CO 197 ff.)"
+},
+{
+"id": "law-e690572e",
+"s": "law",
+"t": "6 Bad performance",
+"u": "law-r02",
+"q": "Why does aliud vs. peius matter?",
+"a": "Peius: duty to inspect + give notice (CO 201) and short prescription (CO 210).\nAliud: default rules (reminder + time limit), no notice duty, normal prescription."
+},
+{
+"id": "law-d5dadcfe",
+"s": "law",
+"t": "6 Bad performance",
+"u": "law-r02",
+"q": "Wine from Montblanc delivered instead of Panadès; buyer complains 7 months later. Too late? (DFT 40 II 480)",
+"a": "No — different region = different category → aliud → no notice duty under CO 201; default rules apply."
+},
+{
+"id": "law-295c8a20",
+"s": "law",
+"t": "6 Bad performance",
+"u": "law-r02",
+"q": "Bad performance of main vs. ancillary obligation — legal basis?",
+"a": "• Main obligation: Specific Part (sale CO 197 ff., lease CO 258 ff., work CO 367 ff.)\n• Main obligation without special rules, and ancillary obligations: CO 97 I"
+},
+{
+"id": "law-c576e23c",
+"s": "law",
+"t": "6 Bad performance",
+"u": "law-r02",
+"q": "Sales warranty rights: 3 options + where",
+"a": "• Rescission (CO 205/208)\n• Reduction of price (CO 205)\n• Substitute delivery — generic goods only (CO 206)\n+ damages (if seller at fault). No statutory right to repair in sales law."
+},
+{
+"id": "law-693144b4",
+"s": "law",
+"t": "6 Bad performance",
+"u": "law-r02",
+"q": "Damages on rescission of a sale — CO 208 II vs. III",
+"a": "• CO 208 II: direct/immediate damage → regardless of fault (e.g., dismantling and return costs)\n• CO 208 III: further (consequential) damage, e.g., lost income → only if seller can't prove no fault"
+},
+{
+"id": "law-e87db667",
+"s": "law",
+"t": "6 Bad performance",
+"u": "law-r02",
+"q": "Oven: buyer rescinds; 1,200 dismantling/return costs; lost income of 4,000. Recoverable?",
+"a": "1,200 → yes, direct damage, regardless of fault (CO 208 II). 4,000 lost income → further damage, only if Xavier is at fault (CO 208 III)."
+},
+{
+"id": "law-9d115dd4",
+"s": "law",
+"t": "6 Bad performance",
+"u": "law-r02",
+"q": "Oven II: can Steven rescind AND reduce? Can he have a third party repair it at the seller's cost?",
+"a": "He must choose rescission or reduction (CO 205), not both. No statutory right to repair (or repair by a third party) in sales law — only if agreed."
+},
+{
+"id": "law-dc7ca0ef",
+"s": "law",
+"t": "6 Bad performance",
+"u": "law-r02",
+"q": "4 requirements of sales warranty claims",
+"a": "1. Object defective (CO 197)\n2. Timely inspection and notice (CO 201)\n3. Buyer did not know the defect at purchase (CO 200)\n4. No (valid) exclusion of warranty (CO 199)"
+},
+{
+"id": "law-c4448063",
+"s": "law",
+"t": "6 Bad performance",
+"u": "law-r02",
+"q": "CO 201: when to inspect and notify?",
+"a": "Inspect as soon as feasible in the normal course of business; notify:\n• Apparent defects: immediately after inspection (rule of thumb 5–7 days) (CO 201 I/II)\n• Hidden defects: immediately on discovery (CO 201 III)\n• Immovable objects: min. 60 days (since Jan 1, 2026; CO 201 IV / 219a)"
+},
+{
+"id": "law-e45299d5",
+"s": "law",
+"t": "6 Bad performance",
+"u": "law-r02",
+"q": "Laptop screen defective on unboxing; buyer emails a month later. Rights?",
+"a": "Apparent defect notified too late → warranty rights forfeited (CO 201 II)."
+},
+{
+"id": "law-582cc3a6",
+"s": "law",
+"t": "6 Bad performance",
+"u": "law-r02",
+"q": "Snow blower bought in autumn; doesn't work at the first snow in January; reported promptly. Rights?",
+"a": "Defect couldn't be detected before snow → hidden defect → notice in time (CO 201 III)."
+},
+{
+"id": "law-b7a97a44",
+"s": "law",
+"t": "6 Bad performance",
+"u": "law-r02",
+"q": "Laptop defect (present from manufacture) appears 3 years after purchase. Warranty claims?",
+"a": "Time-barred — 2 years from delivery (CO 210 I), even if the defect was hidden. Alternative: fundamental error (no absolute time limit)."
+},
+{
+"id": "law-5334736a",
+"s": "law",
+"t": "6 Bad performance",
+"u": "law-r02",
+"q": "Can the parties change the warranty prescription periods?",
+"a": "Only within limits (CO 210 IV): no shorter than 2 years (1 year for used goods) for consumer goods sold to a consumer; and never for fraud."
+},
+{
+"id": "law-7d1c8bc7",
+"s": "law",
+"t": "6 Bad performance",
+"u": "law-r02",
+"q": "Price reduction: relative method formula",
+"a": "reduced price / agreed price = objective value with defect / objective value without defect.\nE.g., price 1,000; value 2,000 → 1,500 with defect → reduced price = 750."
+},
+{
+"id": "law-3d6bae3a",
+"s": "law",
+"t": "6 Bad performance",
+"u": "law-r02",
+"q": "Work contract warranty rights: 3 options + where",
+"a": "• Rescission (CO 368 I) — only if the customer can't reasonably be expected to accept; excluded under CO 368 III (work on customer's land that can't be removed without disproportionate harm)\n• Reduction (CO 368 II)\n• Rectification (free repair, CO 368 II) unless excessive cost\n+ damages if at fault"
+},
+{
+"id": "law-b21a2b28",
+"s": "law",
+"t": "6 Bad performance",
+"u": "law-r02",
+"q": "Inspection and notice in work contracts?",
+"a": "CO 367 / 370: same as sales — apparent defects immediately (otherwise work deemed approved), hidden defects immediately on discovery. Immovable works: min. 60 days (CO 367 Ibis, since 2026)."
+},
+{
+"id": "law-a2065e4d",
+"s": "law",
+"t": "6 Bad performance",
+"u": "law-r02",
+"q": "2026 changes to construction contracts?",
+"a": "• 60-day minimum notice period for defects in immovable works (CO 367 Ibis), also for incorporated movable works and architects'/engineers' plans\n• Customer's right to rectification can't be excluded in advance (CO 368 IIbis)"
+},
+{
+"id": "law-00699613",
+"s": "law",
+"t": "6 Bad performance",
+"u": "law-r02",
+"q": "Swimming pool 5–8 cm too short; owner demands extension for free. (DFT 93 II 317)",
+"a": "Rectification refused where it causes excessive costs relative to the owner's interest → reduction instead (CO 368 II)."
+},
+{
+"id": "law-d797800d",
+"s": "law",
+"t": "6 Bad performance",
+"u": "law-r02",
+"q": "Veranda with unsanded slats: rescission, reduction or rectification?",
+"a": "Reduction or rectification — rescission excluded for works on the customer's land (CO 368 III)."
+},
+{
+"id": "law-f8c328ab",
+"s": "law",
+"t": "6 Bad performance",
+"u": "law-r02",
+"q": "Prescription for work contract warranty?",
+"a": "CO 371: 2 years movables, 5 years immovables (and incorporated movables) from acceptance; changes limited (CO 371 III → 210 IV)."
+},
+{
+"id": "law-bb5d5d80",
+"s": "law",
+"t": "6 Bad performance",
+"u": "law-r02",
+"q": "Mandate: remedies for bad performance",
+"a": "• Termination at any time (CO 404 I; damages if inopportune, II)\n• Fee reduction (DFT 124 III 423)\n• Damages: CO 398 II + CO 97"
+},
+{
+"id": "law-d2990f46",
+"s": "law",
+"t": "6 Bad performance",
+"u": "law-r02",
+"q": "Lawyer Lara uses the wrong (non-cantonal) form, so the lease termination is void. Marco's claim?",
+"a": "Damages from Lara for bad performance of the mandate (CO 398 II + 97) — lack of required diligence."
+},
+{
+"id": "law-fb29c287",
+"s": "law",
+"t": "6 Bad performance",
+"u": "law-r02",
+"q": "Limits to excluding liability",
+"a": "• All contracts: not for intent or gross negligence (CO 100 I)\n• Sales: not for fraudulently concealed defects (CO 199, 192 III)\n• Lease of residential/commercial premises: not for landlord's obligations (CO 256 II)\n• Mandate: per lecture — not at all"
+},
+{
+"id": "law-f94f43bd",
+"s": "law",
+"t": "6 Bad performance",
+"u": "law-r02",
+"q": "When should a buyer invoke fundamental error instead of warranty?",
+"a": "When warranty rights are lost: late notice (forfeited) or prescription expired. Error has no absolute time limit (only 1 year from discovery, CO 31; refund claim under unjust enrichment, CO 67)."
+},
+{
+"id": "law-429a20ad",
+"s": "law",
+"t": "6 Bad performance",
+"u": "law-r02",
+"q": "Error instead of warranty — 4 cautions",
+"a": "1. Asserting warranty claims = approval → error no longer possible (CO 31)\n2. Not if liability for the defect was validly excluded\n3. Only in sales, not work contracts\n4. No contractual damages when invoking error"
+},
+{
+"id": "law-75f7884d",
+"s": "law",
+"t": "7 Lease",
+"u": "law-r02",
+"q": "Landlord's main obligation + where?",
+"a": "Hand over the object fit for its intended use and keep it in that condition (CO 253, 256). Other: disclose previous rent (256a), taxes and charges (256b), consent to sublease (262)."
+},
+{
+"id": "law-241102e0",
+"s": "law",
+"t": "7 Lease",
+"u": "law-r02",
+"q": "Tenant's obligations + where?",
+"a": "Pay rent (CO 253, 257); accessory charges if agreed (257a); careful use (257f); notify defects (257g) and tolerate repairs/visits (257h); return the object (267)."
+},
+{
+"id": "law-a69d59c9",
+"s": "law",
+"t": "7 Lease",
+"u": "law-r02",
+"q": "Defect at handover (initial) — tenant's options (CO 258)",
+"a": "• Substantial/severe: refuse to accept → default rules CO 107–109\n• Minor/moderate: accept and use warranty rights CO 259a–259i"
+},
+{
+"id": "law-8a05a1e8",
+"s": "law",
+"t": "7 Lease",
+"u": "law-r02",
+"q": "Defect arising during the lease (CO 259)",
+"a": "• Minor defects: tenant fixes at own cost (but at the start may demand repair)\n• Other defects: warranty claims CO 259a–259i"
+},
+{
+"id": "law-72d696ad",
+"s": "law",
+"t": "7 Lease",
+"u": "law-r02",
+"q": "Tenant's warranty rights (CO 259a ff.)",
+"a": "• Repair (CO 259b) — if refused: termination with immediate effect for severe defects (259b a) or repair by tenant at landlord's cost for moderate (259b b)\n• Rent reduction (CO 259d)\n• Damages if landlord at fault (CO 259e)\n• Deposit of rent (CO 259g)"
+},
+{
+"id": "law-5b9a5aba",
+"s": "law",
+"t": "7 Lease",
+"u": "law-r02",
+"q": "Dario's heating broken all winter (10 °C), landlord refuses to repair. Options?",
+"a": "Severe defect: demand repair; landlord refuses → terminate with immediate effect (CO 259b a); rent reduction (259d); deposit rent (259g); damages if fault (259e)."
+},
+{
+"id": "law-0833b43f",
+"s": "law",
+"t": "7 Lease",
+"u": "law-r02",
+"q": "Subletting — requirement and when can the landlord refuse?",
+"a": "CO 262: landlord's consent. Refusal only if: 1. terms of sublease not disclosed; 2. terms unfair compared to the lease (e.g., big markup); 3. considerable disadvantage for the landlord."
+},
+{
+"id": "law-bc804f67",
+"s": "law",
+"t": "7 Lease",
+"u": "law-r02",
+"q": "Where: protection against unfair rent?",
+"a": "CO 269 ff. (unfairness CO 269; not unfair CO 269a; increase formalities CO 269d; contesting CO 270 ff.)."
+},
+{
+"id": "law-dbda4995",
+"s": "law",
+"t": "7 Lease",
+"u": "law-r02",
+"q": "Rent is not unfair if… (CO 269a)",
+"a": "customary for the area; covers cost increases; reference interest rate increases; added services; inflation balanced; landlord makes no excessive profit."
+},
+{
+"id": "law-7ce26022",
+"s": "law",
+"t": "7 Lease",
+"u": "law-r02",
+"q": "Rule of thumb: reference interest rate +0.25% → rent +?",
+"a": "+3%."
+},
+{
+"id": "law-5cdc5676",
+"s": "law",
+"t": "7 Lease",
+"u": "law-r02",
+"q": "Requirements for a rent increase (CO 269d)",
+"a": "1. Official cantonal form (qualified written form)\n2. Reasons stated\n3. Received at least 10 days before the notice period begins, effective at the next termination date"
+},
+{
+"id": "law-f631771b",
+"s": "law",
+"t": "7 Lease",
+"u": "law-r02",
+"q": "Linda: reference rate 1.25% → 1.75%, landlord raises rent by 15%. Can she act?",
+"a": "+0.5% justifies max ~6% → 15% is excessive → contest the increase as unfair (CO 270b, within 30 days)."
+},
+{
+"id": "law-0256a0c5",
+"s": "law",
+"t": "7 Lease",
+"u": "law-r02",
+"q": "Notice periods for leases (ordinary termination)",
+"a": "• Immovable property / movable structures: 3 months (CO 266b)\n• Residential: 3 months (CO 266c)\n• Commercial: 6 months (CO 266d)\n• Furnished rooms / parking: 2 weeks (CO 266e)\n• Movables: 3 days (CO 266f)"
+},
+{
+"id": "law-0a2cd383",
+"s": "law",
+"t": "7 Lease",
+"u": "law-r02",
+"q": "Notice/termination date not respected — consequence?",
+"a": "Termination is still valid but takes effect at the next termination date (CO 266a II)."
+},
+{
+"id": "law-6b6022db",
+"s": "law",
+"t": "7 Lease",
+"u": "law-r02",
+"q": "Extraordinary termination — tenant vs. landlord grounds",
+"a": "Tenant: severe defects (CO 259b a). Landlord: tenant in arrears (257d), breach of duty of care (257f). Both: good cause (CO 266g)."
+},
+{
+"id": "law-a8560ab5",
+"s": "law",
+"t": "7 Lease",
+"u": "law-r02",
+"q": "Tenant in arrears (CO 257d) — deadlines for residential/commercial premises",
+"a": "Written time limit to pay with threat of termination: min. 30 days → then notice of 30 days to the end of a month. (Other objects: 10 days, then immediate.)"
+},
+{
+"id": "law-c54989bd",
+"s": "law",
+"t": "7 Lease",
+"u": "law-r02",
+"q": "Form of a landlord's termination of residential/commercial leases?",
+"a": "Writing + official cantonal form (CO 266l); family home: sent separately to tenant and spouse (CO 266n). Otherwise void (CO 266o)."
+},
+{
+"id": "law-1636502f",
+"s": "law",
+"t": "7 Lease",
+"u": "law-r02",
+"q": "Where: tenant's protection against abusive termination?",
+"a": "CO 271 / 271a: contestable if contrary to good faith — e.g., retaliatory termination, to force a contract change or a purchase, family change. Temporal: during proceedings and 3 years after proceedings won by the tenant."
+},
+{
+"id": "law-89249508",
+"s": "law",
+"t": "7 Lease",
+"u": "law-r02",
+"q": "Extension of the lease (CO 272 ff.)",
+"a": "If termination causes hardship to the tenant not justified by the landlord's interest (CO 272). Excluded e.g. for arrears or serious breaches (272a). Max: 4 years residential, 6 years commercial (272b)."
+},
+{
+"id": "law-62322593",
+"s": "law",
+"t": "8 Employment",
+"u": "law-r02",
+"q": "Employment contract: key feature vs. work contract and mandate?",
+"a": "Subordination (instructions, hours, place, equipment) and labour owed, not success. Continuous contract. CO 319 ff.; many one-sidedly mandatory rules (CO 362) and some absolutely mandatory ones (CO 361)."
+},
+{
+"id": "law-19ff358f",
+"s": "law",
+"t": "8 Employment",
+"u": "law-r02",
+"q": "Employee's main duties + where?",
+"a": "Work in person (CO 321); overtime if necessary (321c); follow instructions (321d); care and loyalty incl. confidentiality (321a); accountability (321b)."
+},
+{
+"id": "law-afd4beb6",
+"s": "law",
+"t": "8 Employment",
+"u": "law-r02",
+"q": "Contractual vs. statutory overtime",
+"a": "• Contractual (CO 321c): beyond contract hours → salary + 25% or time off if agreed; can be waived in writing.\n• Statutory (EmpA 13): beyond 45h (industry/office/sales) or 50h (others) → mandatory 25% (or time off with consent)."
+},
+{
+"id": "law-e70dd3e6",
+"s": "law",
+"t": "8 Employment",
+"u": "law-r02",
+"q": "Leona: contract 40 h, worked 52 h as a trainee at a law firm (office). Overtime?",
+"a": "12 h contractual overtime (CO 321c), of which 7 h (above 45 h) are statutory overtime (EmpA 13) — those 7 h can't be waived."
+},
+{
+"id": "law-1597926f",
+"s": "law",
+"t": "8 Employment",
+"u": "law-r02",
+"q": "Breaches of the duty of care and loyalty (CO 321a) — examples",
+"a": "Criminal offences / inappropriate behaviour toward employer; working for a third party during working hours/vacation (if harmful); private use of company facilities."
+},
+{
+"id": "law-901bd1e0",
+"s": "law",
+"t": "8 Employment",
+"u": "law-r02",
+"q": "Employer's main duties",
+"a": "Pay salary (CO 322 ff.); protect the employee's personality (328); provide tools/materials (327); grant time off, holidays, leave (329 ff.); insurance."
+},
+{
+"id": "law-6e04f92b",
+"s": "law",
+"t": "8 Employment",
+"u": "law-r02",
+"q": "Salary during illness — where + conditions?",
+"a": "CO 324a: illness, accident, legal duty, pregnancy; employment lasted/agreed for > 3 months; not during the probation period (per lecture); no fault (excluded only for gross negligence/intent). 1st year: 3 weeks; then 'appropriately longer' (scales)."
+},
+{
+"id": "law-a2254584",
+"s": "law",
+"t": "8 Employment",
+"u": "law-r02",
+"q": "Scales for sick pay (Basel / Bern / Zurich): years 1–4",
+"a": "Year 1: 3 weeks everywhere.\nBasel: 2 m, 2 m, 3 m\nBern: 1 m, 2 m, 2 m\nZurich: 8 w, 9 w, 10 w"
+},
+{
+"id": "law-9e7a7b61",
+"s": "law",
+"t": "8 Employment",
+"u": "law-r02",
+"q": "Pascale (since May 2022, St. Gallen) goes to a concert with a cold, gets bronchitis, 5 weeks off from Jan 10, 2025. Salary?",
+"a": "Yes — 3rd year of service; slight carelessness isn't gross negligence → no fault. Scales give 2 months / 9 weeks → 5 weeks covered."
+},
+{
+"id": "law-87ff3025",
+"s": "law",
+"t": "8 Employment",
+"u": "law-r02",
+"q": "Holidays: minimum entitlement and who chooses the timing?",
+"a": "Min. 4 weeks per year (5 weeks up to age 20) (CO 329a). Employer decides timing but considers employee's wishes (CO 329c II). Salary continues (329d)."
+},
+{
+"id": "law-8cf40818",
+"s": "law",
+"t": "8 Employment",
+"u": "law-r02",
+"q": "Where: employee's liability for damage + requirements?",
+"a": "CO 321e: breach of contract, damage, causation, fault. Standard of care depends on education, skills, job risk and what the employer knew (321e II)."
+},
+{
+"id": "law-fc7c9cc8",
+"s": "law",
+"t": "8 Employment",
+"u": "law-r02",
+"q": "Limits on employee liability (occupational risk)?",
+"a": "Mistakes expected even from careful employees (high pace, fragile/low-value material) are the employer's risk → liability limited/reduced."
+},
+{
+"id": "law-7c2d4596",
+"s": "law",
+"t": "8 Employment",
+"u": "law-r02",
+"q": "Lars infects the company computer with malware while shopping/streaming privately. Liable for CHF 1,200?",
+"a": "Yes — breach of loyalty (private use of equipment, CO 321a), causation, fault → CO 321e."
+},
+{
+"id": "law-88006fe7",
+"s": "law",
+"t": "8 Employment",
+"u": "law-r02",
+"q": "Probation period: notice?",
+"a": "7 days, any day (CO 335b). Probation: first month, max. 3 months."
+},
+{
+"id": "law-4b5ab466",
+"s": "law",
+"t": "8 Employment",
+"u": "law-r02",
+"q": "Ordinary notice periods after probation (CO 335c)",
+"a": "1st year: 1 month; 2nd–9th year: 2 months; from 10th year: 3 months — to the end of a month."
+},
+{
+"id": "law-677677c7",
+"s": "law",
+"t": "8 Employment",
+"u": "law-r02",
+"q": "Termination with immediate effect — where + requirement?",
+"a": "CO 337: good cause — circumstances making continuation unreasonable in good faith. Any time, both parties."
+},
+{
+"id": "law-b811dbfe",
+"s": "law",
+"t": "8 Employment",
+"u": "law-r02",
+"q": "Substantive protection (abusive termination) — where + consequence?",
+"a": "CO 336 (list of abusive reasons). Termination stays valid, but compensation up to 6 months' salary (CO 336a)."
+},
+{
+"id": "law-9df1fb7b",
+"s": "law",
+"t": "8 Employment",
+"u": "law-r02",
+"q": "Temporal protection (blocking periods) — where + effect?",
+"a": "CO 336c: employer can't terminate during e.g. illness/accident (30/90/180 days by year of service), pregnancy and 16 weeks after birth, military service. Notice given during blocking → void; given before → notice period suspended and resumes after, extended to the end of the month."
+},
+{
+"id": "law-8ce70ae9",
+"s": "law",
+"t": "8 Employment",
+"u": "law-r02",
+"q": "Johanna (since July 2020) is given notice on Jan 23, 2024. When does employment end?",
+"a": "4th year → 2 months to end of month (CO 335c): March 31, 2024."
+},
+{
+"id": "law-6283ed0f",
+"s": "law",
+"t": "8 Employment",
+"u": "law-r02",
+"q": "Johanna becomes pregnant on March 15, 2024 (birth Dec 15, 2024). Effect on termination?",
+"a": "Notice period suspended (CO 336c II): blocking until 16 weeks after birth (Apr 6, 2025); remaining 17 days run until Apr 23 → extended to end of month: April 30, 2025."
+},
+{
+"id": "law-c34cce59",
+"s": "law",
+"t": "Formation validity",
+"u": "law-r01",
+"q": "Formation validity (diagram): Name the 7 hidden conditions for the validity of a contract.",
+"a": "• Consensus\n• Form requirements\n• Permissible content: not unlawful/immoral/impossible\n• Capacity to act\n• No unfair advantage\n• No defects of intent\n• Valid agency\nAbove the dashed line: missing → no contract / contract void. Inside the “Contestability” box: contract is valid but can be contested (CO 21, CO 23 ff.). Lack of authority makes the contract pending until ratified (CO 38).\nLegal basis: CO 1; CO 11; CO 19/20; CC 13; CO 21; CO 23 ff.; CO 32 ff.\n\n📖 Statute navigation🟡 YELLOW — CO 1, CO 11, CO 20, CO 32, CC 13\n🟣 PURPLE — CO 21, CO 23"
+},
+{
+"id": "law-e349412d",
+"s": "law",
+"t": "Formation validity",
+"u": "law-r01",
+"q": "Formation validity (diagram): Consensus flowchart: what is the result at each hidden box?",
+"a": "• Natural consensus\n• No → open dissent (no contract)\n• Yes → normative consensus\n• No → hidden dissent (no contract)\nActual matching intent wins even over mistaken wording (CO 18 I). Otherwise the principle of trust decides how a reasonable recipient would understand the declaration; the party whose intent differs is bound but may contest for error (CO 23 ff.).\nLegal basis: CO 1 I; CO 18 I\n\n📖 Statute navigation🟡 YELLOW — CO 1; CO 18 (go to CO 11 tab)"
+},
+{
+"id": "law-4ac5253f",
+"s": "law",
+"t": "Defects of intent",
+"u": "law-r01",
+"q": "Defects of intent (diagram): When is an error fundamental? Fill in the hidden cases and criteria.",
+"a": "• the type of contract (CO 24 I no. 1)\n• the subject matter or person (CO 24 I no. 2)\n• the scope of performance (CO 24 I no. 3)\n• Subjective materiality\n• Objective materiality\n• Recognizability for the counterparty\n1–3 = error in declaration. 4–6 = criteria of the fundamental error in motive (basic error, CO 24 I no. 4). A simple error in motive is not fundamental (CO 24 II). Effect of a fundamental error: the contract is not binding on the party in error (CO 23), who must contest within one year (CO 31).\nLegal basis: CO 23; CO 24 I no. 1–4; CO 24 II\n\n📖 Statute navigation🟣 PURPLE — CO 23; CO 24 (go to CO 23 tab)"
+},
+{
+"id": "law-104fffbf",
+"s": "law",
+"t": "Defects of intent",
+"u": "law-r01",
+"q": "Approval of the contract (CO 31): what is the time limit, and when does it start for each defect?",
+"a": "• one year\n• discovery of the error\n• discovery of the fraud\n• end of the duress\nIf the party does not declare within one year that it will not uphold the contract, the contract is deemed approved (CO 31 I, II). Same one-year limit for unfair advantage (CO 21 II).\nLegal basis: CO 31 I, II; CO 21 II\n\n📖 Statute navigation🟣 PURPLE — CO 31 (go to CO 23 tab); CO 21"
+},
+{
+"id": "law-b9e7ca64",
+"s": "law",
+"t": "Agency",
+"u": "law-r01",
+"q": "Representation despite lack of authority: which provision protects the bona fide third party in each case, and what is the umbrella term?",
+"a": "• CO 33 III\n• CO 34 III\n• CO 37 I\n• Agency by estoppel\nThe principal is bound although the agent lacked authority when the third party relied in good faith on (1) the principal’s notification of authority, (2) a revocation that was never communicated to the third party, or (3) the agent did not know the power of attorney had ended.\nLegal basis: CO 33 III; CO 34 III; CO 37 I\n\n📖 Statute navigation🟡 YELLOW — CO 33, 34, 37 (go to CO 32 tab)"
+},
+{
+"id": "law-ca628378",
+"s": "law",
+"t": "Contract types performance",
+"u": "law-r02",
+"q": "Statutory place of performance (no agreement, CO 74 II): fill in the type of obligation and the place for each category.",
+"a": "• Obligation to bring\n• Payment at obligee’s domicile/seat\n• Obligation to retrieve\n• Collection at the place the object is located\n• Obligation to retrieve\n• Collection at the obligor’s domicile/seat\n• Obligation to retrieve\n• Performance at obligor’s domicile/seat\nMoney debts are “brought” to the creditor (CO 74 II no. 1); specific objects are collected where they were at conclusion (no. 2); everything else, including generic goods and services, at the obligor’s domicile (no. 3). An agreement always prevails (CO 74 I).\nLegal basis: CO 74 I, II no. 1–3\n\n📖 Statute navigation🟢 GREEN — CO 74 (go to CO 68 tab)"
+},
+{
+"id": "law-a717c8e2",
+"s": "law",
+"t": "Prescription",
+"u": "law-r02",
+"q": "Prescription (diagram): Key prescription periods: fill in the hidden periods.",
+"a": "• 10 years\n• 5 years\n• 3 or 20 years\n• 2 and 5 years\n• 3 or 10 years\n• 3 or 20 years\nTwo-number periods = relative period (from knowledge of damage and liable person) / absolute period (from the damaging event). Warranty: 2 years for movables, 5 years for immovables (or movables incorporated into them).\nLegal basis: CO 127; CO 128; CO 128a; CO 210/371; CO 60 I; CO 60 Ibis\n\n📖 Statute navigation🩷 PINK — CO 127; CO 128, 128a (go to CO 127 tab)\n🟣 PURPLE — CO 210 (go to CO 201 tab); CO 371 (go to CO 367 tab)\n🟢 GREEN — CO 60 (no tab, flip back from CO 68 tab)"
+},
+{
+"id": "law-6e9f392a",
+"s": "law",
+"t": "Breach default impossibility",
+"u": "law-r02",
+"q": "Breach default impossibility (diagram): Types of breach of contract: which provisions apply in each hidden box?",
+"a": "• CO 102 et seqq.\n• CO 190 et seq. and CO 214 et seq.\n• CO 97\n• CO 119\n• CO 20\n• CO 197 et seqq., CO 258 et seqq., CO 367 et seqq.\n• CO 97\nDefault = late but still possible; impossibility = no longer possible; bad performance = correct object/service, but defective. The specific part (sale, lease, work) governs bad performance where it has rules; otherwise CO 97.\nLegal basis: CO 97; CO 102 ff.; CO 119; CO 20; CO 190, 214; CO 197 ff.; CO 258 ff.; CO 367 ff.\n\n📖 Statute navigation🔴 RED — CO 97, CO 102, CO 119\n🟡 YELLOW — CO 20\n🔵 BLUE — CO 190, 214 (go to CO 184 tab)\n🟣 PURPLE — CO 197; CO 258 (go to CO 259a tab); CO 367"
+},
+{
+"id": "law-bf0613d4",
+"s": "law",
+"t": "Breach default impossibility",
+"u": "law-r02",
+"q": "Obligor’s default: what are the obligee’s three remedies after the time limit for subsequent performance has expired?",
+"a": "• Stick to claim and demand damages due to late performance\n• Waive performance and demand damages in the amount of the positive contractual interest\n• Withdraw from contract and demand damages in the amount of the negative contractual interest (cf. CO 109)\nOptions 2 and 3 must be declared immediately after the time limit expires (CO 107 II). Withdrawal: performances are returned, and damages for the negative interest are owed unless the obligor proves no fault (CO 109).\nLegal basis: CO 107 I, II; CO 109\n\n📖 Statute navigation🔴 RED — CO 107; CO 109 (go to CO 107 tab)"
+},
+{
+"id": "law-edf1d4c1",
+"s": "law",
+"t": "Breach default impossibility",
+"u": "law-r02",
+"q": "Obligor’s default: when is a reminder not needed (CO 102), and when is no time limit needed (CO 108)?",
+"a": "• Certain due date (incl. fixed transactions)\n• Definitive refusal\n• Definitive refusal\n• Performance pointless\n• Fixed transaction\nReminder not needed: certain due date (CO 102 II) or definitive refusal. Time limit not needed: CO 108 no. 1 refusal/obvious futility, no. 2 performance has become pointless for the obligee, no. 3 relative fixed transaction.\nLegal basis: CO 102 I, II; CO 108 no. 1–3\n\n📖 Statute navigation🔴 RED — CO 102; CO 108 (go to CO 107 tab)"
+},
+{
+"id": "law-dd6057e9",
+"s": "law",
+"t": "Breach default impossibility",
+"u": "law-r02",
+"q": "Legal consequences of obligor’s default: fill in the articles and conditions.",
+"a": "• CO 103\n• CO 103/106 (fault required)\n• CO 104/105 (regardless of fault, but only for monetary debts)\n• CO 107–109 (requires a time limit)\nIn default, the obligor bears even accidental damage unless it proves the default was without fault or the damage would have happened anyway (CO 103). Default interest is 5% p.a. (CO 104 I).\nLegal basis: CO 103–109\n\n📖 Statute navigation🔴 RED — CO 103–106 (go to CO 102 tab); CO 107–109 (CO 107 tab)"
+},
+{
+"id": "law-29a58c8a",
+"s": "law",
+"t": "Breach default impossibility",
+"u": "law-r02",
+"q": "Impossibility: what is the article and legal consequence for each type?",
+"a": "• CO 20: contract is void\n• CO 97: contract is valid → damages\n• CO 97: damages\n• CO 119: obligation extinguished\nInitial objective impossibility → void (possible culpa in contrahendo). Initial subjective → valid; positive interest owed. Subsequent: at fault → damages (fault presumed); not at fault → both obligations lapse (CO 119 I, II) unless risk has passed, e.g. on a sale (CO 119 III + CO 185).\nLegal basis: CO 20 I; CO 97 I; CO 119 I–III\n\n📖 Statute navigation🟡 YELLOW — CO 20\n🔴 RED — CO 97, CO 119"
+},
+{
+"id": "law-e683a8f2",
+"s": "law",
+"t": "Bad performance warranty",
+"u": "law-r02",
+"q": "Aliud vs peius: what kind of breach is each outcome?",
+"a": "• Bad performance (if defective)\n• Non-performance\n• Bad performance (if defective)\nA generic object that lacks agreed characteristics belongs to another category = aliud → non-performance (CO 102 ff.: reminder + time limit; no CO 201 notice duty). The correct object with a defect = peius → warranty (CO 197 ff.; CO 201 notice, CO 210 prescription).\nLegal basis: CO 102 ff.; CO 197 ff.; CO 201; CO 210\n\n📖 Statute navigation🔴 RED — CO 102\n🟣 PURPLE — CO 197, CO 201"
+},
+{
+"id": "law-2253fa7d",
+"s": "law",
+"t": "Bad performance warranty",
+"u": "law-r02",
+"q": "Warranty rights under a sales contract: fill in the articles and effects.",
+"a": "• CO 208\n• Contract is undone\n• CO 205\n• Consideration (price) is reduced\n• CO 206\n• Only for generic goods\n• (if seller at fault)\nThe buyer chooses between rescission and reduction (CO 205 I); the court may award only a reduction if rescission is unjustified (CO 205 II). Exception for rescission: direct damage is compensated regardless of fault (CO 208 II); further damage only if the seller is at fault (CO 208 III).\nLegal basis: CO 205–208\n\n📖 Statute navigation🟣 PURPLE — CO 205–208 (go to CO 201 tab)"
+},
+{
+"id": "law-d746c2c7",
+"s": "law",
+"t": "Bad performance warranty",
+"u": "law-r02",
+"q": "Warranty rights under a work contract: fill in the articles and conditions.",
+"a": "• CO 368 I\n• If the customer cannot reasonably be expected to accept the work\n• CO 368 II\n• CO 368 II\n• Free repair, provided that the contractor does not incur excessive costs\n• (if contractor at fault)\nRescission is excluded for works built on the customer’s land that can only be removed at disproportionate cost (CO 368 III). Since 1 Jan 2026, the right to rectification can’t be excluded in advance in construction contracts (CO 368 IIbis).\nLegal basis: CO 368 I–III\n\n📖 Statute navigation🟣 PURPLE — CO 368 (go to CO 367 tab)"
+},
+{
+"id": "law-68d61dec",
+"s": "law",
+"t": "Bad performance warranty",
+"u": "law-r02",
+"q": "Limits to the exclusion of liability: for what can liability not be excluded in each type of contract?",
+"a": "• for the obligor’s own intent or gross negligence (CO 100 I)\n• for fraudulently concealed defects (CO 199 and 192 III)\n• for the landlord’s obligations (residential or commercial premises; CO 256 II)\n• at all, even for slight negligence\nExclusion clauses are allowed in principle (e.g. rectification only, shorter periods, no liability for slight negligence), but not beyond these limits. In GTC they also face the content review (UCA 8).\nLegal basis: CO 100 I; CO 199; CO 192 III; CO 256 II\n\n📖 Statute navigation🔴 RED — CO 100 (go to CO 97 tab)\n🟣 PURPLE — CO 199 (go to CO 197 tab)\n🔵 BLUE — CO 192 (go to CO 184 tab); CO 256 (go to CO 253 tab)"
+},
+{
+"id": "law-ecd92f91",
+"s": "law",
+"t": "Lease",
+"u": "law-r02",
+"q": "Tenant’s warranty rights: fill in the articles and conditions.",
+"a": "• (CO 259b et seq.)\n• (CO 259d)\n• (CO 259e)\n• until the defect is remedied\n• if landlord/lessor is at fault\n• substantial/severe defects: termination with immediate effect\n• moderate defects\n• (CO 259g)\nRepair, rent reduction and damages can be combined. If the landlord refuses repair: termination for severe defects (CO 259b let. a), substitute repair at the landlord’s expense for moderate defects (CO 259b let. b). Rent deposit (CO 259g) only for residential/commercial premises.\nLegal basis: CO 259a–259g\n\n📖 Statute navigation🟣 PURPLE — CO 259a; CO 259b–259g (go to CO 259a tab)"
+},
+{
+"id": "law-f7175706",
+"s": "law",
+"t": "Lease",
+"u": "law-r02",
+"q": "Ordinary termination of a lease: statutory minimum notice periods.",
+"a": "• 3 months\n• 3 months\n• 6 months\n• 2 weeks\n• 3 days\nThe periods are one-sidedly mandatory minimums. If a notice period or termination date is missed, termination takes effect on the next termination date (CO 266a II).\nLegal basis: CO 266a II; CO 266b–266f\n\n📖 Statute navigation🩷 PINK — CO 266a–266f (go to CO 266 tab)"
+},
+{
+"id": "law-d90e6d33",
+"s": "law",
+"t": "Lease",
+"u": "law-r02",
+"q": "Termination if tenant is in arrears (CO 257d): fill in the periods and termination date.",
+"a": "• 30 days\n• 10 days\n• 30 days\n• effective immediately\n• end of month (residential/commercial premises)\nStep 1: written time limit for payment with a threat of termination. Step 2: if unpaid, extraordinary notice of termination (on the canton-approved form for residential/commercial premises).\nLegal basis: CO 257d I, II\n\n📖 Statute navigation🩷 PINK — CO 257d"
+},
+{
+"id": "law-8bef7002",
+"s": "law",
+"t": "Employment",
+"u": "law-r02",
+"q": "Termination of employment: fill in the notice periods, termination dates and article.",
+"a": "• 7 days\n• Any time\n• Depending on length of service\n• At the end of a month\n• CO 337 et seqq.\nAfter probation (CO 335c I): 1st year 1 month; 2nd–9th year 2 months; from 10th year 3 months, always to the end of a month. Probation = first month, extendable to max. 3 months in writing (CO 335b).\nLegal basis: CO 335b; CO 335c I; CO 337\n\n📖 Statute navigation🩷 PINK — CO 335c; CO 335b (go to CO 335c tab); CO 337"
+},
+{
+"id": "law-ff73fbdb",
+"s": "law",
+"t": "Employment",
+"u": "law-r02",
+"q": "Protection against termination: fill in the legal consequences.",
+"a": "• Entitlement to compensation (CO 336a)\n• maximum of 6 months’ salary applies\n• Notice of termination is void if given during blocking period\n• Suspension of the notice period if termination occurs before the start of the blocking period\n• Termination is still valid\n• Termination is void or notice period extended\nBlocking periods (CO 336c I): illness/accident 30 days (1st year), 90 days (2nd–5th), 180 days (from 6th); pregnancy until 16 weeks after birth. After suspension, the notice period is extended to the next termination date (CO 336c III).\nLegal basis: CO 336, 336a; CO 336c I–III\n\n📖 Statute navigation🩷 PINK — CO 336–336c (go to CO 335c tab)"
+},
+{
+"id": "law-470e53cc",
+"s": "law",
+"t": "Formation validity",
+"u": "law-r01",
+"q": "Who has the capacity to act, and what happens when a minor who is capable of judgment concludes a contract?",
+"a": "Answer: Capacity to act = of age (18+) and capable of judgment. Persons capable of judgment but under age have limited incapacity: the contract is pending until the legal representative approves (approval can be tacit or in advance). No approval is needed for free advantages and minor everyday transactions, or for spending the minor’s own wages. Persons incapable of judgment cannot act at all; their acts have no legal effect.\nLegal basis: CC 13, 14, 16, 17, 18; CC 19 I, II; CC 19a; CC 323 I\n\n📖 Statute navigation🟡 YELLOW — CC 13; CC 14–19a (go to CC 13 tab)"
+},
+{
+"id": "law-b9b83b87",
+"s": "law",
+"t": "Formation validity",
+"u": "law-r01",
+"q": "Freedom of form: when does a contract need a particular form, and what does simple written form require?",
+"a": "Answer: Freedom of form is the rule. Form is required only (1) where the law prescribes it or (2) where the parties reserved a form; then they are presumed not bound until the form is fulfilled. Simple written form = written declaration + handwritten signature of those bound. Qualified written form adds, e.g., handwriting; a public deed adds notarization.\nLegal basis: CO 11; CO 12–14; CO 16 I\n\n📖 Statute navigation🟡 YELLOW — CO 11; CO 13–16 (go to CO 11 tab)"
+},
+{
+"id": "law-99667360",
+"s": "law",
+"t": "Formation validity",
+"u": "law-r01",
+"q": "When is a contract void because of its content, and can only part of it be void?",
+"a": "Answer: A contract is void if its content is initially objectively impossible, unlawful or immoral (e.g. paying someone to beat up a third person, or buying cocaine). If only certain terms are defective, only those terms are void, unless the contract would not have been concluded without them (partial nullity). Otherwise the parties are free to set the content.\nLegal basis: CO 19; CO 20 I, II\n\n📖 Statute navigation🟡 YELLOW — CO 20; CO 19 (go to CO 20 tab)"
+},
+{
+"id": "law-4712b758",
+"s": "law",
+"t": "Defects of intent",
+"u": "law-r01",
+"q": "What are the requirements of unfair advantage, and what is the consequence?",
+"a": "Answer: There must be (1) a clear discrepancy between performance and counter-performance, and (2) exploitation of the other party’s weakness: straitened circumstances, inexperience or thoughtlessness. Consequence: the injured party may declare within one year that it will not honour the contract and reclaim what it performed.\nLegal basis: CO 21 I, II\n\n📖 Statute navigation🟣 PURPLE — CO 21"
+},
+{
+"id": "law-2a3301ed",
+"s": "law",
+"t": "Defects of intent",
+"u": "law-r01",
+"q": "Fraud vs. duress: what must be shown, and what if a third party committed it?",
+"a": "Answer: Fraud (CO 28): induced by deliberate deception. The party is not bound even if its error is not fundamental. If a third party deceived, the contract can only be contested if the other party knew or should have known (CO 28 II). Duress (CO 29/30): a threat causing well-founded fear. A threat from a third party also allows contestation. Exercising a right (e.g. threatening to tell the truth) is duress only if used to obtain excessive advantages (CO 30 II). One-year limit from discovery / end of duress (CO 31).\nLegal basis: CO 28 I, II; CO 29; CO 30; CO 31\n\n📖 Statute navigation🟣 PURPLE — CO 28–31 (go to CO 23 tab)"
+},
+{
+"id": "law-7cfb603e",
+"s": "law",
+"t": "Defects of intent",
+"u": "law-r01",
+"q": "Three limits on invoking an error: calculation errors, good faith, and negligent error.",
+"a": "Answer: (1) Pure calculation errors do not invalidate the contract; they are simply corrected (CO 24 III). (2) Invoking an error contrary to good faith is inadmissible; the party must accept the contract as it meant it, if the other party agrees (CO 25). (3) A party who contests because of its own negligent error must compensate the other party’s damage (negative interest; positive interest may be awarded where equitable) (CO 26).\nLegal basis: CO 24 III; CO 25; CO 26\n\n📖 Statute navigation🟣 PURPLE — CO 24–26 (go to CO 23 tab)"
+},
+{
+"id": "law-63d8a0f4",
+"s": "law",
+"t": "Agency",
+"u": "law-r01",
+"q": "What are the four requirements of direct agency, and what is the effect?",
+"a": "Answer: (1) Authority (by power of attorney, CO 33, or by law); (2) acting in the name of another person: explicitly, implicitly, or the third party is indifferent (CO 32 II); (3) the transaction allows agency (not strictly personal acts); (4) the agent is capable of judgment. Effect: rights and obligations arise directly for the principal, not the agent (CO 32 I). Self-dealing / double agency → contract pending.\nLegal basis: CO 32 I, II; CO 33\n\n📖 Statute navigation🟡 YELLOW — CO 32; CO 33 (go to CO 32 tab)"
+},
+{
+"id": "law-1f021c91",
+"s": "law",
+"t": "Agency",
+"u": "law-r01",
+"q": "An agent acts without authority. What happens to the contract, and what can the third party claim?",
+"a": "Answer: The contract is pending: the principal is bound only if it ratifies (CO 38). If not ratified, the agent is liable to the third party for the negative contractual interest (damage from relying on a valid contract), unless the third party knew or should have known of the lack of authority. If the agent was at fault, the court may award further damages (positive interest) where equitable (CO 39 II).\nLegal basis: CO 38; CO 39 I, II\n\n📖 Statute navigation🟡 YELLOW — CO 38, 39 (go to CO 32 tab)"
+},
+{
+"id": "law-4ebd62c3",
+"s": "law",
+"t": "Contract types performance",
+"u": "law-r02",
+"q": "Distinguish the work contract, mandate and employment contract. What does each party owe?",
+"a": "Answer: Work contract: success is owed. The contractor produces a work for remuneration, and the customer must accept a correctly made work. Mandate: no success, only diligent and faithful action (independent services). Employment: work performed in subordination to the employer, for a salary. Contrast: lease = use of an object for money; loan = use of money/fungibles; sale = transfer of ownership for a price.\nLegal basis: CO 184; CO 253; CO 312; CO 319; CO 363; CO 394; CO 398 II\n\n📖 Statute navigation🔵 BLUE — CO 184, 253, 319, 363, 394; CO 312 (go to CO 253 tab)"
+},
+{
+"id": "law-9ad6eab7",
+"s": "law",
+"t": "Change of parties extinction",
+"u": "law-r02",
+"q": "Assignment, assumption of debt, transfer of contract: who must consent, and what form is required?",
+"a": "Answer: Assignment (change of obligee): agreement between assignor and assignee; the obligor’s consent is NOT needed. Requirements: claim assignable, identifiable, written assignment declaration (simple written form). External assumption of debt (change of obligor): requires the obligee’s consent. Transfer of contract (whole bundle of rights and obligations): consent of all three parties.\nLegal basis: CO 164 I; CO 165 I; CO 175; CO 176\n\n📖 Statute navigation🟢 GREEN — CO 164; CO 165, 175, 176 (go to CO 164 tab)"
+},
+{
+"id": "law-59860396",
+"s": "law",
+"t": "Change of parties extinction",
+"u": "law-r02",
+"q": "What are the requirements of setoff, and what is forfeiture?",
+"a": "Answer: Setoff: two persons owe each other performances of the same kind (in practice money), between the same parties (each is obligee and obligor of the other). The counterclaim must be due. Done by unilateral declaration or by contract. Forfeiture: a right is lost when a statutory or contractual deadline expires, e.g. the notice-of-defects deadline (CO 201, 370). Unlike prescription, the right itself disappears.\nLegal basis: CO 120 I; CO 124 I; CO 201; CO 370\n\n📖 Statute navigation🟢 GREEN — CO 120; CO 124 (go to CO 120 tab)\n🟣 PURPLE — CO 201; CO 370 (go to CO 367 tab)"
+},
+{
+"id": "law-4e4c2a6b",
+"s": "law",
+"t": "Prescription",
+"u": "law-r02",
+"q": "What is the effect of prescription, and how is a prescription period interrupted or suspended?",
+"a": "Answer: Effect: the claim still exists but can no longer be enforced. The obligor must raise it; the court does not apply it on its own motion (CO 142). Interruption: the obligor acknowledges the claim, or the obligee starts debt enforcement / files a lawsuit (CO 135) → a new period starts (CO 137 I). Prevention/suspension: the period doesn’t start or is paused (CO 134), e.g. children’s claims against parents until majority, or between spouses during marriage.\nLegal basis: CO 130 I; CO 134 I; CO 135; CO 137 I; CO 142\n\n📖 Statute navigation🩷 PINK — CO 130–142 (go to CO 127 tab)"
+},
+{
+"id": "law-550c7e9a",
+"s": "law",
+"t": "Sales passing of risk",
+"u": "law-r02",
+"q": "When does the price risk pass to the buyer? Why is this an exception to CO 119?",
+"a": "Answer: General rule: if performance becomes impossible without fault, the obligor is freed and loses its claim to counter-performance (CO 119 I, II). Exception for sales (CO 119 III): benefit and risk pass to the buyer at conclusion of the contract (CO 185 I). For generic goods, they must also be segregated, and if they are to be sent, handed over for dispatch (CO 185 II). Check: (1) contract concluded? (2) destroyed by accident (otherwise CO 97)? (3) has the risk passed?\nLegal basis: CO 119 I–III; CO 185 I, II\n\n📖 Statute navigation🔴 RED — CO 119\n🔵 BLUE — CO 185 (go to CO 184 tab)"
+},
+{
+"id": "law-7ae1e1b2",
+"s": "law",
+"t": "Sales passing of risk",
+"u": "law-r02",
+"q": "When is a sold object defective? Distinguish warranted characteristics, mere advertising and a guarantee.",
+"a": "Answer: Defect (CO 197 I): (1) missing warranted characteristic, or (2) another significant quality defect (actual state deviates substantially from the state the buyer may objectively expect). Warranted characteristic: an objectively verifiable statement the buyer may rely on in good faith, which influenced the decision to buy. Mere advertising (“best notebook on the planet”) is not a warranty. Guarantee: a promise that properties will last for a period. No notice-period issue (CO 201).\nLegal basis: CO 197 I\n\n📖 Statute navigation🟣 PURPLE — CO 197"
+},
+{
+"id": "law-7b21437c",
+"s": "law",
+"t": "Bad performance warranty",
+"u": "law-r02",
+"q": "What are the requirements for sales warranty claims, and what are the notice deadlines?",
+"a": "Answer: Requirements: (1) defective object; (2) timely inspection and notice; (3) buyer didn’t know of the defect at purchase (CO 200); (4) no valid exclusion (CO 199). Notice: inspect as soon as feasible in the normal course of business. Apparent defects must be notified without delay after inspection (rule of thumb 5–7 days); hidden defects without delay upon discovery (CO 201 I–III). Immovables: min. 60 days (CO 201 IV, since 1 Jan 2026). Late notice → the goods are deemed approved. Prescription 2 years / 5 years (CO 210).\nLegal basis: CO 199; CO 200; CO 201 I–IV; CO 210 I\n\n📖 Statute navigation🟣 PURPLE — CO 201; CO 199, 200 (go to CO 197 tab); CO 210 (go to CO 201 tab)"
+},
+{
+"id": "law-2281dcd5",
+"s": "law",
+"t": "Breach default impossibility",
+"u": "law-r02",
+"q": "What are the requirements for contractual damages, and what is the difference between positive and negative contractual interest?",
+"a": "Answer: Requirements: (valid contract), breach of contract, damage (financial loss = difference method), adequate (legal) causation, fault. Fault is presumed: the obligor must prove it was not at fault. Positive interest: the position as if the contract had been duly performed (e.g. waiver of performance under CO 107 II). Negative interest: the position as if the contract had never been concluded (e.g. withdrawal, CO 109 II; CO 26; CO 39).\nLegal basis: CO 97 I; CO 107 II; CO 109 II\n\n📖 Statute navigation🔴 RED — CO 97; CO 107; CO 109 (go to CO 107 tab)"
+},
+{
+"id": "law-438b0969",
+"s": "law",
+"t": "Breach default impossibility",
+"u": "law-r02",
+"q": "What are the requirements of the obligee’s default (default on acceptance), and what is its effect?",
+"a": "Answer: Requirements: (1) the obligation is dischargeable; (2) the obligor duly offered performance; (3) the obligee refused acceptance or cooperation without justification. Effect: the obligor must still perform, but its position improves. It may deposit or sell the object (CO 92 ff.), the risk passes to the obligee, and its liability is reduced (CO 99 II).\nLegal basis: CO 91; CO 92 ff.; CO 99 II\n\n📖 Statute navigation🔴 RED — CO 91–99 (go to CO 97 tab)"
+},
+{
+"id": "law-d9fd6c8a",
+"s": "law",
+"t": "Bad performance warranty",
+"u": "law-r02",
+"q": "How is a price reduction calculated? Solve: agreed price CHF 1,500, value without defect CHF 2,000, value with defect CHF 1,000.",
+"a": "Answer: Relative method: reduced price / agreed price = objective value with defect / objective value without defect. X / 1,500 = 1,000 / 2,000 → X = CHF 750 (reduction of CHF 750). Applies to sale, lease, work contract and mandate.\nLegal basis: CO 205 I (sale); CO 368 II (work); CO 259d (lease)\n\n📖 Statute navigation🟣 PURPLE — CO 205 (go to CO 201 tab); CO 368 (CO 367 tab); CO 259d (CO 259a tab)"
+},
+{
+"id": "law-4287561e",
+"s": "law",
+"t": "Bad performance warranty",
+"u": "law-r02",
+"q": "When should a buyer invoke fundamental error instead of warranty rights, and what are the four cautions?",
+"a": "Answer: Use it when warranty rights are lost: late notice (forfeiture), or a hidden defect discovered only after the 2/5-year prescription. Fundamental error has no absolute prescription; only the one-year limit from discovery applies (CO 31), plus unjust-enrichment periods for the refund (CO 67). Cautions: (1) asserting warranty claims = approval, so error is excluded (CO 31). (2) Not possible if liability for defects was validly excluded. (3) Only for sales, not work contracts. (4) No contractual damages.\nLegal basis: CO 23; CO 24 I no. 4; CO 31; CO 67; CO 210\n\n📖 Statute navigation🟣 PURPLE — CO 23; CO 24, 31 (go to CO 23 tab); CO 210 (go to CO 201 tab)\n🟢 GREEN — CO 67 (go to CO 68 tab)"
+},
+{
+"id": "law-e05abd32",
+"s": "law",
+"t": "General terms conditions",
+"u": "law-r02",
+"q": "Judicial review of GTC: what are the three steps, and the key rule at each step?",
+"a": "Answer: (1) Inclusion and consent: GTC are part of the contract only if referred to and accessible before or at conclusion, and legible. The rule of unusual clauses: surprising terms are not covered by a global acceptance (DFT 138 III 411). Individual agreements prevail. (2) Interpretation: unclear clauses are read against the drafter (in dubio contra stipulatorem). (3) Content: mandatory law prevails (e.g. CO 100 I, 199, 210 IV, 404); for consumers, clauses causing a considerable, unjustified imbalance contrary to good faith are unfair (UCA 8).\nLegal basis: CO 100 I; CO 199; CO 210 IV; CO 404; UCA 8\n\n📖 Statute navigation🔴 RED — CO 100 (go to CO 97 tab)\n🟣 PURPLE — CO 199 (CO 197 tab); CO 210 (CO 201 tab)\n🩷 PINK — CO 404"
+},
+{
+"id": "law-cc7c8c0e",
+"s": "law",
+"t": "Lease",
+"u": "law-r02",
+"q": "Lease defects: initial defect vs. defect during the tenancy. Which rules apply?",
+"a": "Answer: Defect at handover (CO 258): substantial/severe → the tenant may refuse acceptance and use the default rules (CO 107–109). Minor/moderate, or a severe defect accepted anyway → warranty rights CO 259a–259i. Defect arising during the tenancy (CO 259): minor defects (small cleaning/repairs) are for the tenant; all others → warranty rights CO 259a ff. The tenant may still demand repair of minor defects present at the start.\nLegal basis: CO 258; CO 259; CO 259a–259i\n\n📖 Statute navigation🟣 PURPLE — CO 258, 259 (go to CO 259a tab)\n🔴 RED — CO 107–109"
+},
+{
+"id": "law-25dd64ab",
+"s": "law",
+"t": "Lease",
+"u": "law-r02",
+"q": "Protection against termination of residential/commercial leases: what are the three layers?",
+"a": "Answer: (1) Form: notice must be written; the landlord must use the canton-approved form; for a family home, notice is sent separately to both spouses. Otherwise the notice is null and void (CO 266l, 266n, 266o). (2) Contestation: notice contrary to good faith or in protected periods (CO 271/271a) must be challenged within 30 days of receipt (CO 273 I); if successful, the contract continues. (3) Extension in case of hardship (CO 272): max. 4 years residential / 6 years commercial (CO 272b); excluded e.g. for rent arrears (CO 272a).\nLegal basis: CO 266l, 266n, 266o; CO 271a; CO 273 I; CO 272–272b\n\n📖 Statute navigation🩷 PINK — CO 266l–273 (go to CO 266 tab)"
+},
+{
+"id": "law-998b7d61",
+"s": "law",
+"t": "Employment",
+"u": "law-r02",
+"q": "Employee liability: what are the conditions, and how is the required care measured?",
+"a": "Answer: Conditions: breach of contract (express or statutory duties, especially care and loyalty, CO 321a), damage, legal causation, fault. Standard of care (CO 321e II): compare the skills the job requires with the employee’s known (or knowable) skills, education and training. Limited recourse: where mistakes are to be expected even of a prudent employee (high speed, fragile or low-value material), the occupational risk stays with the employer.\nLegal basis: CO 321a; CO 321e I, II\n\n📖 Statute navigation🔴 RED — CO 321e; CO 321a (go to CO 321e tab)"
+},
+{
+"id": "law-96bf3cab",
+"s": "law",
+"t": "Employment",
+"u": "law-r02",
+"q": "Extraordinary termination of employment: when is it justified, and what if there is no good cause?",
+"a": "Answer: Either party may terminate with immediate effect for good cause: circumstances that, in good faith, make continuing until the next ordinary termination date unreasonable. It must be declared promptly (usually within 2–3 working days). Without good cause the employment still ends, but: employer → pays salary until the ordinary termination date (CO 337c I) plus up to 6 months’ salary as compensation (CO 337c III). Employee → lump-sum damages of ¼ of a monthly salary + further proven damage (CO 337d).\nLegal basis: CO 337 I, II; CO 337c I, III; CO 337d\n\n📖 Statute navigation🩷 PINK — CO 337; CO 337c, 337d (go to CO 337 tab)"
+},
+{
+"id": "law-98c04903",
+"s": "law",
+"t": "Contract types performance",
+"u": "law-r02",
+"q": "How can a mandate and a work contract be ended early by the client?",
+"a": "Answer: Mandate: either party may revoke/terminate at any time (CO 404 I, mandatory). Terminating at an inopportune juncture → compensation for the resulting damage (CO 404 II). Ends in principle on death, loss of capacity or bankruptcy (CO 405). Work contract: the customer may withdraw at any time before completion, against full compensation of the contractor (CO 377). Also: an excessive overrun of the cost estimate (CO 375), impossibility due to an accident affecting the customer (CO 378), the contractor’s death/incapacity (CO 379).\nLegal basis: CO 404 I, II; CO 405; CO 375; CO 377–379\n\n📖 Statute navigation🩷 PINK — CO 404; CO 405 (go to CO 404 tab)\n🟣 PURPLE — CO 375–379 (go to CO 367 tab)"
+},
+{
+"id": "law-0c035cfe",
+"s": "law",
+"t": "Formation validity",
+"u": "law-r01",
+"q": "Anton wants to order a “TREK Powerfly 7 FS Plus” but by mistake says “TREK Verve+”. Patrik confirms “TREK Verve+”.\n\nVariation: Anton orders the Powerfly with a fast-charging battery. Patrik knows it is out of stock and “confirms” a Powerfly with a standard battery.\nHas a contract been concluded, and for what?",
+"a": "Issue: Consensus: matching declarations vs. matching actual intents.\nLaw: CO 1 I; CO 18 I; CO 23, 24 I no. 2\nApplication: Base case: the actual intents differ, but the declarations match (“Verve+”/“Verve+”). Under the principle of trust, Patrik could understand Anton only as ordering the Verve+ → normative consensus. Anton made an error in declaration about the object (CO 24 I no. 2). Variation: Patrik knowingly declares something different. The declarations don’t match, so his “confirmation” is a counter-offer, not an acceptance.\nConclusion: Base case: a contract for the Verve+, contestable by Anton (answer b). Variation: no contract (answer c), unless Anton accepts the counter-offer.\n\n📖 Statute navigation🟡 YELLOW — CO 1; CO 18 (go to CO 11 tab)\n🟣 PURPLE — CO 23, 24"
+},
+{
+"id": "law-38905db8",
+"s": "law",
+"t": "Formation validity",
+"u": "law-r01",
+"q": "After graduating from secondary school, Sandro (17) buys a Rolex Datejust for CHF 10,300 without his parents’ involvement.\nIs the contract valid, void, pending, or valid but contestable?",
+"a": "Issue: Contract by a minor who is capable of judgment.\nLaw: CC 13, 14, 16, 17; CC 19 I, II; CC 19a\nApplication: Sandro is capable of judgment but not of age → limited incapacity to act. A CHF 10,300 watch is neither a free advantage nor a minor everyday transaction (CC 19 II), so his parents’ consent is required. It can still be given, even afterwards.\nConclusion: The contract is pending (answer c). It becomes valid if the parents approve. If they refuse, it is void and the performances are returned (CC 19b).\n\n📖 Statute navigation🟡 YELLOW — CC 13; CC 19, 19a (go to CC 13 tab)"
+},
+{
+"id": "law-21f0f959",
+"s": "law",
+"t": "Defects of intent",
+"u": "law-r01",
+"q": "Car dealer Lisa wants to sell an old VW for CHF 13,800 but by mistake puts a price tag of CHF 9,500 behind the windscreen. Maria buys the car and the same afternoon rents a parking space (minimum 3 months, CHF 150/month). Two days later, Lisa notices her mistake.\nCan Lisa get out of the contract, and what does she owe Maria?",
+"a": "Issue: Contesting for a negligent error in declaration.\nLaw: CO 23; CO 24 I no. 3; CO 26 I; CO 31\nApplication: Lisa declared a price far lower than she intended: an error in declaration about the scope of performance (CO 24 I no. 3) → fundamental. She can contest within one year of discovery (CO 31). But the error was her own negligence, so she must compensate Maria’s reliance damage (CO 26 I).\nConclusion: Lisa can contest, but must pay Maria the negative interest: the parking costs she can’t avoid (3 × CHF 150 = CHF 450).\n\n📖 Statute navigation🟣 PURPLE — CO 23; CO 24, 26, 31 (go to CO 23 tab)"
+},
+{
+"id": "law-f3bc54f4",
+"s": "law",
+"t": "Agency",
+"u": "law-r01",
+"q": "Carla orders 100 office chairs from Diego on behalf of X Ltd. for CHF 20,000, mistakenly believing she is authorized. X Ltd. refuses to ratify. Diego has spent CHF 1,000 on packaging/transport preparation; he would have made a profit of CHF 3,000.\n\nAlternative: Carla knew she had no authority.\nWhat can Diego claim, and from whom?",
+"a": "Issue: Liability of an agent without authority.\nLaw: CO 38; CO 39 I, II\nApplication: No authority and no ratification → X Ltd. is not bound (CO 38). Carla is liable to Diego for the damage caused by the failed contract (CO 39 I), i.e. the negative interest. In the alternative, Carla is at fault (she knowingly lied), so the court may award further damages, up to the positive interest (CO 39 II).\nConclusion: Base case: Diego gets CHF 1,000 from Carla. Alternative: possibly CHF 3,000 (lost profit), since Carla is at fault.\n\n📖 Statute navigation🟡 YELLOW — CO 38, 39 (go to CO 32 tab)"
+},
+{
+"id": "law-ba88d6d7",
+"s": "law",
+"t": "Change of parties extinction",
+"u": "law-r02",
+"q": "Spotless Ltd. cleans Dirt LLC’s premises for CHF 5,000/month. (1) Spotless owes Limpio Ltd. CHF 5,000 and wants to settle this by handing over its August claim against Dirt. (2) Dirt wants its subsidiary DirtPay LLC to pay the accrued monthly fees instead. (3) Dirt is closing down; the new tenant NewDawn Ltd. wants to take over the cleaning contract.\nWho must consent in each scenario?",
+"a": "Issue: Assignment vs. assumption of debt vs. transfer of contract.\nLaw: CO 164 I; CO 165 I; CO 176 I\nApplication: (1) Assignment of a claim: Spotless (assignor) and Limpio (assignee) agree; it must be in writing (CO 165 I). Dirt’s consent isn’t needed. (2) Change of obligor = external assumption of debt → only possible with the obligee’s consent (CO 176). (3) Transfer of the whole contract → consent of all three parties (Dirt, NewDawn, Spotless).\nConclusion: (1) Yes, without Dirt’s consent (written assignment). (2) Spotless need not accept DirtPay unless it consents. (3) Possible only if Spotless agrees as well.\n\n📖 Statute navigation🟢 GREEN — CO 164; CO 165, 176 (go to CO 164 tab)"
+},
+{
+"id": "law-fbc2436b",
+"s": "law",
+"t": "Prescription",
+"u": "law-r02",
+"q": "(1) Sixteen-year-old Max lends his mother CHF 2,000 from his savings. (2) Sophie owes Lukas CHF 8,000. Four years after the claim became due, she writes to him: “I know that I still owe you CHF 8,000, and I will pay it.”\nHow long is the prescription period, and when does it start/restart?",
+"a": "Issue: Length, start, suspension and interruption of prescription.\nLaw: CO 127; CO 130 I; CO 134 I no. 1; CO 135 no. 1; CO 137 I\nApplication: (1) Repaying a loan is not a periodic claim → 10 years (CO 127). Normally the period runs from when the claim is due (CO 130 I), but it doesn’t run for children’s claims against their parents until the child comes of age (CO 134 I no. 1). (2) The written acknowledgment by the obligor interrupts prescription (CO 135 no. 1); a new period begins (CO 137 I).\nConclusion: (1) 10 years, starting only when Max turns 18. (2) The period restarts from the date of Sophie’s letter.\n\n📖 Statute navigation🩷 PINK — CO 127; CO 130–137 (go to CO 127 tab)"
+},
+{
+"id": "law-3f1ddd00",
+"s": "law",
+"t": "Sales passing of risk",
+"u": "law-r02",
+"q": "Louis buys from a bike shop: (1) a used bicycle, to be picked up in a week; (2) a new raincoat, which the shop puts aside for him; (3) a backpack that first needs waterproofing and will then be mailed to him. That night, all three items are destroyed in a fire (no fault of the shop).\nMust Louis pay for each item?",
+"a": "Issue: Passing of risk in a sales contract.\nLaw: CO 119 III; CO 185 I, II\nApplication: Contract concluded and destruction by accident for all three. (1) Used bike = specific good → risk passed at conclusion (CO 185 I). (2) Raincoat = generic good, but segregated (put aside) → risk passed (CO 185 II). (3) Backpack = generic, not yet handed over for dispatch → risk has not passed. The shop must still deliver a backpack; generic goods don’t become impossible.\nConclusion: Louis must pay for the bike and the raincoat. For the backpack, he only pays when the shop delivers another one.\n\n📖 Statute navigation🔵 BLUE — CO 185 (go to CO 184 tab)\n🔴 RED — CO 119"
+},
+{
+"id": "law-f50027b5",
+"s": "law",
+"t": "Breach default impossibility",
+"u": "law-r02",
+"q": "Tina buys a specific Picasso painting from art dealer Leo. Before handover: (1) Leo sells it to someone else; (2) it is stolen despite state-of-the-art security; (3) it burns because Leo dropped his cigarette; (4) the delivery van is hit by a truck that ran a red light, destroying it.\nWhat are the legal consequences in each scenario?",
+"a": "Issue: Subsequent impossibility: at fault vs. not at fault, plus passing of risk.\nLaw: CO 97 I; CO 119 I–III; CO 185 I\nApplication: (1) and (3): subsequent impossibility caused by Leo → he can’t exculpate himself → damages (positive interest), and Tina need not pay the price. (2) and (4): impossibility without Leo’s fault → his obligation lapses (CO 119 I). But for a sale of a specific good, the risk passed to Tina at conclusion (CO 119 III + CO 185 I).\nConclusion: (1)/(3): Leo is liable under CO 97. (2)/(4): Leo is freed, but Tina must still pay the price. (In (4), Leo may hold claims against the truck driver.)\n\n📖 Statute navigation🔴 RED — CO 97, CO 119\n🔵 BLUE — CO 185 (go to CO 184 tab)"
+},
+{
+"id": "law-b671e093",
+"s": "law",
+"t": "Breach default impossibility",
+"u": "law-r02",
+"q": "Anton orders a Honda XL 125 from MotoGarage Ltd. and pays CHF 8,000 up front. He is told he can pick it up “in about two weeks”. Three weeks later he has heard nothing. MotoDiscount Ltd. offers the same bike for CHF 8,400 (alternative: CHF 7,400).\nHow should Anton proceed, and which remedy should he choose in each scenario?",
+"a": "Issue: Obligor’s default: reminder, time limit, choice of remedies.\nLaw: CO 102 I; CO 107 I, II; CO 109 I, II\nApplication: “About two weeks” is not a certain due date → MotoGarage is in default only after a reminder (CO 102 I). Anton must also set a reasonable time limit for subsequent performance (CO 107 I); both can go in one letter. If it expires, he must declare his choice immediately (CO 107 II). At CHF 8,400: waive performance and claim the positive interest, i.e. the CHF 8,000 back plus CHF 400 extra cost. At CHF 7,400: withdraw (CO 109). He gets his CHF 8,000 back and buys more cheaply.\nConclusion: Remind + set a time limit, then: CHF 8,400 scenario → waive and claim positive interest. CHF 7,400 scenario → withdraw from the contract.\n\n📖 Statute navigation🔴 RED — CO 102, CO 107; CO 109 (go to CO 107 tab)"
+},
+{
+"id": "law-e562b487",
+"s": "law",
+"t": "Bad performance warranty",
+"u": "law-r02",
+"q": "On April 29, David orders 500 bottles of Panadès wine from Vera. On May 15, 500 bottles of Montblanc wine are delivered. On December 29, David complains that the wine is from the wrong region and claims compensation. Vera says the complaint is too late, so David has forfeited his rights.\nIs Vera right?",
+"a": "Issue: Aliud vs. peius: does the CO 201 duty to give notice apply?\nLaw: CO 102 ff.; CO 127; CO 197; CO 201; CO 210\nApplication: Wine from a different region than the one agreed is not the agreed product with a defect. It belongs to a different category of generic goods → aliud = non-performance. The rules on obligor’s default apply (CO 102 ff.), not warranty law, so there is no duty to inspect and notify under CO 201, and the short CO 210 period doesn’t apply.\nConclusion: Vera is not right: the CO 201 notice deadline applies only to a peius. David’s claim is not forfeited, and it prescribes after 10 years (CO 127), not 2 (CO 210).\n\n📖 Statute navigation🔴 RED — CO 102\n🟣 PURPLE — CO 197, CO 201\n🩷 PINK — CO 127"
+},
+{
+"id": "law-c44a0350",
+"s": "law",
+"t": "Bad performance warranty",
+"u": "law-r02",
+"q": "Bad performance warranty (diagram): Nik buys a new laptop. Unboxing it and starting it up, he notices that the screen is defective. A month later he e-mails the seller demanding an exchange.\nHidden defect, forfeited, or entitled to all warranty claims?",
+"a": "Issue: Timely notice of an apparent defect.\nLaw: CO 201 I, II\nApplication: The defect was obvious on first use → recognizable (apparent) defect. It had to be notified without delay after inspection (rule of thumb 5–7 days). A month later is too late → the laptop is deemed approved (CO 201 II).\nConclusion: Statement 2: the warranty claims under sales law are forfeited.\n\n📖 Statute navigation🟣 PURPLE — CO 201"
+},
+{
+"id": "law-de13c329",
+"s": "law",
+"t": "Bad performance warranty",
+"u": "law-r02",
+"q": "On March 1, 2022, Kevin buys a new laptop for CHF 2,500. In April 2025 it starts shutting down on its own. An expert finds a manufacturing defect on the motherboard that has existed since production.\nCan Kevin still assert warranty claims? Is there an alternative?",
+"a": "Issue: Prescription of warranty claims for a hidden defect; fundamental error as fallback.\nLaw: CO 210 I; CO 24 I no. 4; CO 31; CO 67\nApplication: Warranty claims for movables are time-barred two years after delivery (CO 210 I), even if the defect was hidden and unknown → expired March 2024. Alternative: contest the contract for fundamental error (CO 24 I no. 4). There is no absolute period, only one year from discovery (CO 31). The refund is then claimed under unjust enrichment (CO 67 periods).\nConclusion: Warranty claims are time-barred. Kevin may still contest for fundamental error within one year of discovering the defect (no damages, refund only).\n\n📖 Statute navigation🟣 PURPLE — CO 210 (go to CO 201 tab); CO 24, 31 (go to CO 23 tab)\n🟢 GREEN — CO 67 (go to CO 68 tab)"
+},
+{
+"id": "law-90cbecee",
+"s": "law",
+"t": "Bad performance warranty",
+"u": "law-r02",
+"q": "Homeowner Ramona has carpenter Nägeli build a wooden veranda. Nägeli does not sand the slats properly, so the veranda can’t be walked on without shoes.\nWhich contractual claims does Ramona have: (1) reduction or rectification, (2) rescission, reduction or rectification, (3) reduction only?",
+"a": "Issue: Warranty rights under a work contract for a work on the customer’s land.\nLaw: CO 367; CO 368 I–III\nApplication: Work contract (success owed); the veranda is defective. Rescission requires that acceptance be unreasonable, and it is excluded where the work is built on the customer’s land and can’t be removed without disproportionate harm (CO 368 III). Rectification (free sanding) is possible as long as it doesn’t cause the contractor excessive costs; reduction is always possible (CO 368 II).\nConclusion: Answer 1: reduction or rectification.\n\n📖 Statute navigation🟣 PURPLE — CO 367; CO 368 (go to CO 367 tab)"
+},
+{
+"id": "law-6615a109",
+"s": "law",
+"t": "Lease",
+"u": "law-r02",
+"q": "Dario’s apartment heating stops working properly in autumn. Despite repeated requests, the landlord refuses to repair it. During the winter, the living room never gets above 10 °C.\nWhat can Dario do?",
+"a": "Issue: Tenant’s warranty rights for a defect during the tenancy.\nLaw: CO 259; CO 259a–259e; CO 259g\nApplication: A defect arising during the tenancy that is not minor → warranty rights (CO 259a). A living room at 10 °C makes the apartment largely unusable → substantial/severe defect. The landlord refuses repair → Dario may terminate with immediate effect (CO 259b let. a). He may also reduce the rent until the defect is remedied (CO 259d), claim damages if the landlord is at fault (CO 259e), and deposit the rent (CO 259g).\nConclusion: Dario can demand repair and reduce the rent; because the defect is severe and repair is refused, he may terminate immediately. He may also claim damages (landlord at fault) or deposit the rent.\n\n📖 Statute navigation🟣 PURPLE — CO 259a; CO 259b–259g (go to CO 259a tab)"
+},
+{
+"id": "law-652b5bd0",
+"s": "law",
+"t": "Lease",
+"u": "law-r02",
+"q": "Mr. and Mrs. Zumstein recently had triplets. They have lived in their affordable 6.5-room apartment in Zurich for ten years. The landlord unexpectedly gives them ordinary notice of termination.\nHow can you help the couple?",
+"a": "Issue: Protection against termination of a residential lease.\nLaw: CO 266l, 266n, 266o; CO 271a I; CO 273 I; CO 272, 272b\nApplication: (1) Form: family home → the notice must use the canton-approved form and be sent separately to each spouse; otherwise it is void (CO 266l, 266n, 266o). (2) Contestation: termination because of a change in the tenant’s family situation that doesn’t significantly disadvantage the landlord is abusive (CO 271a). Contest within 30 days of receipt (CO 273 I). (3) Alternatively, request an extension for hardship (triplets, long tenancy), max. 4 years for residential premises (CO 272, 272b).\nConclusion: Check the form first; then contest the notice within 30 days, and in the alternative request an extension of up to 4 years.\n\n📖 Statute navigation🩷 PINK — CO 266l–273 (go to CO 266 tab)"
+},
+{
+"id": "law-a1928bbd",
+"s": "law",
+"t": "Employment",
+"u": "law-r02",
+"q": "Johanna has been employed since July 1, 2020. Her employer gives notice on January 23, 2024, with the statutory notice period. Alternative: Johanna becomes pregnant on March 15, 2024; the child is born on December 15, 2024.\nWhen does the employment end in each scenario?",
+"a": "Issue: Notice period and termination date; suspension by a blocking period.\nLaw: CO 335c I; CO 336c I let. c, II, III\nApplication: Fourth year of service → 2 months, to the end of a month (CO 335c I) → March 31, 2024 (period Feb 1–Mar 31). Alternative: pregnancy starts a blocking period lasting until 16 weeks after birth (CO 336c I let. c). Notice was given before it, so the notice is valid but suspended (CO 336c II). Remaining 17 days (Mar 15–31) resume after April 6, 2025 → end April 23, 2025 → extended to the end of the month (CO 336c III).\nConclusion: Base: March 31, 2024. Alternative: April 30, 2025.\n\n📖 Statute navigation🩷 PINK — CO 335c; CO 336c (go to CO 335c tab)"
+},
+{
+"id": "law-d6df9cc2",
+"s": "law",
+"t": "Employment",
+"u": "law-r02",
+"q": "Ms. López, a trained chef with 5 years’ experience specializing in allergy-friendly dishes, is often given demanding orders. In the hectic evening rush she doesn’t check whether a sauce she uses spontaneously contains traces of nuts. A guest with a severe nut allergy needs medical treatment.\nIs Ms. López liable to her employer?",
+"a": "Issue: Employee liability: standard of care and occupational risk.\nLaw: CO 321a; CO 321e I, II\nApplication: Breach: she ignored the internal allergy procedure she knows well → breach of the duty of care. Given her specialist training and the employer’s knowledge of it, a high standard applies (CO 321e II). Damage (the employer’s liability to the guest), causation and fault (negligence) are present. But the hectic pace is a typical occupational risk the employer must partly bear.\nConclusion: In principle liable (CO 321e), but liability is likely reduced because of the hectic working conditions (an occupational risk borne by the employer).\n\n📖 Statute navigation🔴 RED — CO 321e; CO 321a (go to CO 321e tab)"
+}
+]

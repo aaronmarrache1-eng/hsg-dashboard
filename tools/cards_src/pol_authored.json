@@ -1,0 +1,306 @@
+[
+ {
+  "id": "pol-ffbfb406",
+  "s": "pol",
+  "t": "1 What is politics? (Patzelt)",
+  "u": null,
+  "q": "Patzelt's definition of politics?",
+  "a": "Human action aimed at establishing and enforcing generally binding rules and decisions ('generally binding commitments') within and between groups of people."
+ },
+ {
+  "id": "pol-04d1f20f",
+  "s": "pol",
+  "t": "1 What is politics? (Patzelt)",
+  "u": null,
+  "q": "What does the PINC scheme stand for (Patzelt)?",
+  "a": "Power, Ideology, Norms, Communication."
+ },
+ {
+  "id": "pol-f3c9cf6a",
+  "s": "pol",
+  "t": "1 What is politics? (Patzelt)",
+  "u": null,
+  "q": "According to Patzelt, 'ideology' describes which reality of the actors?",
+  "a": "The PERCEPTUAL reality: a belief about how the reality to be shaped works, which actors take as the basis for action even if it differs from the operative reality."
+ },
+ {
+  "id": "pol-c3bb1484",
+  "s": "pol",
+  "t": "1 What is politics? (Patzelt)",
+  "u": null,
+  "q": "Is this politics (Patzelt)? A shared flat discusses a cleaning rota for 3 weeks, without result so far.",
+  "a": "Yes. It aims at a generally binding decision within a group, even if none is reached yet. That it is 'only' a shared flat doesn't matter."
+ },
+ {
+  "id": "pol-8d08f131",
+  "s": "pol",
+  "t": "1 What is politics? (Patzelt)",
+  "u": null,
+  "q": "Is this politics (Patzelt)? Division of labour in a bee population.",
+  "a": "No. It is not HUMAN action."
+ },
+ {
+  "id": "pol-d22ab93a",
+  "s": "pol",
+  "t": "1 What is politics? (Patzelt)",
+  "u": null,
+  "q": "Is this politics? Wearing a 'There is no Planet B' T-shirt in public vs alone at home.",
+  "a": "In public: yes, it publicly advocates a generally binding priority. Alone at home: no, it doesn't reach an audience, so it can't aim at binding rules."
+ },
+ {
+  "id": "pol-712e06a6",
+  "s": "pol",
+  "t": "1 What is politics? (Patzelt)",
+  "u": null,
+  "q": "Is this politics? Tim and Tom decide to eat pizza instead of sushi.",
+  "a": "No. A private agreement relevant only to the two of them: no claim to generally binding commitments for a community, and no enforcement."
+ },
+ {
+  "id": "pol-fade833a",
+  "s": "pol",
+  "t": "1 What is politics? (Patzelt)",
+  "u": null,
+  "q": "Is this politics? A club doorman refuses entry to under-16s, citing the law.",
+  "a": "Yes. She ENFORCES a generally binding regulation."
+ },
+ {
+  "id": "pol-579129b8",
+  "s": "pol",
+  "t": "1 What is politics? (Patzelt)",
+  "u": null,
+  "q": "Policy vs politics vs polity?",
+  "a": "Polity: the structures (constitution, institutions, parliament's chambers).\nPolicy: the content/substance (e.g. vaccination as the instrument).\nPolitics: the process (debates, opposition, campaigns, protests)."
+ },
+ {
+  "id": "pol-ad7fa2ab",
+  "s": "pol",
+  "t": "1 What is politics? (Patzelt)",
+  "u": null,
+  "q": "How does studying political science change a politically active student (Patzelt)?",
+  "a": "Challenge: she starts critically questioning beloved arguments and her own party's position, and senses ambiguity.\nBroader horizon: she values other parties' positions, thinks more abstractly in analytical frameworks and can situate positions ideologically."
+ },
+ {
+  "id": "pol-7a828e16",
+  "s": "pol",
+  "t": "2 Power (Popitz, Weber, Arendt, Foucault)",
+  "u": null,
+  "q": "Max Weber's definition of power?",
+  "a": "The chance to impose one's will in a social relationship, even against resistance, regardless of what this chance is based on."
+ },
+ {
+  "id": "pol-f7098e5e",
+  "s": "pol",
+  "t": "2 Power (Popitz, Weber, Arendt, Foucault)",
+  "u": null,
+  "q": "Patzelt: besides the power to impose, which other forms of power does he name?",
+  "a": "The power to PREVENT, and the power to shape the concepts and ways of thinking used to discuss what should be imposed or prevented."
+ },
+ {
+  "id": "pol-8eeee89a",
+  "s": "pol",
+  "t": "2 Power (Popitz, Weber, Arendt, Foucault)",
+  "u": null,
+  "q": "Popitz's 4 anthropological basic forms of power?",
+  "a": "Power of action (Aktionsmacht), instrumental power, authoritative power (authority), power of data constitution (technical / data-setting power)."
+ },
+ {
+  "id": "pol-8205ed45",
+  "s": "pol",
+  "t": "2 Power (Popitz, Weber, Arendt, Foucault)",
+  "u": null,
+  "q": "Which Popitz form of power is linked to threats and promises (extortion, corruption)?",
+  "a": "Instrumental power. It uses people's future-orientation, creating hope and fear through rewards and punishments."
+ },
+ {
+  "id": "pol-10b34ac0",
+  "s": "pol",
+  "t": "2 Power (Popitz, Weber, Arendt, Foucault)",
+  "u": null,
+  "q": "Popitz: authoritative power exploits what human need?",
+  "a": "The need for standards and guidance (recognition). It steers not only behaviour but also attitudes, perspectives and the criteria people judge by."
+ },
+ {
+  "id": "pol-b0000c54",
+  "s": "pol",
+  "t": "2 Power (Popitz, Weber, Arendt, Foucault)",
+  "u": null,
+  "q": "Popitz: power of action is based on what?",
+  "a": "Human VULNERABILITY: the ability to injure or harm others (violence)."
+ },
+ {
+  "id": "pol-616010cb",
+  "s": "pol",
+  "t": "2 Power (Popitz, Weber, Arendt, Foucault)",
+  "u": null,
+  "q": "Which historical constellations does Popitz say shaped the problematisation of power?",
+  "a": "The bourgeois revolutions: the founding of the USA and the French Revolution."
+ },
+ {
+  "id": "pol-55f59404",
+  "s": "pol",
+  "t": "2 Power (Popitz, Weber, Arendt, Foucault)",
+  "u": null,
+  "q": "Weber/Patzelt vs Arendt: how do they see power?",
+  "a": "Weber/Patzelt: power as control (imposing one's will). Arendt: power as a creative ability, people acting together. So Patzelt's definition does NOT cover Arendt's."
+ },
+ {
+  "id": "pol-c236d74a",
+  "s": "pol",
+  "t": "2 Power (Popitz, Weber, Arendt, Foucault)",
+  "u": null,
+  "q": "Foucault: how should power relations be analysed?",
+  "a": "By examining discourses: they shape the concepts and ways of thinking. This fits Patzelt's 'power to shape ways of thinking'."
+ },
+ {
+  "id": "pol-8d983f2f",
+  "s": "pol",
+  "t": "2 Power (Popitz, Weber, Arendt, Foucault)",
+  "u": null,
+  "q": "Why does 'power of action' play only a small role in international climate policy?",
+  "a": "1) No central authority (anarchic international system); nationally it is tied to police/state. 2) States haven't used force to cut others' emissions, and the strongest military powers are also the biggest emitters."
+ },
+ {
+  "id": "pol-818f4cfe",
+  "s": "pol",
+  "t": "2 Power (Popitz, Weber, Arendt, Foucault)",
+  "u": null,
+  "q": "Lobbyist says: 'no suitcases of cash, we work with information.' Which Popitz forms?",
+  "a": "She distances herself from INSTRUMENTAL power (bribery = rewards). She wants to be associated with AUTHORITATIVE power (trustworthy information as guidance). Exam: name the form, characterise it, and point to the passage."
+ },
+ {
+  "id": "pol-562bb679",
+  "s": "pol",
+  "t": "3 Ideology",
+  "u": "pol-t03",
+  "q": "Who wrote this course's text on ideology?",
+  "a": "Heywood (2021)."
+ },
+ {
+  "id": "pol-c44369ed",
+  "s": "pol",
+  "t": "4 Institutions + climate regime",
+  "u": "pol-t04",
+  "q": "Göhler: the 2 functions of social institutions in general?",
+  "a": "Regulation and orientation."
+ },
+ {
+  "id": "pol-5aa50c4b",
+  "s": "pol",
+  "t": "4 Institutions + climate regime",
+  "u": "pol-t04",
+  "q": "Göhler: the 2 functions of POLITICAL institutions?",
+  "a": "Governance (steering) and integration."
+ },
+ {
+  "id": "pol-3e554f61",
+  "s": "pol",
+  "t": "4 Institutions + climate regime",
+  "u": "pol-t04",
+  "q": "Paris Agreement 2015: temperature goal?",
+  "a": "Well below 2°C, with efforts to limit warming to 1.5°C above pre-industrial levels."
+ },
+ {
+  "id": "pol-2728378b",
+  "s": "pol",
+  "t": "4 Institutions + climate regime",
+  "u": "pol-t04",
+  "q": "Paris Agreement: how do reduction targets work?",
+  "a": "All parties submit Nationally Determined Contributions (NDCs) every 5 years, with an obligation to raise ambition. (The −5.2% for Annex-I countries was Kyoto, not Paris.)"
+ },
+ {
+  "id": "pol-9bb98d6a",
+  "s": "pol",
+  "t": "4 Institutions + climate regime",
+  "u": "pol-t04",
+  "q": "How many perspectives on institutions did the course cover?",
+  "a": "Three. Example of 'multi-perspective' within academia (Session 4)."
+ },
+ {
+  "id": "pol-aa4d1200",
+  "s": "pol",
+  "t": "7 Public policy (Wilson)",
+  "u": "pol-t07",
+  "q": "Wilson's typology: what two dimensions does it use?",
+  "a": "Whether the COSTS and the BENEFITS of a policy are concentrated or diffuse. This shapes conflict and mobilisation."
+ },
+ {
+  "id": "pol-f2cc2e38",
+  "s": "pol",
+  "t": "7 Public policy (Wilson)",
+  "u": "pol-t07",
+  "q": "Wilson: concentrated costs + diffuse benefits = which type?",
+  "a": "Entrepreneurial politics. The concentrated losers organise resistance, while diffuse winners have little incentive to mobilise. It needs a policy entrepreneur to pass."
+ },
+ {
+  "id": "pol-e92ca14d",
+  "s": "pol",
+  "t": "7 Public policy (Wilson)",
+  "u": "pol-t07",
+  "q": "Spain's coal phase-out: how was it passed despite entrepreneurial politics?",
+  "a": "Minister Teresa Ribera acted as policy entrepreneur and negotiated with unions and companies (2018 agreement). Early retirement (from 48 or 25 years of service) and a €250m fund for start-ups and the regions cushioned the concentrated costs."
+ },
+ {
+  "id": "pol-ffdd57de",
+  "s": "pol",
+  "t": "7 Public policy (Wilson)",
+  "u": "pol-t07",
+  "q": "Name all 4 types of Wilson's typology.",
+  "a": "Majoritarian (diffuse costs, diffuse benefits), interest group (concentrated, concentrated), client (diffuse costs, concentrated benefits), entrepreneurial (concentrated costs, diffuse benefits)."
+ },
+ {
+  "id": "pol-bce86bf9",
+  "s": "pol",
+  "t": "8–10 Movements, business power, Green",
+  "u": "pol-t08",
+  "q": "Holzer: the 3 characteristics of social movements?",
+  "a": "1) Principle-based critique (not vested interests). 2) Network organisation (no formal membership needed). 3) Non-institutionalised action / contentious politics (protest, not elections)."
+ },
+ {
+  "id": "pol-189a3ad0",
+  "s": "pol",
+  "t": "8–10 Movements, business power, Green",
+  "u": "pol-t08",
+  "q": "Holzer: what does standing in elections mean for a social movement?",
+  "a": "A step towards institutionalisation: it uses established processes, formal organisations gain weight, and the movement may fade behind an organisation or party."
+ },
+ {
+  "id": "pol-6defc4a4",
+  "s": "pol",
+  "t": "8–10 Movements, business power, Green",
+  "u": "pol-t08",
+  "q": "Is 'Teruel Existe' a social movement? Give the argument per characteristic.",
+  "a": "Principle: territorial equality (for) vs regional interest representation (against), so partly met. Network: yes, a loose alliance with no membership that works with Soria ¡Ya!. Non-institutionalised: the Madrid protest, yes, but standing for election is institutionalised. What counts is weighing all three."
+ },
+ {
+  "id": "pol-13f95998",
+  "s": "pol",
+  "t": "8–10 Movements, business power, Green",
+  "u": "pol-t08",
+  "q": "Lindblom vs Vogel on business power?",
+  "a": "Lindblom: business is STRUCTURALLY privileged in politics. Vogel (critic): business doesn't speak with one voice, so its power varies."
+ },
+ {
+  "id": "pol-9f515002",
+  "s": "pol",
+  "t": "8–10 Movements, business power, Green",
+  "u": "pol-t08",
+  "q": "Garbage can model vs 3rd dimension of power: one line each.",
+  "a": "Garbage can: randomness in political decision-making. 3rd dimension of power: implicit preconceptions and learned beliefs (e.g. in discourses) that shape what people want."
+ },
+ {
+  "id": "pol-f2a272b5",
+  "s": "pol",
+  "t": "8–10 Movements, business power, Green",
+  "u": "pol-t08",
+  "q": "Green (2025): Spanish power companies shut coal plants and invest in wind/solar. Which strategy, and what consequence?",
+  "a": "Conversion (beginning of): assets shift to renewables, so firms may support pro-renewables policy. Hedging can be argued since some coal stayed on. Their interests stay mixed while fossil assets remain."
+ },
+ {
+  "id": "pol-ca48b889",
+  "s": "pol",
+  "t": "Course + DLUs",
+  "u": null,
+  "q": "PolSci exam: what earns the points on an open 'apply the concept' question?",
+  "a": "Name the concept explicitly, characterise it, and tie it to specific case details. Only naming a term gives about 0.5 points; a nuanced argument close to the text is needed."
+ }
+]

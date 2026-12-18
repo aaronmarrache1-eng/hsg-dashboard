@@ -8,7 +8,7 @@
 'use strict';
 const P = window.PLAN;
 const KEY = 'hsgTracker:v1';
-const DEFAULT = { done: {}, logs: [], moved: {}, closed: {}, usedCatch: {}, dropped: {}, moveLog: [], lastReport: null, seenMoves: 0, reportTo: '', lastSentFor: '' };
+const DEFAULT = { done: {}, logs: [], moved: {}, closed: {}, usedCatch: {}, dropped: {}, moveLog: [], lastReport: null, seenMoves: 0, reportTo: '', lastSentFor: '', cards: {}, cardDay: {}, cardOpen: {} };
 let S;
 try { S = Object.assign(structuredClone(DEFAULT), JSON.parse(localStorage.getItem(KEY) || '{}')); } catch (e) { S = structuredClone(DEFAULT); }
 const save = () => localStorage.setItem(KEY, JSON.stringify(S));
@@ -255,6 +255,7 @@ function openTask(id) {
       <span class="small">${t.isExtra ? '➕ Extra — whenever you find time' : fmt(t.date, { weekday: 'long', day: 'numeric', month: 'long' }) + (t.start ? ` · ${t.start}–${t.end}` : '')}</span></div>
     <h2 style="margin-top:10px">${esc(t.title)}</h2>
     ${S.moved[id] && !t.isExtra ? `<p class="small">🔁 Originally planned for ${fmt(t.planned, { weekday: 'long', day: 'numeric', month: 'long' })}.</p>` : ''}
+    ${t.kind === 'flash' ? '<button class="btn wide" style="background:#7a4fd6;margin:8px 0" id="tCards">🃏 Start today\'s cards</button>' : ''}
     <p style="white-space:pre-line">${esc(t.desc || '')}</p>
     ${d ? `<p class="small">${d.part ? 'Marked partly done' : 'Ticked'} on ${fmt(d.on)}${d.note ? ` — “${esc(d.note)}”` : ''}</p>` : ''}
     ${['note', 'exam'].includes(t.kind) ? '' : `
@@ -267,6 +268,7 @@ function openTask(id) {
     <button class="btn ghost wide" style="margin-top:10px" id="tClose">Close</button>`);
   const note = () => ($('#tnote')?.value || '').trim();
   $('#tClose').onclick = closeSheet;
+  if ($('#tCards')) $('#tCards').onclick = () => startCards();
   if ($('#tDone')) $('#tDone').onclick = () => { setDone(id, false, note()); closeSheet(); render(); toast('Ticked ✓'); };
   if ($('#tPart')) $('#tPart').onclick = () => { setDone(id, true, note()); closeSheet(); render(); toast('Partly done: the rest gets rescheduled when you close the day'); };
   if ($('#tUndo')) $('#tUndo').onclick = () => { delete S.done[id]; save(); closeSheet(); render(); };
@@ -388,6 +390,7 @@ function vToday() {
     <div class="bar"><i style="width:${tick.length ? doneN / tick.length * 100 : 0}%"></i></div>
     ${viewDay !== today ? '<div style="text-align:center;margin-top:10px"><button class="btn sm ghost" id="toToday">Back to today</button></div>' : ''}
   </div>
+  ${viewDay === today ? cardsNudge() : ''}
   ${viewDay === today && unsentDay() ? `<div class="card" style="border-left:5px solid var(--ok)"><b>📤 ${unsentDay() === today ? 'Today' : fmt(unsentDay())} isn't sent to Claude yet</b><p class="small">Send it so Claude moves the unfinished blocks in your Google Calendar too.</p><button class="btn ok wide" id="sendDayBtn">📤 Send to Claude</button></div>` : ''}
   ${viewDay === today && fresh.length ? `<div class="card" style="border-left:5px solid var(--blue)"><div class="row"><b class="grow">🔁 Rescheduled for you (${fresh.length})</b><button class="btn sm ghost" id="seenMv">Got it</button></div>
      <p class="small">Unticked blocks from days you didn't finish were moved automatically:</p>${movesHTML(S.moveLog.slice(S.seenMoves))}</div>` : ''}
@@ -534,11 +537,127 @@ function vLog() {
     <p class="small">Plan version ${esc(P.version)}</p></div>`;
 }
 
+/* ---------------------------------------------------------------- flashcards (spaced repetition)
+   S.cards[id] = {b: box, due: 'YYYY-MM-DD', n: reviews, l: lapses}   S.cardDay[date] = cards reviewed that day
+   S.cardOpen[subj|topic] = true  topic unlocked by hand ("I know this already")
+   A card is active once its plan task (c.u) is ticked, and until its subject's exam is over. */
+const CARDS = window.CARDS || [];
+const IV = [0, 1, 2, 4, 7, 14, 30, 60]; // days until the next review, per box
+const NEW_MAX = 12; // new cards per round (more rounds = more new cards)
+const cKey = c => c.s + '|' + c.t;
+const examOver = s => P.exams && P.exams[s] && P.exams[s] < today;
+const unlocked = c => !c.u || isDone(c.u) || !!S.cardOpen[cKey(c)];
+const active = c => unlocked(c) && !examOver(c.s);
+const recentSubjs = () => { const from = addDays(today, -3); return new Set(Object.entries(S.done).filter(([id, d]) => d.on >= from && T[id] && T[id].subj).map(([id]) => T[id].subj)); };
+const nextExamSubj = () => P.exams ? (Object.entries(P.exams).filter(([, d]) => d >= today).sort((a, b) => a[1].localeCompare(b[1]))[0] || [])[0] : null;
+function cardStats(subj) {
+  const pool = CARDS.filter(c => !subj || c.s === subj);
+  const act = pool.filter(active);
+  return { total: pool.length, active: act.length, due: act.filter(c => S.cards[c.id] && S.cards[c.id].due <= today).length, fresh: act.filter(c => !S.cards[c.id]).length };
+}
+function buildSession(subj = null, n = 20) {
+  const rec = recentSubjs(), nx = nextExamSubj();
+  const w = c => (rec.has(c.s) ? 2 : 0) + (c.s === nx ? 2 : 0);
+  const pool = CARDS.filter(c => active(c) && (!subj || c.s === subj));
+  const due = pool.filter(c => S.cards[c.id] && S.cards[c.id].due <= today)
+    .sort((a, b) => w(b) - w(a) || S.cards[a.id].due.localeCompare(S.cards[b.id].due)).slice(0, n);
+  const fresh = pool.filter(c => !S.cards[c.id]).map((c, i) => [c, i]).sort((a, b) => w(b[0]) - w(a[0]) || a[1] - b[1])
+    .map(x => x[0]).slice(0, Math.max(0, Math.min(NEW_MAX, n - due.length)));
+  let list = [...due, ...fresh];
+  if (!list.length && subj) list = pool.filter(c => S.cards[c.id]).sort((a, b) => S.cards[a.id].due.localeCompare(S.cards[b.id].due)).slice(0, n); // nothing due: review ahead
+  for (let i = list.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [list[i], list[j]] = [list[j], list[i]]; }
+  return list;
+}
+const nextBox = (c, r) => { // r: 0 again, 1 hard, 2 good, 3 easy
+  const o = S.cards[c.id];
+  if (!o || !o.n) return [0, 1, 1, 3][r];
+  return r === 0 ? 0 : r === 1 ? Math.max(1, o.b) : Math.min(IV.length - 1, o.b + (r === 3 ? 2 : 1));
+};
+function rate(c, r) {
+  const o = S.cards[c.id] || { b: 0, n: 0, l: 0 }, b = nextBox(c, r);
+  S.cards[c.id] = { b, due: addDays(today, r === 0 ? 0 : Math.max(1, IV[b])), n: o.n + 1, l: o.l + (r === 0 && o.n ? 1 : 0) };
+  S.cardDay[today] = (S.cardDay[today] || 0) + 1;
+  save();
+}
+const ivLabel = (c, r) => { if (r === 0) return 'again soon'; const d = Math.max(1, IV[nextBox(c, r)]); return d === 1 ? '1 day' : d + ' days'; };
+function startCards(subj = null) {
+  let q = buildSession(subj);
+  if (!q.length) { toast(subj ? 'No cards unlocked for this subject yet' : 'Nothing due right now 🎉'); return; }
+  const total = q.length; let done = 0, flipped = false;
+  const show = () => {
+    if (!q.length) return finish();
+    const c = q[0], s = SUB[c.s];
+    sheet(`<div class="row"><span class="pill" style="background:${s.color}1f;color:${s.color}">${s.emoji} ${s.short}</span><span class="small grow">${esc(c.t)}</span><span class="small">${Math.min(done + 1, total)} / ${total}</span></div>
+      <div class="bar" style="margin:10px 0 4px"><i style="width:${done / total * 100}%"></i></div>
+      <div class="fcard" id="fcard"><div class="fq">${esc(c.q)}</div>${flipped ? `<hr><div class="fa">${esc(c.a)}</div>` : ''}</div>
+      ${flipped ? `<div class="rate">${['Again', 'Hard', 'Good', 'Easy'].map((l, i) => `<button class="btn ${['bad', 'warn', 'ok', ''][i]}" data-rate="${i}">${l}<small>${ivLabel(c, i)}</small></button>`).join('')}</div>`
+        : '<button class="btn wide" id="flip" style="margin-top:12px">Show answer</button>'}
+      <button class="btn ghost wide sm" style="margin-top:10px" id="fcStop">Stop for now</button>`);
+    if ($('#flip')) $('#flip').onclick = () => { flipped = true; show(); };
+    document.querySelectorAll('[data-rate]').forEach(b => b.onclick = () => answer(+b.dataset.rate));
+    $('#fcStop').onclick = () => finish(true);
+  };
+  const answer = r => {
+    const c = q.shift(); rate(c, r); flipped = false;
+    if (r === 0) q.splice(Math.min(3, q.length), 0, c); else done++;
+    show();
+  };
+  const finish = (stopped = false) => {
+    document.onkeydown = null;
+    const fc = (DAYS[today] || []).find(i => T[i].kind === 'flash');
+    const ticked = fc && !isDone(fc) && (done >= Math.min(15, total) || !q.length);
+    if (ticked) setDone(fc);
+    sheet(`<h2 style="margin-top:0">🃏 ${stopped && q.length ? 'Paused' : 'Done!'}</h2>
+      <p>${done} card${done === 1 ? '' : 's'} reviewed${S.cardDay[today] > done ? ` (${S.cardDay[today]} today)` : ''}.${ticked ? ' Your flashcard block is ticked ✓' : ''}</p>
+      ${stopped && q.length ? `<p class="small">${q.length} left in this round. They stay due.</p>` : ''}
+      ${!stopped && buildSession(subj).length ? `<button class="btn wide" style="background:#7a4fd6" id="fcMore">🃏 Another round (optional)</button>` : ''}
+      <button class="btn ${stopped ? '' : 'ghost'} wide" style="margin-top:8px" id="fcOk">${stopped ? 'OK' : 'Done for today'}</button>`);
+    $('#fcOk').onclick = () => { closeSheet(); render(); };
+    if ($('#fcMore')) $('#fcMore').onclick = () => startCards(subj);
+  };
+  document.onkeydown = e => {
+    if ($('#sheet').classList.contains('hidden')) { document.onkeydown = null; return; }
+    if (!flipped && (e.key === ' ' || e.key === 'Enter') && $('#flip')) { e.preventDefault(); flipped = true; show(); }
+    else if (flipped && '1234'.includes(e.key)) answer(+e.key - 1);
+  };
+  show();
+}
+function cardsNudge() {
+  const st = cardStats(); const n = Math.min(20, st.due + Math.min(NEW_MAX, st.fresh));
+  if (!n) return '';
+  return `<div class="card" style="border-left:5px solid #7a4fd6"><div class="row"><b class="grow">🃏 ${n} flashcards ready</b><span class="small">≈ ${Math.max(5, Math.round(n * 0.5))} min</span></div>
+    <p class="small">${st.due ? `${st.due} due for review` : 'Fresh cards'} from what you've studied. One tap, no setup.</p>
+    <button class="btn wide" style="background:#7a4fd6" id="cardsGo">Start cards</button></div>`;
+}
+function vCards() {
+  const all = cardStats(), nx = nextExamSubj();
+  const subs = P.subjects.filter(s => CARDS.some(c => c.s === s.id));
+  return `<h1>Flashcards</h1><p class="sub">Picked for you: cards are due again just before you'd forget them. New cards unlock when you tick the study block that covers them. Your next exam and what you studied lately come first.</p>
+  <div class="card" style="border-left:5px solid #7a4fd6"><b>Today's round</b>
+    <p>${all.due} due · ${all.fresh} new available · ${S.cardDay[today] || 0} reviewed today</p>
+    <button class="btn wide" style="background:#7a4fd6" id="cardsGo">🃏 Start (20 cards max)</button></div>
+  <h2>By subject</h2>
+  ${subs.map(s => { const st = cardStats(s.id); const topics = [...new Set(CARDS.filter(c => c.s === s.id).map(c => c.t))];
+    const locked = topics.filter(t => !CARDS.some(c => c.s === s.id && c.t === t && unlocked(c)));
+    return `<div class="card"><div class="row"><b class="grow">${s.emoji} ${s.name}${s.id === nx ? ' <span class="pill bad">next exam</span>' : ''}${examOver(s.id) ? ' <span class="pill">exam done</span>' : ''}</b>
+      <button class="btn sm" data-csub="${s.id}" ${st.active ? '' : 'disabled'}>Review</button></div>
+      <p class="small">${st.active}/${st.total} unlocked · ${st.due} due · ${st.fresh} new</p>
+      ${locked.length ? `<details><summary class="small">🔒 ${locked.length} topic${locked.length > 1 ? 's' : ''} locked until you study them</summary>
+        ${locked.map(t => { const c = CARDS.find(x => x.s === s.id && x.t === t); return `<div class="row small" style="margin:6px 0"><span class="grow">${esc(t)}<br><span style="opacity:.7">unlocks with: ${esc(T[c.u] ? T[c.u].title : c.u)}</span></span><button class="btn sm ghost" data-cunlock="${esc(cKey(c))}">I know it</button></div>`; }).join('')}</details>` : ''}</div>`; }).join('')}
+  <p class="small">New material (slides, summaries, exercises)? Give it to Claude: it turns it into cards here. ${CARDS.length} cards so far.</p>`;
+}
+function bindCards(v) {
+  v.querySelectorAll('#cardsGo').forEach(b => b.onclick = () => startCards());
+  v.querySelectorAll('[data-csub]').forEach(b => b.onclick = () => startCards(b.dataset.csub));
+  v.querySelectorAll('[data-cunlock]').forEach(b => b.onclick = () => { S.cardOpen[b.dataset.cunlock] = true; save(); render(); toast('Unlocked'); });
+}
+
 const openDays = new Set();
 function render(top = false) {
   document.querySelectorAll('#tabs button').forEach(b => b.classList.toggle('on', b.dataset.tab === tab));
   const v = $('#view');
-  v.innerHTML = tab === 'subjects' ? vSubjects() : tab === 'plan' ? vPlan() : tab === 'log' ? vLog() : vToday();
+  v.innerHTML = tab === 'subjects' ? vSubjects() : tab === 'plan' ? vPlan() : tab === 'log' ? vLog() : tab === 'cards' ? vCards() : vToday();
+  bindCards(v);
   bindTasks(v);
   const nx = P.exams ? P.subjects.filter(s => P.exams[s.id] >= today).sort((a, b) => P.exams[a.id].localeCompare(P.exams[b.id]))[0] : null;
   const d = nx ? diffDays(today, P.exams[nx.id]) : -1;

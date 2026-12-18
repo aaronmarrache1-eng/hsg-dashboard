@@ -1,0 +1,3130 @@
+[
+{
+"id": "micro-931102e0",
+"s": "micro",
+"t": "1a Learn",
+"u": null,
+"q": "What is the basic problem behind both economics and Buddhism in this digression?",
+"a": "Scarcity: our wants are bigger than our means to satisfy them."
+},
+{
+"id": "micro-3501327c",
+"s": "micro",
+"t": "1a Learn",
+"u": null,
+"q": "How do economics and Buddhism each respond to scarcity?\n\n(Digression 1.1 · Increasing Means or Increasing Autonomy?)",
+"a": "Economics: look outward, i.e. increase the means (technology, growth).\nBuddhism: look inward, i.e. reduce your wants so they fit your means."
+},
+{
+"id": "micro-89f7ccea",
+"s": "micro",
+"t": "1a Learn",
+"u": null,
+"q": "What is dukkha in Buddhism, and how does it end?\n\n(Digression 1.1 · Increasing Means or Increasing Autonomy?)",
+"a": "Dukkha = suffering that comes from the gap between what we desire and what we have (a kind of scarcity). It ends when we stop clinging to our desires (the Eightfold Path)."
+},
+{
+"id": "micro-63a08f85",
+"s": "micro",
+"t": "1a Learn",
+"u": null,
+"q": "What does \"freedom\" mean in Western thought vs. in Buddhism?",
+"a": "Western: political freedom, i.e. no one forces you from the outside.\nBuddhism: inner freedom, i.e. not being ruled by your own desires."
+},
+{
+"id": "micro-ec76ac56",
+"s": "micro",
+"t": "1a Learn",
+"u": null,
+"q": "What is effective altruism, and how does it use opportunity costs?",
+"a": "A movement that asks: where does my next donated franc do the most good? Every donation has an opportunity cost: the good it could have done elsewhere."
+},
+{
+"id": "micro-4f701b05",
+"s": "micro",
+"t": "1a Learn",
+"u": null,
+"q": "Effective altruism's career example: why could a bank job beat a charity job?",
+"a": "If you earn much more at a bank and donate a big part of it, you can fund more good than you'd do yourself in a charity job someone else could fill."
+},
+{
+"id": "micro-d87725c3",
+"s": "micro",
+"t": "1a Learn",
+"u": null,
+"q": "Why are donations often \"irrational\" according to this digression?",
+"a": "Media \"superstar effects\": visible disasters (e.g. earthquakes) get lots of money, while equally urgent but less visible causes (e.g. malaria) get too little."
+},
+{
+"id": "micro-caa1cc5f",
+"s": "micro",
+"t": "1a Learn",
+"u": null,
+"q": "What is the \"homo oeconomicus\"?\n\n(Digression 1.3 · Homo Oeconomicus)",
+"a": "The model of a rational decision-maker: someone with consistent preferences who always chooses the best available option. It is a set of assumptions, not a description of real psychology."
+},
+{
+"id": "micro-cefd565f",
+"s": "micro",
+"t": "1a Learn",
+"u": null,
+"q": "Which assumptions make preferences \"consistent\", i.e. an ordering?",
+"a": "Complete: you can compare any two options.\nTransitive: if A ≻ B and B ≻ C, then A ≻ C.\n(Plus stable.) Rational = choosing the best option according to this ordering (maximization)."
+},
+{
+"id": "micro-bcb1f8be",
+"s": "micro",
+"t": "1a Learn",
+"u": null,
+"q": "What is \"revealed preference\" and the \"as if\" idea?\n\n(Digression 1.3 · Homo Oeconomicus)",
+"a": "Economists don't need to look inside people's heads: they infer preferences from the choices people make. People behave \"as if\" they maximize preferences."
+},
+{
+"id": "micro-653ac338",
+"s": "micro",
+"t": "1a Learn",
+"u": null,
+"q": "Is the homo oeconomicus selfish?\n\n(Digression 1.3 · Homo Oeconomicus)",
+"a": "No. Rationality is only about consistency and maximizing; you can rationally pursue altruistic goals. Selfishness is an extra assumption that is often added for convenience."
+},
+{
+"id": "micro-60a38f96",
+"s": "micro",
+"t": "1a Learn",
+"u": null,
+"q": "What does \"transcending reason\" mean in this digression?\n\n(Digression 1.4 · Transcending Reason)",
+"a": "Some spiritual traditions say certain truths can't be reached by reason, only by other means (meditation, revelation). Reason can even be an obstacle."
+},
+{
+"id": "micro-1c6617c1",
+"s": "micro",
+"t": "1a Learn",
+"u": null,
+"q": "What is a Zen kōan, and what is satori?\n\n(Digression 1.4 · Transcending Reason)",
+"a": "Kōan: an unanswerable question that pushes rational thinking into a crisis.\nSatori: the sudden insight when thinking \"transcends itself\" and you see everyday conventions of thought as just conventions."
+},
+{
+"id": "micro-6bdd7461",
+"s": "micro",
+"t": "1a Learn",
+"u": null,
+"q": "What does the Heckscher-Ohlin model assume?\n\n(Digression 2.1 · Heckscher–Ohlin and the Losers of Globalization)",
+"a": "2 countries, 2 goods, 2 factors (capital and labour), competitive markets, and no factor mobility between countries (no migration, no FDI)."
+},
+{
+"id": "micro-231c5096",
+"s": "micro",
+"t": "1a Learn",
+"u": null,
+"q": "What does Heckscher-Ohlin predict about who wins and loses from trade?",
+"a": "Countries export goods that use their abundant factor intensively. So owners of abundant factors gain and owners of scarce factors lose."
+},
+{
+"id": "micro-87440640",
+"s": "micro",
+"t": "1a Learn",
+"u": null,
+"q": "Who loses from trade in rich countries according to Heckscher-Ohlin, and is this unavoidable?",
+"a": "Low-skilled workers (low-skilled labour is scarce in rich countries). It is not unavoidable: the losses come from how markets distribute gains; policy could redistribute so that everyone gains, but rarely does."
+},
+{
+"id": "micro-fc4fd79d",
+"s": "micro",
+"t": "1a Learn",
+"u": null,
+"q": "What are \"anywheres\" and \"somewheres\" (Goodhart)?\n\n(Digression 2.1 · Heckscher–Ohlin and the Losers of Globalization)",
+"a": "Mobile, educated winners of globalization (anywheres) vs. people rooted in a place who often lost out (somewheres). Used to explain Brexit and Trump."
+},
+{
+"id": "micro-d186d6ac",
+"s": "micro",
+"t": "1a Learn",
+"u": null,
+"q": "What does it mean that classical comparative advantage is \"static\"?",
+"a": "It takes endowments, skills and technologies as given. In reality they change over time, so comparative advantage is dynamic (e.g. China: furniture, then high-tech)."
+},
+{
+"id": "micro-f2aa4095",
+"s": "micro",
+"t": "1a Learn",
+"u": null,
+"q": "What is the danger of \"lock-in\" in unproductive technologies?",
+"a": "Because of path dependence, following today's comparative advantage can trap a country in a dead-end technology with little productivity growth."
+},
+{
+"id": "micro-df63f991",
+"s": "micro",
+"t": "1a Learn",
+"u": null,
+"q": "What did early theorists of capitalism (Montesquieu, Steuart, Smith) mean by \"taming the passions\"?",
+"a": "Trade and money-making give people a peaceful, \"innocent\" outlet, which diverts them from violent struggles for power and glory."
+},
+{
+"id": "micro-322ed974",
+"s": "micro",
+"t": "1a Learn",
+"u": null,
+"q": "Keynes' quote on \"tyrannising\":\n\n(Digression 2.3 · “Taming the Passions”: How Early Theorists of Capital-)",
+"a": "\"It is better that a man should tyrannise over his bank balance than over his fellow-citizens.\""
+},
+{
+"id": "micro-784dc812",
+"s": "micro",
+"t": "1a Learn",
+"u": null,
+"q": "What did Friedman and McCloskey say about markets and morals?",
+"a": "Friedman: competitive capitalism reduced discrimination.\nMcCloskey: markets and capitalism develop distinctively bourgeois virtues.\n(Contrast: modern mainstream economics only looks at efficiency.)"
+},
+{
+"id": "micro-c83700df",
+"s": "micro",
+"t": "1a Learn",
+"u": null,
+"q": "What is ontology?\n\n(Digression 2.4 · What Is Ontology and Epistemology?)",
+"a": "The study of \"what there is\": the nature of being, existence and reality. (What exists? What is existence?)"
+},
+{
+"id": "micro-63ef116f",
+"s": "micro",
+"t": "1a Learn",
+"u": null,
+"q": "What is epistemology?\n\n(Digression 2.4 · What Is Ontology and Epistemology?)",
+"a": "The study of knowledge and justified belief. (What counts as knowledge? How do we tell true from false ideas?)"
+},
+{
+"id": "micro-67c18535",
+"s": "micro",
+"t": "1a Learn",
+"u": null,
+"q": "What two things does this digression distinguish regarding property rights?",
+"a": "Mutual recognition of property rights vs. their enforcement."
+},
+{
+"id": "micro-5dacf311",
+"s": "micro",
+"t": "1a Learn",
+"u": null,
+"q": "Who enforces property rights today vs. historically?\n\n(Digression 3.1 · Property-Rights Enforcement)",
+"a": "Today: the state, which holds the monopoly on the legitimate use of force (Max Weber).\nHistorically: often private, e.g. the Lex Mercatoria (11th–12th c. merchant law: privately made, judged and enforced), a key to Europe's success."
+},
+{
+"id": "micro-7f76e137",
+"s": "micro",
+"t": "1a Learn",
+"u": null,
+"q": "What is self-ownership, and why is it important?\n\n(Digression 3.2 · Self-Ownership)",
+"a": "Owning yourself. It excludes slavery and serfdom and is a prerequisite for owning things and selling your labour."
+},
+{
+"id": "micro-cb14033b",
+"s": "micro",
+"t": "1a Learn",
+"u": null,
+"q": "How does self-ownership limit contractual freedom?\n\n(Digression 3.2 · Self-Ownership)",
+"a": "You cannot sell yourself into slavery."
+},
+{
+"id": "micro-b9419758",
+"s": "micro",
+"t": "1a Learn",
+"u": null,
+"q": "What are the three functions of money?\n\n(Digression 3.3 · Money)",
+"a": "Medium of exchange, unit of account, store of value."
+},
+{
+"id": "micro-4b9facfb",
+"s": "micro",
+"t": "1a Learn",
+"u": null,
+"q": "What problem of barter does money solve?\n\n(Digression 3.3 · Money)",
+"a": "The \"double coincidence of wants\": in barter, you need to find someone who has what you want and wants what you have."
+},
+{
+"id": "micro-9413c483",
+"s": "micro",
+"t": "1a Learn",
+"u": null,
+"q": "Why is money \"fragile\"?\n\n(Digression 3.3 · Money)",
+"a": "It has no intrinsic value: it's a social convention based on trust (Searle). If people lose faith in it, its value can collapse (hyperinflation)."
+},
+{
+"id": "micro-360bf6e4",
+"s": "micro",
+"t": "1a Learn",
+"u": null,
+"q": "Where does the word \"capital\" come from, and what are its key features?",
+"a": "From Latin caput (head, as in heads of cattle): capital is mobile and reproduces / bears interest if not consumed."
+},
+{
+"id": "micro-0cbd7d19",
+"s": "micro",
+"t": "1a Learn",
+"u": null,
+"q": "What are the four types of capital?\n\n(Digression 4.1 · What Is Capital?)",
+"a": "Physical (machines, tools), human (skills, knowledge), social (your network of relationships), symbolic (honour, prestige, recognition)."
+},
+{
+"id": "micro-e9f5143b",
+"s": "micro",
+"t": "1a Learn",
+"u": null,
+"q": "What is a class action, and what problem does it solve?\n\n(Digression 6.1 · Class Action)",
+"a": "A lawsuit filed jointly by a group (US). It solves a collective-action problem: each person's damage is too small to sue alone, but the total is large. So it helps internalize externalities."
+},
+{
+"id": "micro-cfe316cc",
+"s": "micro",
+"t": "1a Learn",
+"u": null,
+"q": "What did Switzerland decide about class actions?\n\n(Digression 6.1 · Class Action)",
+"a": "It rejected them (2006) as \"alien to European legal thought\"."
+},
+{
+"id": "micro-a7eb341b",
+"s": "micro",
+"t": "1a Learn",
+"u": null,
+"q": "What is the polluter-pays principle, and what is Coase's objection?",
+"a": "Polluter-pays (OECD, EU): whoever causes the damage pays.\nCoase: externalities are reciprocal; they exist because both parties want to use the same resource. A \"pollutee-pays\" rule can be just as efficient."
+},
+{
+"id": "micro-9641706b",
+"s": "micro",
+"t": "1a Learn",
+"u": null,
+"q": "What is the cheapest-cost-avoider principle?\n\n(Digression 6.2 · Externalities, “Polluter-Pays Principle”, and the “Princi-)",
+"a": "Assign property rights so that transaction costs are minimized, i.e. to the party that can avoid the damage most cheaply."
+},
+{
+"id": "micro-d2425a7a",
+"s": "micro",
+"t": "1a Learn",
+"u": null,
+"q": "How does deep ecology view the polluter-pays principle?\n\n(Digression 6.2 · Externalities, “Polluter-Pays Principle”, and the “Princi-)",
+"a": "Deep ecology says the ecosystem itself is harmed (not just humans), so polluter-pays respects nature. Linked to ahimsa / minimal harm (Jainism, Hinduism, Buddhism; Gandhi). The Coasean view is anthropocentric."
+},
+{
+"id": "micro-7ed983ae",
+"s": "micro",
+"t": "1a Learn",
+"u": null,
+"q": "What are pollination services, and how valuable are they?\n\n(Digression 6.3 · Pollination Services)",
+"a": "An ecosystem function: insects, birds and bats pollinate crops. Worth roughly US$235–577 bn per year globally."
+},
+{
+"id": "micro-c6c9e532",
+"s": "micro",
+"t": "1a Learn",
+"u": null,
+"q": "Where does a market for pollination exist, and where not?\n\n(Digression 6.3 · Pollination Services)",
+"a": "For honeybees (e.g. California almonds; the price per colony nearly tripled 1995–2006). For wild pollinators no market can be created, so there are externalities and these species decline."
+},
+{
+"id": "micro-34b51943",
+"s": "micro",
+"t": "1a Learn",
+"u": null,
+"q": "What is the non-identity problem (Parfit)?\n\n(Digression 6.4 · Is There Someone to be Harmed? The Non-Identity Prob-)",
+"a": "Today's choices change who will be born. So no specific future person is \"worse off\", since without our choice they wouldn't exist. This makes it hard to say we \"harm\" future generations."
+},
+{
+"id": "micro-462eca66",
+"s": "micro",
+"t": "1a Learn",
+"u": null,
+"q": "What is the pragmatic answer to the non-identity problem?\n\n(Digression 6.4 · Is There Someone to be Harmed? The Non-Identity Prob-)",
+"a": "Treat the identity of future people as morally irrelevant: future generations as such can be harmed. But this departs from standard welfarism (welfare of actual individuals)."
+},
+{
+"id": "micro-d109a0d6",
+"s": "micro",
+"t": "1a Learn",
+"u": null,
+"q": "Why can congestion charges and road pricing be problematic beyond efficiency?",
+"a": "Public space is where democracy happens (meeting, opinion, protest). Pricing access can exclude groups. Examples: Landsgemeinde, Speakers' Corner; Lefebvre: space is a means of power."
+},
+{
+"id": "micro-efff4190",
+"s": "micro",
+"t": "1a Learn",
+"u": null,
+"q": "What happened to the Atlantic cod, and what does it illustrate?",
+"a": "Thought to be inexhaustible, but modern fishing technology led to collapse (1990s; 1992: 1% of biomass). It is a classic case of overexploiting a common good."
+},
+{
+"id": "micro-a6c696ce",
+"s": "micro",
+"t": "1a Learn",
+"u": null,
+"q": "How did the meaning of \"utility\" change around 1900?\n\n(Digression 7.1 · What Do Preferences and Utility Functions Stand for?)",
+"a": "Before (Bentham, Mill): utility = measurable pleasure minus pain.\nAfter (Pareto): only an ordinal ranking of options (preferences), an \"as if\" device, without psychology."
+},
+{
+"id": "micro-4c9330d4",
+"s": "micro",
+"t": "1a Learn",
+"u": null,
+"q": "Even after Pareto, what do preferences still stand for in normative economics?",
+"a": "Individual well-being: higher-ranked = better for the person. This is what makes Pareto efficiency a normative criterion."
+},
+{
+"id": "micro-7b041ad4",
+"s": "micro",
+"t": "1a Learn",
+"u": null,
+"q": "What is money illusion, and what does \"homogeneous of degree zero\" mean?",
+"a": "If all prices and income double, real purchasing power is unchanged, so demand should not change (homogeneous of degree zero). Reacting to nominal changes = money illusion."
+},
+{
+"id": "micro-03d45dc0",
+"s": "micro",
+"t": "1a Learn",
+"u": null,
+"q": "Neoclassical vs. Keynesian view on monetary policy (Digression 7.2)?",
+"a": "Neoclassical: no money illusion, so monetary policy has no real effects; focus on price stability.\nKeynesian: monetary policy works if nominal prices/incomes are sticky (or people don't fully maximize)."
+},
+{
+"id": "micro-181cc7d6",
+"s": "micro",
+"t": "1a Learn",
+"u": null,
+"q": "What are the three interpretations of probability?\n\n(Digression 8.1 · What Are Probabilities?)",
+"a": "Epistemic: degrees of belief (subjective).\nObjective / ontological: part of the physical world.\nFrequentist: relative frequency of repeated events (coin flips, about 0.5)."
+},
+{
+"id": "micro-d70e3bf4",
+"s": "micro",
+"t": "1a Learn",
+"u": null,
+"q": "What is the epistemic critique of decision theory?\n\n(Digression 8.2 · Epistemic Critique and Transformative Experiences)",
+"a": "We can't know all possible consequences of our choices (e.g. domesticating animals led to the plague). The \"states of the world\" are narratives we construct, which can't be rationally justified."
+},
+{
+"id": "micro-c2dc4d93",
+"s": "micro",
+"t": "1a Learn",
+"u": null,
+"q": "What is the argument from transformative experiences?\n\n(Digression 8.2 · Epistemic Critique and Transformative Experiences)",
+"a": "Experiences you've never had (having a child, choosing a major) change you, so you can't know their value in advance. Any utility you assign is arbitrary."
+},
+{
+"id": "micro-8afed0dc",
+"s": "micro",
+"t": "1a Learn",
+"u": null,
+"q": "What is the St. Petersburg paradox, and what did Bernoulli/Cramer propose?",
+"a": "A coin-flip game with infinite expected value that nobody would pay much for. Solution proposed: value money with a concave utility function (Bernoulli: logarithmic, Cramer: square root)."
+},
+{
+"id": "micro-270ec2f6",
+"s": "micro",
+"t": "1a Learn",
+"u": null,
+"q": "What was Menger's objection, and what is the only real solution?",
+"a": "For any unbounded utility function, you can scale up the payoffs to make expected utility infinite again. The only solution is a utility function with an upper bound."
+},
+{
+"id": "micro-14cb7739",
+"s": "micro",
+"t": "1a Learn",
+"u": null,
+"q": "What is common knowledge?\n\n(Digression 9.1 · A Tale About the Importance of Common Knowledge)",
+"a": "Everyone knows X, everyone knows that everyone knows X, everyone knows that everyone knows that everyone knows X… ad infinitum."
+},
+{
+"id": "micro-ad486cd6",
+"s": "micro",
+"t": "1a Learn",
+"u": null,
+"q": "The blue-eyes island story: what happens and why?\n\n(Digression 9.1 · A Tale About the Importance of Common Knowledge)",
+"a": "100 blue-eyed logicians must leave once they know they have blue eyes. An outsider says \"at least one has blue eyes\", which they all knew already, but now it is common knowledge. By induction, all 100 leave on the 100th night."
+},
+{
+"id": "micro-0e52d6cf",
+"s": "micro",
+"t": "1a Learn",
+"u": null,
+"q": "What is a mixed strategy, and when is it needed?\n\n(Digression 9.2 · Existence of a Nash Equilibrium)",
+"a": "A probability distribution over your pure strategies (e.g. a random choice). Needed when a game has no Nash equilibrium in pure strategies, e.g. rock-paper-scissors or penalty kicks."
+},
+{
+"id": "micro-fdeefb17",
+"s": "micro",
+"t": "1a Learn",
+"u": null,
+"q": "Rock-paper-scissors: what is the Nash equilibrium?\n\n(Digression 9.2 · Existence of a Nash Equilibrium)",
+"a": "Both players play R, P and S each with probability 1/3. This makes the opponent indifferent, so nobody can gain by deviating."
+},
+{
+"id": "micro-5878e605",
+"s": "micro",
+"t": "1a Learn",
+"u": null,
+"q": "What does Nash's existence theorem say?\n\n(Digression 9.2 · Existence of a Nash Equilibrium)",
+"a": "Every game with a finite number of players and finite pure strategies has at least one Nash equilibrium in mixed strategies."
+},
+{
+"id": "micro-9c897416",
+"s": "micro",
+"t": "1a Learn",
+"u": null,
+"q": "What is a network externality, and what does it imply for social media?",
+"a": "A platform is more valuable the more people use it. So user numbers beat quality: there are multiple equilibria, and once a platform dominates, better entrants struggle (like the QWERTY keyboard)."
+},
+{
+"id": "micro-25b56318",
+"s": "micro",
+"t": "1a Learn",
+"u": null,
+"q": "How are cooperation problems (prisoner's dilemma) linked to externalities?",
+"a": "A cooperation problem = mutual externalities: each player's rational choice harms the other without taking it into account (non-internalized interdependency). Example: climate change."
+},
+{
+"id": "micro-0047f29e",
+"s": "micro",
+"t": "1a Learn",
+"u": null,
+"q": "What was MAD, and why did game theorists doubt it?\n\n(Digression 9.5 · The Cold War as a Game)",
+"a": "Mutually Assured Destruction: a threat to retaliate against a nuclear first strike. Doubt: after being hit, retaliation is pointless, so the threat is not credible, which gives each side an incentive to strike first."
+},
+{
+"id": "micro-4ea7d85e",
+"s": "micro",
+"t": "1a Learn",
+"u": null,
+"q": "How did the US and USSR try to make MAD credible?\n\n(Digression 9.5 · The Cold War as a Game)",
+"a": "Second-strike capability; appearing irrational (CIA: Nixon \"insane\"; KGB: Brezhnev \"senile\"); many dispersed missiles; doomsday machines (Soviet \"Perimeter / Dead Hand\")."
+},
+{
+"id": "micro-b4c9e50b",
+"s": "micro",
+"t": "1a Learn",
+"u": null,
+"q": "Was the Cold War a prisoner's dilemma?\n\n(Digression 9.5 · The Cold War as a Game)",
+"a": "Doubtful. That would require both sides to prefer destroying the world to their own unique destruction."
+},
+{
+"id": "micro-534743e9",
+"s": "micro",
+"t": "1a Learn",
+"u": null,
+"q": "What did Zermelo prove about chess?\n\n(Digression 9.6 · Chess and the Existence of Backward-Induction)",
+"a": "Chess is a finite extensive-form game, so it has an optimal (deterministic) way to play: either white wins, black wins, or both can force a draw. Nobody knows which, because chess is too complex to solve."
+},
+{
+"id": "micro-f927483c",
+"s": "micro",
+"t": "1a Learn",
+"u": null,
+"q": "What is the general lesson of Zermelo's theorem for sequential games?",
+"a": "With finitely many strategies, a pure-strategy (backward-induction) equilibrium exists, and it is not based on empty (non-credible) threats."
+},
+{
+"id": "micro-e2a516b7",
+"s": "micro",
+"t": "1a Learn",
+"u": null,
+"q": "What are \"games as structural metaphors\"?\n\n(Digression 9.7 · Games as Structural Metaphors: Further Examples)",
+"a": "The same game structure fits very different situations. Chain-store / market-entry logic (credibility of threats): military conflicts, bank bailouts, legalizing illegal immigrants, \"touchiness pays off\" in relationships."
+},
+{
+"id": "micro-8d02e31d",
+"s": "micro",
+"t": "1a Learn",
+"u": null,
+"q": "Why are bank bailouts a credibility problem?\n\n(Digression 9.7 · Games as Structural Metaphors: Further Examples)",
+"a": "The state can't credibly refuse to rescue a big bank, so banks know they are partly insured and take more risk."
+},
+{
+"id": "micro-0d13b295",
+"s": "micro",
+"t": "1a Learn",
+"u": null,
+"q": "Do economics students behave more selfishly? What evidence (Frank et al. 1993)?",
+"a": "Yes, on average. Public-good game: they contributed 20% vs 49%. Ultimatum game: more minimal offers. Economics professors donate nothing twice as often. Less honest than astronomy students."
+},
+{
+"id": "micro-b72a350b",
+"s": "micro",
+"t": "1a Learn",
+"u": null,
+"q": "Is the greater selfishness of economics students learned?\n\n(Digression 10.1 · Does Studying Economics Make People More Selfish?)",
+"a": "Unclear: it could be learned or due to self-selection (more selfish people choose economics)."
+},
+{
+"id": "micro-254f2090",
+"s": "micro",
+"t": "1a Learn",
+"u": null,
+"q": "What is framing (Digression 10.2)? Give the two examples.\n\n(Digression 10.2 · Framing and Narratives)",
+"a": "How a situation is described sets the reference point.\nA discount feels like a gain, a surcharge like a loss.\nWorkers accept a nominal raise below inflation (feels like a gain) more than a nominal cut with the same real effect (feels like a loss)."
+},
+{
+"id": "micro-d26977b0",
+"s": "micro",
+"t": "1a Learn",
+"u": null,
+"q": "What is the PERMA model?\n\n(Digression 11.1 · Positive Psychology)",
+"a": "Positive psychology's five factors of a good life: Positive emotions, Engagement, Relationships, Meaning, Achievement."
+},
+{
+"id": "micro-71a3b0dc",
+"s": "micro",
+"t": "1a Learn",
+"u": null,
+"q": "What is confabulation?\n\n(Digression 11.2 · Confabulation and the Iowa gambling task)",
+"a": "Inventing a plausible-sounding explanation for your behaviour after the fact, without knowing the real reason."
+},
+{
+"id": "micro-54eabd20",
+"s": "micro",
+"t": "1a Learn",
+"u": null,
+"q": "Iowa gambling task: in what order did emotion, behaviour and understanding appear?",
+"a": "1. Emotional stress signals before bad decks (about 10 rounds)\n2. Behaviour shifts to good decks (about 30 rounds)\n3. Conscious understanding (50–80 rounds)\nBefore that, people confabulated. Lesson: emotions learn faster than the conscious mind."
+},
+{
+"id": "micro-7603aea4",
+"s": "micro",
+"t": "1a Learn",
+"u": null,
+"q": "What did Hall et al. (2013) find about confabulation and political opinions?",
+"a": "Answers were secretly swapped; 69% didn't notice and argued for the opposite view, which they kept later. Opinions can be easily manipulated."
+},
+{
+"id": "micro-7893e57c",
+"s": "micro",
+"t": "1a Learn",
+"u": null,
+"q": "What is the link between self-narratives, advertising and health?",
+"a": "Ads sell identity stories (e.g. energy drinks and masculinity, beauty ideals). The pattern: (1) appearance matters, (2) you fall short, (3) buy the product. This creates \"normative discontent\" and can harm health (e.g. TV in Fiji)."
+},
+{
+"id": "micro-20615343",
+"s": "micro",
+"t": "1a Learn",
+"u": null,
+"q": "What is Sen's capabilities approach?\n\n(Digression 11.5 · The Capabilities Approach)",
+"a": "Goods like income matter only for what they let you do and be (functionings: being healthy, nourished, mobile, self-respect, participating, happy). The capability set = the functionings you can choose from; freedom of choice matters in itself."
+},
+{
+"id": "micro-4b148fb7",
+"s": "micro",
+"t": "1a Learn",
+"u": null,
+"q": "Where is the capabilities approach used, and why is it \"perfectionist\"?",
+"a": "It is the basis of the UN Human Development Index. It is perfectionist because it relies on an objective list of what makes a good life (like Rawls' primary goods)."
+},
+{
+"id": "micro-f15c6d0b",
+"s": "micro",
+"t": "1a Learn",
+"u": null,
+"q": "Maximizer vs. satisficer?\n\n(Digression 12.1 · Opportunity Costs and Maximization)",
+"a": "Maximizer: always picks the best option.\nSatisficer (Simon 1957): picks the first option that is \"good enough\" (meets an aspiration level)."
+},
+{
+"id": "micro-4bfd7bea",
+"s": "micro",
+"t": "1a Learn",
+"u": null,
+"q": "Who decides better and who is happier: maximizers or satisficers?",
+"a": "Maximizers make better decisions but are less happy (more regret). There is also a genetic component (twin studies)."
+},
+{
+"id": "micro-3404de93",
+"s": "micro",
+"t": "1a Learn",
+"u": null,
+"q": "Why is defending satisficing as \"optimization including information costs\" problematic?",
+"a": "It risks a tautology: any behaviour could be explained with invented, non-falsifiable costs."
+},
+{
+"id": "micro-f06d12d3",
+"s": "micro",
+"t": "1a Learn",
+"u": null,
+"q": "What is the \"firm as a black box\" view, and what is its problem?",
+"a": "The firm is treated as a production function that works perfectly efficiently. Problem: it can't explain why firms exist instead of markets."
+},
+{
+"id": "micro-f8371904",
+"s": "micro",
+"t": "1a Learn",
+"u": null,
+"q": "When does a firm actually reach its production function, and which theories study this?",
+"a": "Only if all internal interdependencies are internalized (no firm-internal externalities). Studied by principal-agent theory, contract theory and the theory of the firm."
+},
+{
+"id": "micro-74c5abfb",
+"s": "micro",
+"t": "2a Learn",
+"u": null,
+"q": "Why might firms not maximize profits (Digression 13.1)?\n\n(Digression 13.1 · The Limits of Profit Maximization: Information, Con)",
+"a": "1. Imperfect information about costs and revenues (the fix is better accounting).\n2. Principal-agent problems: managers maximize their own income if contracts are badly designed (e.g. short-term bonuses)."
+},
+{
+"id": "micro-44fcf7d7",
+"s": "micro",
+"t": "2a Learn",
+"u": null,
+"q": "What does the sunk-cost principle predict in the ultimatum game?",
+"a": "Player 2 should accept any positive offer (the offer is in the past), so a selfish player 1 offers the minimum, and player 2 gets almost nothing."
+},
+{
+"id": "micro-d56c8c6c",
+"s": "micro",
+"t": "2a Learn",
+"u": null,
+"q": "What happened in lab ultimatum games, and why can that be \"rational\" after all?",
+"a": "Player 2 often rejected small offers, violating the sunk-cost principle. Evolutionary view: anger makes the threat to reject credible, so player 1 makes better offers."
+},
+{
+"id": "micro-c6f6b7cb",
+"s": "micro",
+"t": "2a Learn",
+"u": null,
+"q": "What is the Friedman doctrine?\n\n(Digression 13.3 · The Ethics of Profit Maximization)",
+"a": "\"There is one and only one social responsibility of business: to increase its profits so long as it stays within the rules of the game.\" (Milton Friedman, 1970)"
+},
+{
+"id": "micro-5b50792c",
+"s": "micro",
+"t": "2a Learn",
+"u": null,
+"q": "What is CSR, and how is it related to profit maximization?\n\n(Digression 13.3 · The Ethics of Profit Maximization)",
+"a": "Corporate social responsibility: firms integrate social and environmental concerns voluntarily (EU: \"responsibility of enterprises for their impacts on society\"). Seen as an alternative to pure profit maximization."
+},
+{
+"id": "micro-403a508f",
+"s": "micro",
+"t": "2a Learn",
+"u": null,
+"q": "Why does perfect competition support the Friedman doctrine?\n\n(Digression 13.3 · The Ethics of Profit Maximization)",
+"a": "Competition drives profits to zero, so firms that don't maximize profits go out of business. Normative concerns should be handled by the rules of the game (institutions)."
+},
+{
+"id": "micro-31f28204",
+"s": "micro",
+"t": "2a Learn",
+"u": null,
+"q": "How do firms measure willingness to pay?\n\n(Digression 14.1 · Measuring Willingness to Pay)",
+"a": "Revealed preference (observed data: market, browsing, experiments) vs. stated preference (surveys, e.g. conjoint analysis). Only 8–15% of firms price based on such data."
+},
+{
+"id": "micro-81d6fefa",
+"s": "micro",
+"t": "2a Learn",
+"u": null,
+"q": "What determines the price elasticity of demand?\n\n(Digression 14.2 · What Factors Determine Price Elasticities?)",
+"a": "Purchasing power and the willingness and possibility to substitute. Advertising aims to make demand less elastic."
+},
+{
+"id": "micro-a354b774",
+"s": "micro",
+"t": "2a Learn",
+"u": null,
+"q": "Could Facebook switch to user fees?\n\n(Digression 14.3 · User Fees: An Alternative Business Model for Face)",
+"a": "It would need about $84 per user (2017); fewer than 10% would pay. Users would leave, network externalities would collapse, and fees would have to rise further."
+},
+{
+"id": "micro-ad653765",
+"s": "micro",
+"t": "2a Learn",
+"u": null,
+"q": "How does the digital age affect price discrimination?\n\n(Digression 14.4 · Price Discrimination in the Digital Age)",
+"a": "Browsing data makes first-degree (personalized) pricing more feasible: e.g. Orbitz charged Mac users more, Staples priced by location."
+},
+{
+"id": "micro-ee3fbda0",
+"s": "micro",
+"t": "2a Learn",
+"u": null,
+"q": "How can pricing exploit bounded rationality?\n\n(Digression 14.5 · Pricing and Bounded Rationality)",
+"a": "Gyms: customers overestimate visits, so a low per-visit fee plus a high up-front fee.\nAnchoring: an expensive option makes the middle one look good (bread maker, beer experiment)."
+},
+{
+"id": "micro-fe13d127",
+"s": "micro",
+"t": "2a Learn",
+"u": null,
+"q": "What is a commitment device? Give examples.\n\n(Digression 15.1 · The Stackelberg Model and the Value of Commitment)",
+"a": "A way to lock yourself into a course of action you might not otherwise choose. E.g. Ulysses tied to the mast, independent central banks (time inconsistency), public announcements. In Stackelberg, the leader gains by committing first."
+},
+{
+"id": "micro-dfd7c15f",
+"s": "micro",
+"t": "2a Learn",
+"u": null,
+"q": "Is the oligopolists' prisoner's dilemma bad?\n\n(Digression 15.2 · The Prisoner’s Dilemma and Frames of Reference)",
+"a": "Depends on the frame of reference: bad for the firms (they can't collude), good for society (closer to efficiency than monopoly)."
+},
+{
+"id": "micro-1f20df2f",
+"s": "micro",
+"t": "2a Learn",
+"u": null,
+"q": "What are the \"three Cs of economics\"?\n\n(Digression 15.3 · The Three Cs of Economics)",
+"a": "Coordination, cooperation and commitment problems. Commitment is key to solving the other two."
+},
+{
+"id": "micro-11c2d7bf",
+"s": "micro",
+"t": "1b True or False",
+"u": null,
+"q": "True or false?\nEconomics and Buddhism both start from the problem of scarcity. Economics tries to expand the means, whereas Buddhism tries to adjust one's wants to the available means.",
+"a": "TRUE\nBoth respond to scarcity: \"Western\" economics looks outward (more means), Buddhism looks inward (fewer wants)."
+},
+{
+"id": "micro-a75702e9",
+"s": "micro",
+"t": "1b True or False",
+"u": null,
+"q": "True or false?\nIn Buddhist thought, freedom means political freedom, i.e. the absence of external compulsion.",
+"a": "FALSE\nThat is the \"Western\" (liberal) idea of freedom. In Buddhism, freedom is inner autonomy from the \"dictatorship\" of one's desires."
+},
+{
+"id": "micro-a1aff615",
+"s": "micro",
+"t": "1b True or False",
+"u": null,
+"q": "True or false?\nIn Buddhism, the cause of dukkha (suffering) is a misalignment between desires and needs, which can be interpreted as a form of scarcity.",
+"a": "TRUE\nDukkha comes from attachment to desires; it ceases when this attachment ceases (the Eightfold Path)."
+},
+{
+"id": "micro-dae3a1a1",
+"s": "micro",
+"t": "1b True or False",
+"u": null,
+"q": "True or false?\nEffective altruism applies the concept of opportunity costs to charitable giving: one should use donations where they do the most additional good.",
+"a": "TRUE\nExample: a high-paying bank job plus large donations can do more good than a lower-paid charity job someone else could fill."
+},
+{
+"id": "micro-e4c40368",
+"s": "micro",
+"t": "1b True or False",
+"u": null,
+"q": "True or false?\nBecause of media attention, donations tend to flow efficiently to the causes where they save the most lives.",
+"a": "FALSE\nThe opposite: \"superstar effects\" of media coverage (e.g. earthquake relief) crowd out equally urgent but less visible causes (e.g. malaria)."
+},
+{
+"id": "micro-3dc097d1",
+"s": "micro",
+"t": "1b True or False",
+"u": null,
+"q": "True or false?\nThe homo oeconomicus is characterized by selfish behavior.",
+"a": "FALSE\nHomo oeconomicus only has consistent (complete, transitive) preferences and maximizes them. Selfishness is an extra assumption, not part of rationality.\nPast exam 2023"
+},
+{
+"id": "micro-959403d0",
+"s": "micro",
+"t": "1b True or False",
+"u": null,
+"q": "True or false?\nSabine prefers apples to bananas, apples to clementines, and bananas to clementines. Thus, Sabine's preferences over apples, bananas and clementines are transitive.",
+"a": "TRUE\nA ≻ B, B ≻ C and A ≻ C: consistent with transitivity.\nPast exam 2023"
+},
+{
+"id": "micro-10a04188",
+"s": "micro",
+"t": "1b True or False",
+"u": null,
+"q": "True or false?\nAccording to the concept of revealed preference, economists must know the psychological motives of people in order to explain their choices.",
+"a": "FALSE\nRevealed preference needs no psychology: people behave \"as if\" they maximize a preference ordering, which is inferred from their choices."
+},
+{
+"id": "micro-1fba377f",
+"s": "micro",
+"t": "1b True or False",
+"u": null,
+"q": "True or false?\nA preference ordering requires preferences to be complete and transitive.",
+"a": "TRUE\nCompleteness + transitivity = ordering. Rationality adds maximization (choosing the best available alternative)."
+},
+{
+"id": "micro-87380f52",
+"s": "micro",
+"t": "1b True or False",
+"u": null,
+"q": "True or false?\nSome spiritual traditions claim that some truths can and must be assessed by means other than scientific reasoning, and that reason is not a means of perceiving the truth but an obstacle on the way.",
+"a": "TRUE\nE.g. Zen Buddhism: kōans provoke a crisis of rational thinking that transcends itself in satori.\nPast exam 2023"
+},
+{
+"id": "micro-e9971a1d",
+"s": "micro",
+"t": "1b True or False",
+"u": null,
+"q": "True or false?\nKōans are logical proofs used in Zen Buddhism to show that every truth can ultimately be derived by reason.",
+"a": "FALSE\nKōans are unanswerable questions meant to make reason break down, showing its limits."
+},
+{
+"id": "micro-b7bdd698",
+"s": "micro",
+"t": "1b True or False",
+"u": null,
+"q": "True or false?\nThe standard model for analyzing distributional effects of globalization is the Heckscher-Ohlin model, which assumes that two countries produce two goods using two factors. The model abstracts from factor mobility between countries, i.e., foreign direct investment and migration.",
+"a": "TRUE\n2×2×2 model, competitive markets, no factor mobility.\nPast exam 2024"
+},
+{
+"id": "micro-cee34913",
+"s": "micro",
+"t": "1b True or False",
+"u": null,
+"q": "True or false?\nAccording to the Heckscher-Ohlin model, owners of a country's scarce factors gain from trade, while owners of its abundant factors lose.",
+"a": "FALSE\nReversed: countries export goods intensive in their abundant factor, so owners of abundant factors gain and owners of scarce factors lose (e.g. low-skilled workers in Western Europe/US)."
+},
+{
+"id": "micro-5ac2f1c8",
+"s": "micro",
+"t": "1b True or False",
+"u": null,
+"q": "True or false?\nAccording to the Heckscher-Ohlin logic, the losses of low-skilled workers in rich countries are caused by trade itself and cannot be avoided by policy.",
+"a": "FALSE\nThe losses come from the institutions (markets). Gains could be redistributed so everyone is better off, but this is rarely done."
+},
+{
+"id": "micro-eca55a31",
+"s": "micro",
+"t": "1b True or False",
+"u": null,
+"q": "True or false?\nThe traditional mathematical theories of comparative advantage are static in nature, which means that they take resource endowments, qualifications, and technologies as given.",
+"a": "TRUE\nIn the long run comparative advantage is dynamic (e.g. China moving from furniture to high-tech).\nPast exam 2024"
+},
+{
+"id": "micro-6ab0092f",
+"s": "micro",
+"t": "1b True or False",
+"u": null,
+"q": "True or false?\nSpecializing according to one's current comparative advantage always maximizes a country's long-run growth.",
+"a": "FALSE\nWith path dependence, short-run comparative advantage can lock a country into an unproductive technology."
+},
+{
+"id": "micro-140b654e",
+"s": "micro",
+"t": "1b True or False",
+"u": null,
+"q": "True or false?\nIt was a widely shared conjecture among early theorists of capitalism, like Adam Smith, that one merit of an economic system based on specialization and trade was its ability to tame the passions of men.",
+"a": "TRUE\nMontesquieu, Steuart, Smith (Hirschman): money-making as an \"innocent\" outlet that diverts men from violent struggles for power.\nPast exam 2024"
+},
+{
+"id": "micro-a4d8f4a0",
+"s": "micro",
+"t": "1b True or False",
+"u": null,
+"q": "True or false?\nAccording to D. McCloskey, markets and capitalism lead to the development of a set of distinctively bourgeois virtues.",
+"a": "TRUE\nMarkets as moral education; Friedman also argued competitive capitalism reduced discrimination.\nPast exam 2023"
+},
+{
+"id": "micro-0894b4bc",
+"s": "micro",
+"t": "1b True or False",
+"u": null,
+"q": "True or false?\nKeynes argued that it is better for a man to tyrannize his fellow citizens than his bank balance.",
+"a": "FALSE\nReversed: better that a man tyrannizes his bank balance than his fellow citizens."
+},
+{
+"id": "micro-9c26fe79",
+"s": "micro",
+"t": "1b True or False",
+"u": null,
+"q": "True or false?\nOntology is the study of knowledge and justified belief. Questions that it addresses may include the following: What is the nature of existence?",
+"a": "FALSE\nSwapped: ontology = the study of \"what there is\" (nature of being, existence). Epistemology = the study of knowledge and justified belief.\nPast exam 2024"
+},
+{
+"id": "micro-d6108d47",
+"s": "micro",
+"t": "1b True or False",
+"u": null,
+"q": "True or false?\nEpistemology deals with questions such as: What counts as knowledge, and how can we separate true from false ideas?",
+"a": "TRUE\nEpistemology = theory of knowledge and justified belief."
+},
+{
+"id": "micro-1a83b3be",
+"s": "micro",
+"t": "1b True or False",
+"u": null,
+"q": "True or false?\nHistorically, property rights have always been enforced by a central state holding the monopoly on the legitimate use of force.",
+"a": "FALSE\nThe state monopoly (Weber) is modern. E.g. the Lex Mercatoria (11th–12th c.) was privately produced, adjudicated and enforced."
+},
+{
+"id": "micro-ab583117",
+"s": "micro",
+"t": "1b True or False",
+"u": null,
+"q": "True or false?\nOne should distinguish between the mutual recognition of property rights and their enforcement.",
+"a": "TRUE\nRecognition ≠ enforcement; enforcement can be central (state) or private (Lex Mercatoria)."
+},
+{
+"id": "micro-dc181c6d",
+"s": "micro",
+"t": "1b True or False",
+"u": null,
+"q": "True or false?\nSelf-ownership is a prerequisite for selling one's labor services, but it also limits contractual freedom: one cannot sell oneself into slavery.",
+"a": "TRUE\nSelf-ownership excludes serfdom and slavery, is a prerequisite for owning things and for labour contracts, and limits contracts."
+},
+{
+"id": "micro-6398316b",
+"s": "micro",
+"t": "1b True or False",
+"u": null,
+"q": "True or false?\nMoney has intrinsic value, which is why it is a stable store of value even in times of crisis.",
+"a": "FALSE\nMoney is a social convention (Searle) relying on trust; it is fragile: when people lose faith, its value can drop to almost zero (hyperinflation)."
+},
+{
+"id": "micro-64c03ebe",
+"s": "micro",
+"t": "1b True or False",
+"u": null,
+"q": "True or false?\nMoney solves the problem of the \"double coincidence of wants\" that arises in barter economies.",
+"a": "TRUE\nMoney's three functions: medium of exchange, unit of account, store of value."
+},
+{
+"id": "micro-78b06fb7",
+"s": "micro",
+"t": "1b True or False",
+"u": null,
+"q": "True or false?\nSocial capital refers to the honor, prestige and recognition a person enjoys.",
+"a": "FALSE\nThat is symbolic capital. Social capital = a person's network of relationships. (Four types: physical, human, social, symbolic.)"
+},
+{
+"id": "micro-d0405f2d",
+"s": "micro",
+"t": "1b True or False",
+"u": null,
+"q": "True or false?\nIn an abstract sense, capital can be understood as the resources that make a person capable of achieving his or her goals.",
+"a": "TRUE\nBourdieu's broad notion; physical, human, social and symbolic capital."
+},
+{
+"id": "micro-63630efb",
+"s": "micro",
+"t": "1b True or False",
+"u": null,
+"q": "True or false?\nClass actions are a legal instrument that helps to internalize externalities by solving a collective-action problem: individual damages are too small to sue, though aggregate damages are large.",
+"a": "TRUE\nWithout them firms take excessive risks. Switzerland rejected class actions (2006)."
+},
+{
+"id": "micro-f929d2c1",
+"s": "micro",
+"t": "1b True or False",
+"u": null,
+"q": "True or false?\nSwitzerland introduced class actions in 2006 to internalize externalities.",
+"a": "FALSE\nSwitzerland rejected class actions as \"alien to European legal thought\"."
+},
+{
+"id": "micro-f5458bcb",
+"s": "micro",
+"t": "1b True or False",
+"u": null,
+"q": "True or false?\nFollowing Coase, externalities are reciprocal: from an efficiency perspective, a \"pollutee-pays\" assignment of property rights can be as efficient as the polluter-pays principle.",
+"a": "TRUE\nBetter criterion: the cheapest-cost-avoider principle (assign rights to minimize transaction costs)."
+},
+{
+"id": "micro-bc01e6f8",
+"s": "micro",
+"t": "1b True or False",
+"u": null,
+"q": "True or false?\nFrom the perspective of deep ecology, the polluter-pays principle is inefficient and should be replaced by the cheapest-cost-avoider principle.",
+"a": "FALSE\nDeep ecology supports polluter-pays: the ecosystem itself is harmed, so polluter-pays respects nature (principle of minimal harm, ahimsa). The Coasean view is anthropocentric."
+},
+{
+"id": "micro-af46ec75",
+"s": "micro",
+"t": "1b True or False",
+"u": null,
+"q": "True or false?\nWild pollinators such as wild bees, birds and bats are traded on markets, which is why their populations are efficiently maintained.",
+"a": "FALSE\nA market exists only for honeybee pollination (e.g. almonds; prices nearly tripled 1995–2006). For wild pollinators no markets can be created, so there are externalities and decline."
+},
+{
+"id": "micro-f4ee0344",
+"s": "micro",
+"t": "1b True or False",
+"u": null,
+"q": "True or false?\nThe non-identity problem states that, because today's decisions affect who will be born, no specific future person can be made worse off by these decisions.",
+"a": "TRUE\nParfit. Pragmatic answer: treat identity as morally irrelevant, which deviates from standard welfarism."
+},
+{
+"id": "micro-bb90d57f",
+"s": "micro",
+"t": "1b True or False",
+"u": null,
+"q": "True or false?\nRoad pricing and congestion charges are unproblematic from a democratic perspective because they only affect efficiency.",
+"a": "FALSE\nPublic space is where democracy becomes possible; pricing access can exclude groups (Lefebvre; Landsgemeinde, Speakers' Corner)."
+},
+{
+"id": "micro-951ffda1",
+"s": "micro",
+"t": "1b True or False",
+"u": null,
+"q": "True or false?\nThe collapse of the Atlantic cod stocks is an example of the overexploitation of a common good.",
+"a": "TRUE\nThought inexhaustible; modern fishing technology led to collapse in the 1990s (1992: 1% of biomass)."
+},
+{
+"id": "micro-567e2492",
+"s": "micro",
+"t": "1b True or False",
+"u": null,
+"q": "True or false?\nPreferences are used in normative economics to measure individual well-being.",
+"a": "TRUE\nPareto replaced measurable utility with an ordinal ordering but kept \"higher-ranked = better for the person\", the basis of Pareto efficiency.\nPast exam 2023"
+},
+{
+"id": "micro-240f66fe",
+"s": "micro",
+"t": "1b True or False",
+"u": null,
+"q": "True or false?\nPareto's contribution was to make utility cardinally measurable and comparable between individuals.",
+"a": "FALSE\nThe opposite: early utilitarians (Bentham, Mill) used measurable hedonic utility; Pareto replaced it with an ordinal preference ordering."
+},
+{
+"id": "micro-4c861691",
+"s": "micro",
+"t": "1b True or False",
+"u": null,
+"q": "True or false?\nIf demand is homogeneous of degree zero in prices and income, a proportional increase of all prices and income leaves demand unchanged, i.e. there is no money illusion.",
+"a": "TRUE\nNeoclassical conclusion: monetary policy has no real effects. Keynesians need sticky nominal prices/incomes or deviations from utility maximization."
+},
+{
+"id": "micro-d49f958f",
+"s": "micro",
+"t": "1b True or False",
+"u": null,
+"q": "True or false?\nAccording to the frequentist interpretation, probabilities are subjective degrees of belief.",
+"a": "FALSE\nThat is the epistemic view. Frequentist = relative frequencies of repeated observations. Third view: objective/ontological probabilities."
+},
+{
+"id": "micro-382593fb",
+"s": "micro",
+"t": "1b True or False",
+"u": null,
+"q": "True or false?\nThe argument from transformative experiences states that decisions about experiences one has never had (e.g. having a child) cannot be evaluated by assigning utilities in advance.",
+"a": "TRUE\nTogether with the epistemic critique (we cannot know all consequences), this challenges consequentialist rational choice."
+},
+{
+"id": "micro-26f00b58",
+"s": "micro",
+"t": "1b True or False",
+"u": null,
+"q": "True or false?\nBernoulli's logarithmic utility function definitively solves the St. Petersburg paradox.",
+"a": "FALSE\nMenger showed that for any unbounded utility function, payoffs can be rescaled to make expected utility infinite again. Only a bounded utility function solves it."
+},
+{
+"id": "micro-50ba7e05",
+"s": "micro",
+"t": "1b True or False",
+"u": null,
+"q": "True or false?\nThe assumption of common knowledge is a sufficient but not necessary condition for the existence of a Nash equilibrium.",
+"a": "FALSE\nCommon knowledge is part of the reasoning that players need to coordinate on equilibrium play; it does not guarantee that an equilibrium exists (and existence follows from Nash's theorem).\nPast exam 2023"
+},
+{
+"id": "micro-fdced744",
+"s": "micro",
+"t": "1b True or False",
+"u": null,
+"q": "True or false?\nIn the blue-eyes island story, the outsider's announcement matters because it turns information everyone already had into common knowledge.",
+"a": "TRUE\nEveryone knew there were blue-eyed people, but not that everyone knew that everyone knew… All 100 leave in night 100."
+},
+{
+"id": "micro-7e6283a6",
+"s": "micro",
+"t": "1b True or False",
+"u": null,
+"q": "True or false?\nThe \"rock-paper-scissors\" (RPS) game has no equilibrium in pure strategies. However, it has a Nash equilibrium in mixed strategies, where each player chooses each of the available pure strategies with the same probability.",
+"a": "TRUE\nEach plays R, P, S with probability 1/3, which makes the opponent indifferent.\nPast exam 2024"
+},
+{
+"id": "micro-1064f0c4",
+"s": "micro",
+"t": "1b True or False",
+"u": null,
+"q": "True or false?\nEvery game with a finite number of players and a finite number of pure strategies has at least one Nash equilibrium (possibly in mixed strategies).",
+"a": "TRUE\nNash's existence theorem.\nPast exam 2023"
+},
+{
+"id": "micro-179eb716",
+"s": "micro",
+"t": "1b True or False",
+"u": null,
+"q": "True or false?\nEvery game with a finite number of players and strategies has at least one Nash equilibrium in pure strategies.",
+"a": "FALSE\nOnly in mixed strategies is existence guaranteed (counterexamples: RPS, penalty kicks)."
+},
+{
+"id": "micro-dd379ee0",
+"s": "micro",
+"t": "1b True or False",
+"u": null,
+"q": "True or false?\nIn markets with strong network externalities, the platform with the best quality is the best predictor of which platform will dominate the market.",
+"a": "FALSE\nUser numbers, not quality, predict success: multiple equilibria; once dominant, the incumbent is protected (like QWERTY)."
+},
+{
+"id": "micro-eb63458c",
+"s": "micro",
+"t": "1b True or False",
+"u": null,
+"q": "True or false?\nCooperation problems are metaphors for situations with mutual non-internalized interdependencies.",
+"a": "TRUE\nA prisoner's dilemma is a situation with mutual externalities (e.g. climate change).\nPast exam 2024"
+},
+{
+"id": "micro-9fc85358",
+"s": "micro",
+"t": "1b True or False",
+"u": null,
+"q": "True or false?\nCooperation problems are metaphors for situations where transaction costs are prohibitively high.",
+"a": "FALSE\nThey are metaphors for mutual externalities (non-internalized interdependencies), not for prohibitive transaction costs.\nPast exam 2023"
+},
+{
+"id": "micro-94e154c0",
+"s": "micro",
+"t": "1b True or False",
+"u": null,
+"q": "True or false?\nGame theorists at the RAND Corporation doubted the credibility of the doctrine of Mutually Assured Destruction (MAD), because after a first strike, retaliation no longer serves any purpose.",
+"a": "TRUE\nHence measures to make MAD credible: second-strike capability, appearing irrational, dispersed missiles, \"doomsday machines\" (Soviet Perimeter)."
+},
+{
+"id": "micro-fe39a5f0",
+"s": "micro",
+"t": "1b True or False",
+"u": null,
+"q": "True or false?\nIt is undisputed that the Cold War was a prisoner's dilemma.",
+"a": "FALSE\nDoubtful: it would require both sides to prefer the destruction of the world to their own unique destruction."
+},
+{
+"id": "micro-48488dbe",
+"s": "micro",
+"t": "1b True or False",
+"u": null,
+"q": "True or false?\nA game like chess can be interpreted as an extensive-form game between two players. Even so, the complexity of chess makes it impossible to solve it. However, it has been shown that there is an optimal way to play chess.",
+"a": "TRUE\nZermelo: a finite extensive-form game has an optimal deterministic strategy (and a backward-induction equilibrium without empty threats).\nPast exam 2024"
+},
+{
+"id": "micro-ed4d22c7",
+"s": "micro",
+"t": "1b True or False",
+"u": null,
+"q": "True or false?\nZermelo's theorem states that the winner of the board game chess is already determined with the drawing of the color, but it is impossible to determine which color is the winning color.",
+"a": "TRUE\nMarked TRUE in the official key: the outcome under optimal play is determined (white wins, black wins, or a forced draw), but nobody knows which.\nPast exam 2023"
+},
+{
+"id": "micro-d6e3d927",
+"s": "micro",
+"t": "1b True or False",
+"u": null,
+"q": "True or false?\nMilitary conflicts often resemble the market-entry problem: one side threatens to attack if provoked by the other. Yet, if an attack occurs, both sides end up worse off.",
+"a": "TRUE\nChain-store / market-entry logic: the credibility of threats. Other examples: bank bailouts, legalizing illegal immigrants, \"touchiness pays off\".\nPast exam 2024"
+},
+{
+"id": "micro-c7204b27",
+"s": "micro",
+"t": "1b True or False",
+"u": null,
+"q": "True or false?\nBank bailouts illustrate the logic of the chain-store game: because a no-bailout threat is not credible, banks have an incentive to take more risk.",
+"a": "TRUE\nThe state's challenge is to make a no-bailout strategy credible."
+},
+{
+"id": "micro-37852325",
+"s": "micro",
+"t": "1b True or False",
+"u": null,
+"q": "True or false?\nStudies show that economics students behave more selfishly on average, and that this is clearly caused by studying economics.",
+"a": "FALSE\nThey do behave more selfishly (public goods 20% vs 49%, more free riders), but it is unclear whether this is learned or due to self-selection."
+},
+{
+"id": "micro-1cf858f0",
+"s": "micro",
+"t": "1b True or False",
+"u": null,
+"q": "True or false?\nIn the public-good game, a selfish homo oeconomicus would invest nothing in the joint account if 6 participants share a tripled amount.",
+"a": "TRUE\nEach unit invested returns 3/6 = 0.5 < 1. Full cooperation would give everyone 3X."
+},
+{
+"id": "micro-86a1e130",
+"s": "micro",
+"t": "1b True or False",
+"u": null,
+"q": "True or false?\nWorkers more readily accept a nominal wage cut in times of low inflation than a nominal raise below inflation in times of high inflation, even if the real effect is the same.",
+"a": "FALSE\nReversed: a nominal raise (even if below inflation) feels like a gain, a nominal cut like a loss. Framing sets reference points."
+},
+{
+"id": "micro-9207fdc1",
+"s": "micro",
+"t": "1b True or False",
+"u": null,
+"q": "True or false?\nThe PERMA model of positive psychology lists positive emotions, engagement, relationships, meaning, and achievement as key dimensions of a good life.",
+"a": "TRUE\nInspired by virtue ethics: flourishing requires shaping habit formation."
+},
+{
+"id": "micro-62ffa64c",
+"s": "micro",
+"t": "1b True or False",
+"u": null,
+"q": "True or false?\nIn the Iowa gambling task, participants first understood the game consciously and only then developed emotional reactions to the bad decks.",
+"a": "FALSE\nReversed: emotional (skin-conductance) signals and behavioural preferences came before conscious understanding; asked to explain, people confabulated."
+},
+{
+"id": "micro-d8839557",
+"s": "micro",
+"t": "1b True or False",
+"u": null,
+"q": "True or false?\nIn the experiment by Hall et al. (2013), most participants noticed when their stated political opinions were secretly swapped.",
+"a": "FALSE\n69% did not notice and justified the opposite opinion, which even persisted later."
+},
+{
+"id": "micro-f4d4d3a9",
+"s": "micro",
+"t": "1b True or False",
+"u": null,
+"q": "True or false?\nSelf-narratives promoted by advertising can influence both behavior (\"preferences\") and subjective well-being and health.",
+"a": "TRUE\nE.g. energy drinks and masculinity; media beauty ideals and \"normative discontent\"; TV introduction in Fiji."
+},
+{
+"id": "micro-437d8dc6",
+"s": "micro",
+"t": "1b True or False",
+"u": null,
+"q": "True or false?\nAmartya Sen's capabilities approach is the basis of the Human Development Index and argues that income is valuable in itself.",
+"a": "FALSE\nHDI part is right, but for Sen income is valuable only for the functionings it enables (being healthy, mobile, etc.); the capability set and freedom of choice matter."
+},
+{
+"id": "micro-69ced6e2",
+"s": "micro",
+"t": "1b True or False",
+"u": null,
+"q": "True or false?\nThe capabilities approach is a perfectionist theory because it relies on an objective list of universal human needs.",
+"a": "TRUE\nLike Rawls' primary goods; it is grounded in virtue ethics."
+},
+{
+"id": "micro-c4ab70b1",
+"s": "micro",
+"t": "1b True or False",
+"u": null,
+"q": "True or false?\nAn individual is a maximizer if he or she consistently chooses the best option (according to their own subjective standard) among the available alternatives.",
+"a": "TRUE\nContrast: satisficing (Simon 1957), choosing the first option that meets an aspiration level.\nPast exam 2023"
+},
+{
+"id": "micro-9dd5c226",
+"s": "micro",
+"t": "1b True or False",
+"u": null,
+"q": "True or false?\nEmpirical studies show that maximizers make better decisions and are also happier with them than satisficers.",
+"a": "FALSE\nMaximizers make better decisions but are less happy with them (regret)."
+},
+{
+"id": "micro-ce930a69",
+"s": "micro",
+"t": "1b True or False",
+"u": null,
+"q": "True or false?\nDefending satisficing as optimization that includes the costs of information processing risks turning the concept of maximization into a tautology.",
+"a": "TRUE\nAny behaviour could be explained by arbitrary, non-falsifiable opportunity costs."
+},
+{
+"id": "micro-84eb5318",
+"s": "micro",
+"t": "1b True or False",
+"u": null,
+"q": "True or false?\nThe principal-agent theory examines whether firms can organize economic activities in a way that internal interdependencies can be fully internalized.",
+"a": "TRUE\nFirms reach their production function only if there are no firm-internal externalities (principal-agent theory, contract theory, theory of the firm).\nPast exam 2024"
+},
+{
+"id": "micro-e2084c95",
+"s": "micro",
+"t": "1b True or False",
+"u": null,
+"q": "True or false?\nTraditional economics treated the firm as a \"black box\" production function, which explains well why firms exist.",
+"a": "FALSE\nThe black-box view cannot explain why firms exist (replacing market transactions with centralized governance)."
+},
+{
+"id": "micro-1bdf9505",
+"s": "micro",
+"t": "2b True or False",
+"u": null,
+"q": "True or false?\nIt has been shown that firms do not maximize their profits. The main reason for these deviations from profit maximization is that firms' profits are typically subject to taxes.",
+"a": "FALSE\nDeviations come from imperfect information (fix accounting) and principal-agent problems (ill-designed contracts, e.g. short-term bonuses), not taxes.\nPast exam 2024"
+},
+{
+"id": "micro-6cf2f585",
+"s": "micro",
+"t": "2b True or False",
+"u": null,
+"q": "True or false?\nAn optimal contract between the owner and the manager of a firm is one that creates no externalities between them.",
+"a": "TRUE\nContract design should make the manager internalize the owner's interests."
+},
+{
+"id": "micro-4836c206",
+"s": "micro",
+"t": "2b True or False",
+"u": null,
+"q": "True or false?\nAccording to the sunk-cost principle, individual 2 (the decider) in the ultimatum game receives almost the entire amount of money to be distributed.",
+"a": "FALSE\nThe sunk-cost principle says player 2 should accept any positive offer, so a selfish player 1 offers the minimum: player 2 gets almost nothing.\nPast exam 2023"
+},
+{
+"id": "micro-dfc570f6",
+"s": "micro",
+"t": "2b True or False",
+"u": null,
+"q": "True or false?\nLaboratory tests of the ultimatum game showed that subjects in the role of player 2 consistently rejected positive offers. Thus, the experimental tests showed that subjects' behavior did not violate the sunk-cost principle.",
+"a": "FALSE\nPlayer 2 very often rejected small offers, which violates the sunk-cost principle. Evolutionary view: anger makes the threat to reject credible.\nPast exam 2024"
+},
+{
+"id": "micro-bdd941c5",
+"s": "micro",
+"t": "2b True or False",
+"u": null,
+"q": "True or false?\nFrom an evolutionary perspective, emotions like anger can be functional because they make a commitment to reject unfair offers credible.",
+"a": "TRUE\nReputation matters in repeated interactions, so an \"emotional\" player 2 gets better offers."
+},
+{
+"id": "micro-58ad4b9b",
+"s": "micro",
+"t": "2b True or False",
+"u": null,
+"q": "True or false?\nAccording to the Friedman Doctrine, in a free economy, there is only one social responsibility of business: to use its resources and engage in activities designed to increase its profits so long as it stays within the rules of the game.",
+"a": "TRUE\nMilton Friedman (1970). Normative concerns should be addressed by the rules of the game (institutions).\nPast exam 2023"
+},
+{
+"id": "micro-14ce5f6f",
+"s": "micro",
+"t": "2b True or False",
+"u": null,
+"q": "True or false?\nThe idea of corporate social responsibility (CSR) has been portrayed as an alternative to profit maximization that helps firms to better align their behavior with society's interests.",
+"a": "TRUE\nEU: CSR = the responsibility of enterprises for their impacts on society.\nPast exam 2024"
+},
+{
+"id": "micro-1a41b702",
+"s": "micro",
+"t": "2b True or False",
+"u": null,
+"q": "True or false?\nUnder perfect competition with free entry and exit, firms have a lot of room to pursue goals other than profit maximization.",
+"a": "FALSE\nProfits are driven to zero, so firms have little choice but to maximize them (support for the Friedman doctrine)."
+},
+{
+"id": "micro-e07e6c40",
+"s": "micro",
+"t": "2b True or False",
+"u": null,
+"q": "True or false?\nMost firms base their pricing strategies on empirical assessments of their customers' willingness to pay.",
+"a": "FALSE\nOnly 8–15% do; most use \"intuitive\" pricing. Methods: revealed vs stated preference (e.g. conjoint analysis)."
+},
+{
+"id": "micro-f93f9487",
+"s": "micro",
+"t": "2b True or False",
+"u": null,
+"q": "True or false?\nThe price elasticity of demand is determined by customers' purchasing power and their willingness and possibility to substitute the good.",
+"a": "TRUE\nImplication: advertising should aim at making demand less elastic (allowing higher markups)."
+},
+{
+"id": "micro-1ed92e83",
+"s": "micro",
+"t": "2b True or False",
+"u": null,
+"q": "True or false?\nFirst-degree price discrimination has become more feasible in the digital age because firms can use data on browsing behavior to personalize prices.",
+"a": "TRUE\nE.g. Orbitz (Mac vs PC users), Staples (location), Netflix study (Shiller 2014)."
+},
+{
+"id": "micro-fd31cc1b",
+"s": "micro",
+"t": "2b True or False",
+"u": null,
+"q": "True or false?\nA gym can exploit customers' overconfidence about their future visits by setting the per-visit price below marginal cost and raising the up-front fee.",
+"a": "TRUE\nCustomers overestimate visits, so the contract looks attractive but may give negative consumer surplus. (Also: anchoring with expensive options.)"
+},
+{
+"id": "micro-7f62c860",
+"s": "micro",
+"t": "2b True or False",
+"u": null,
+"q": "True or false?\nIn the Stackelberg model, the follower has an advantage over the leader.",
+"a": "FALSE\nThe leader (who commits first) has the advantage, which shows the value of a credible commitment device (e.g. Ulysses and the sirens, independent central banks)."
+},
+{
+"id": "micro-be140373",
+"s": "micro",
+"t": "2b True or False",
+"u": null,
+"q": "True or false?\nFrom the point of view of society, the prisoner's-dilemma structure between oligopolists is something that should be solved.",
+"a": "FALSE\nFrames of reference: it is a cooperation problem for the firms, but society benefits from it (outcome closer to Pareto-efficiency than monopoly)."
+},
+{
+"id": "micro-a42caa97",
+"s": "micro",
+"t": "2b True or False",
+"u": null,
+"q": "True or false?\nThe \"three Cs of economics\" are coordination, cooperation and commitment problems.",
+"a": "TRUE\nCommitment is at the heart of solving both cooperation and coordination problems."
+},
+{
+"id": "micro-42a65260",
+"s": "micro",
+"t": "Part 1 Methodology & Trade",
+"u": null,
+"q": "Scarcity\n\n(Part 1.1 Foundations)",
+"a": "Exists if wants exceed the available means to satisfy them. It is the reason economics exists."
+},
+{
+"id": "micro-a1325d3c",
+"s": "micro",
+"t": "Part 1 Methodology & Trade",
+"u": null,
+"q": "Economics (Kolmar definition)\n\n(Part 1.1 Foundations)",
+"a": "The study of how individuals and societies manage goods and resources, which can be objectively as well as subjectively scarce. So economics is a methodology, not a field of application."
+},
+{
+"id": "micro-260ae3e8",
+"s": "micro",
+"t": "Part 1 Methodology & Trade",
+"u": null,
+"q": "Opportunity cost\n\n(Part 1.1 Foundations)",
+"a": "The value of the next-best alternative forgone, not the money spent."
+},
+{
+"id": "micro-f26f25ae",
+"s": "micro",
+"t": "Part 1 Methodology & Trade",
+"u": null,
+"q": "Two ways of responding to scarcity\n\n(Part 1.1 Foundations)",
+"a": "For given ends, expand the means (economics). For given means, work on your ends (philosophy, e.g. Buddhism; Digression 1.1)."
+},
+{
+"id": "micro-19b33614",
+"s": "micro",
+"t": "Part 1 Methodology & Trade",
+"u": null,
+"q": "Positive vs. normative theories\n\n(Part 1.1 Foundations)",
+"a": "Positive: how people do deal with scarcity (\"what is\", descriptive).\nNormative: how they should (\"what ought to be\", prescriptive); relies on a value judgment."
+},
+{
+"id": "micro-a44824b5",
+"s": "micro",
+"t": "Part 1 Methodology & Trade",
+"u": null,
+"q": "Model\n\n(Part 1.1 Foundations)",
+"a": "A collection of assumptions and hypotheses linked by the rules of logic and mathematics."
+},
+{
+"id": "micro-1c178198",
+"s": "micro",
+"t": "Part 1 Methodology & Trade",
+"u": null,
+"q": "Three types of propositions\n\n(Part 1.1 Foundations)",
+"a": "Analytical (\"2+2=4\"): logical correctness, true/false.\nSynthetic (\"this bottle is blue\", \"all swans are white\"): empirical correctness, true/false.\nNormative (\"equality is just\"): no truth value, only justifiable or criticizable (standard e.g. Rawls' veil of ignorance).\nThe textbook only distinguishes positive vs. normative."
+},
+{
+"id": "micro-d4296d9e",
+"s": "micro",
+"t": "Part 1 Methodology & Trade",
+"u": null,
+"q": "Rawls' veil of ignorance\n\n(Part 1.1 Foundations)",
+"a": "Choose principles of justice as if you did not know your own position in society, so norms can't be biased in your favour. An evaluative standard for normative propositions."
+},
+{
+"id": "micro-41701b28",
+"s": "micro",
+"t": "Part 1 Methodology & Trade",
+"u": null,
+"q": "Critical rationalism (Popper) and a good theory\n\n(Part 1.1 Foundations)",
+"a": "Theories can never be verified, only falsified. A good theory is logically consistent, frugal (Ockham's razor), and has large empirical content: falsifiable but not (yet) falsified."
+},
+{
+"id": "micro-7f157854",
+"s": "micro",
+"t": "Part 1 Methodology & Trade",
+"u": null,
+"q": "Three levels of analysis\n\n(Part 1.1 Foundations)",
+"a": "Individual (behaviour under scarcity) and interaction (how people interact): microeconomics.\nAggregate (economy as a whole: growth, unemployment): macroeconomics."
+},
+{
+"id": "micro-ab5aec1a",
+"s": "micro",
+"t": "Part 1 Methodology & Trade",
+"u": null,
+"q": "Methodological individualism\n\n(Part 1.1 Foundations)",
+"a": "Social phenomena must be explained by individual behaviour: aggregate regularities trace back to the individual and interaction levels."
+},
+{
+"id": "micro-61670574",
+"s": "micro",
+"t": "Part 1 Methodology & Trade",
+"u": null,
+"q": "Production-possibility frontier (PPF)\n\n(Part 1.1 Foundations)",
+"a": "All feasible production combinations for given resources. Its slope = the opportunity cost of one good in units of the other."
+},
+{
+"id": "micro-2c0d8574",
+"s": "micro",
+"t": "Part 1 Methodology & Trade",
+"u": null,
+"q": "Absolute advantage\n\n(Part 1.2 Comparative Advantage)",
+"a": "Producing more of a good than the other when both concentrate exclusively on it."
+},
+{
+"id": "micro-0b3ea6a0",
+"s": "micro",
+"t": "Part 1 Methodology & Trade",
+"u": null,
+"q": "Comparative advantage\n\n(Part 1.2 Comparative Advantage)",
+"a": "Producing a good at lower opportunity costs (in units of the other good). It, not absolute advantage, decides who should specialize (Ricardo)."
+},
+{
+"id": "micro-5f3e2dde",
+"s": "micro",
+"t": "Part 1 Methodology & Trade",
+"u": null,
+"q": "Autarky\n\n(Part 1.2 Comparative Advantage)",
+"a": "No exchange: the benchmark against which gains from specialization and trade are measured."
+},
+{
+"id": "micro-3eff7eab",
+"s": "micro",
+"t": "Part 1 Methodology & Trade",
+"u": null,
+"q": "Three questions about trade, and the answers\n\n(Part 1.2 Comparative Advantage)",
+"a": "1. Does everyone gain? No, there can be losers (US income data).\n2. Are institutions needed? Yes: specialization creates hold-up vulnerability.\n3. Is the example robust? The mechanism is general, but comparative advantage is dynamic (List, Juhász)."
+},
+{
+"id": "micro-1844f38f",
+"s": "micro",
+"t": "Part 1 Methodology & Trade",
+"u": null,
+"q": "Simultaneous vs. sequential integration\n\n(Part 1.2 Comparative Advantage)",
+"a": "Simultaneous: A, B, C form a trade agreement together. Sequential: C joins an existing A–B agreement and can make existing members worse off (distributional effects)."
+},
+{
+"id": "micro-6662b241",
+"s": "micro",
+"t": "Part 1 Methodology & Trade",
+"u": null,
+"q": "Hold-up problem\n\n(Part 1.2 Comparative Advantage)",
+"a": "Specialization creates power asymmetries (dependence) that the more powerful partner can exploit. Whether trade pacifies or creates exploitability is an empirical question."
+},
+{
+"id": "micro-6e83e133",
+"s": "micro",
+"t": "Part 1 Methodology & Trade",
+"u": null,
+"q": "\"Economics is primarily the study of institutions\"\n\n(Part 1.2 Comparative Advantage)",
+"a": "Gains from trade don't materialize automatically; they depend on the rules under which exchange happens (Kolmar 2022, p. 44)."
+},
+{
+"id": "micro-0b8fc7e5",
+"s": "micro",
+"t": "Part 1 Methodology & Trade",
+"u": null,
+"q": "Dynamic comparative advantage and List's infant-industry argument",
+"a": "Comparative advantage can be changed by investment, learning and policy. Friedrich List (1841): protect young industries (tariffs, subsidies) until they are competitive, then remove protection. Short-term losses for long-term gains; debated (market vs. government failure)."
+},
+{
+"id": "micro-533c05e0",
+"s": "micro",
+"t": "Part 2.1 Markets & Welfare",
+"u": null,
+"q": "Market\n\n(Part 2.1 Markets)",
+"a": "The key institution fostering specialization and exchange: a framework for buyers and sellers to exchange goods, services and information. It rests on property rights and contract law and their enforcement (not necessarily codified or centralized)."
+},
+{
+"id": "micro-fad2eb75",
+"s": "micro",
+"t": "Part 2.1 Markets & Welfare",
+"u": null,
+"q": "Homogeneous goods\n\n(Part 2.1 Markets)",
+"a": "Buyers can't or won't distinguish between suppliers' goods, so they are perfectly interchangeable."
+},
+{
+"id": "micro-ab05c068",
+"s": "micro",
+"t": "Part 2.1 Markets & Welfare",
+"u": null,
+"q": "Taxonomy of market structures (sellers × buyers)\n\n(Part 2.1 Markets)",
+"a": "One seller: bilateral monopoly / restricted monopoly / monopoly (1, few, many buyers).\nFew sellers: restricted monopsony / bilateral oligopoly / oligopoly.\nMany sellers: monopsony / oligopsony / polypoly (perfect competition)."
+},
+{
+"id": "micro-b6a71f67",
+"s": "micro",
+"t": "Part 2.1 Markets & Welfare",
+"u": null,
+"q": "Perfect competition\n\n(Part 2.1 Markets)",
+"a": "Many buyers and sellers, so each sees its influence on the price as negligible: price takers (polypoly)."
+},
+{
+"id": "micro-6eed7edc",
+"s": "micro",
+"t": "Part 2.1 Markets & Welfare",
+"u": null,
+"q": "Determinants of individual demand\n\n(Part 2.1 Markets)",
+"a": "Prices of goods, income, tastes (preferences), expectations: xij(p1,…,pn, bj)."
+},
+{
+"id": "micro-e24df904",
+"s": "micro",
+"t": "Part 2.1 Markets & Welfare",
+"u": null,
+"q": "Six local properties of demand\n\n(Part 2.1 Markets)",
+"a": "Own price ↑: demand ↓ means ordinary, demand ↑ means Giffen.\nIncome ↑: demand ↑ means normal, demand ↓ means inferior.\nOther good's price ↑: demand ↑ means substitute, demand ↓ means complement.\nAll are local (they can change with prices/income)."
+},
+{
+"id": "micro-e5918f72",
+"s": "micro",
+"t": "Part 2.1 Markets & Welfare",
+"u": null,
+"q": "Giffen good: the mechanism\n\n(Part 2.1 Markets)",
+"a": "A staple with a large budget share: a price rise cuts real income, so the poor can't afford dearer substitutes and buy more of the staple. Evidence: rice in Hunan (Jensen and Miller 2008)."
+},
+{
+"id": "micro-9be101c9",
+"s": "micro",
+"t": "Part 2.1 Markets & Welfare",
+"u": null,
+"q": "Market equilibrium\n\n(Part 2.1 Markets)",
+"a": "A price p* at which market demand = market supply, x(p*) = y(p*). Market curves are horizontal sums of the individual curves."
+},
+{
+"id": "micro-2b17b9b3",
+"s": "micro",
+"t": "Part 2.1 Markets & Welfare",
+"u": null,
+"q": "Questions about equilibrium\n\n(Part 2.1 Markets)",
+"a": "Positive: existence, uniqueness, stability, comparative statics.\nNormative: efficiency, distributive justice, fairness."
+},
+{
+"id": "micro-d7b72059",
+"s": "micro",
+"t": "Part 2.1 Markets & Welfare",
+"u": null,
+"q": "Efficiency in production / in consumption\n\n(Part 2.1 Markets)",
+"a": "Production: impossible to reallocate resources to produce more of one good without less of another.\nConsumption: impossible to reallocate goods to make one person better off without making another worse off."
+},
+{
+"id": "micro-c710adb4",
+"s": "micro",
+"t": "Part 2.1 Markets & Welfare",
+"u": null,
+"q": "Pareto efficiency and Pareto improvement\n\n(Part 2.1 Markets)",
+"a": "Pareto-efficient: efficient in production and consumption, i.e. no Pareto improvement exists.\nPareto improvement: B makes no one worse off and at least one person strictly better off than A."
+},
+{
+"id": "micro-c93ac743",
+"s": "micro",
+"t": "Part 2.1 Markets & Welfare",
+"u": null,
+"q": "Existence theorem; 1st and 2nd welfare theorems\n\n(Part 2.1 Markets)",
+"a": "Existence: a general (partial) equilibrium exists under quite general assumptions.\n1st: every competitive equilibrium is Pareto-efficient.\n2nd: every Pareto-efficient allocation can be reached as a competitive equilibrium by reallocating endowments."
+},
+{
+"id": "micro-8a33e11b",
+"s": "micro",
+"t": "Part 2.1 Markets & Welfare",
+"u": null,
+"q": "Inverse demand and inverse supply\n\n(Part 2.1 Markets)",
+"a": "P(x) = marginal willingness to pay of the x-th buyer (falling).\nQ(y) = marginal willingness to sell (reservation price, opportunity cost) of the y-th unit (rising)."
+},
+{
+"id": "micro-e4d8bc71",
+"s": "micro",
+"t": "Part 2.1 Markets & Welfare",
+"u": null,
+"q": "Consumer surplus, producer surplus, welfare\n\n(Part 2.1 Markets)",
+"a": "CS = Σ (willingness to pay − price), the area below demand and above the price.\nPS = Σ (price − willingness to sell), the area above supply and below the price.\nW = CS + PS = total gains from trade, maximized at x*."
+},
+{
+"id": "micro-f1c17699",
+"s": "micro",
+"t": "Part 2.1 Markets & Welfare",
+"u": null,
+"q": "Two ways a market falls short of maximum welfare\n\n(Part 2.1 Markets)",
+"a": "Too little traded (x Too much traded (x > x*): units whose cost exceeds their value, i.e. externalities (climate)."
+},
+{
+"id": "micro-5e85cd16",
+"s": "micro",
+"t": "Part 2.1 Markets & Welfare",
+"u": null,
+"q": "Price ceiling vs. price floor\n\n(Part 2.1 Markets)",
+"a": "Ceiling (legal maximum, p̄ Floor (legal minimum, p > p*, e.g. minimum wage): excess supply.\nBoth reduce the quantity and cause a welfare loss."
+},
+{
+"id": "micro-45354854",
+"s": "micro",
+"t": "Part 2.1 Markets & Welfare",
+"u": null,
+"q": "Ceteris paribus; movement vs. shift\n\n(Part 2.1 Markets)",
+"a": "Ceteris paribus: analysing a relationship with all other variables held constant.\nA change in the good's own price means a movement along the curve; a change in a background variable (income…) shifts the curve."
+},
+{
+"id": "micro-1a724aa3",
+"s": "micro",
+"t": "Part 2.1 Markets & Welfare",
+"u": null,
+"q": "Price elasticity of demand\n\n(Part 2.1 Markets)",
+"a": "% change in demand caused by a 1% change in price: ε = (dx/dp)·(p/x).\nPolar cases: ε → −∞ = perfectly elastic (horizontal); ε = 0 = perfectly inelastic (vertical)."
+},
+{
+"id": "micro-f8812395",
+"s": "micro",
+"t": "Part 2.1 Markets & Welfare",
+"u": null,
+"q": "Economic tax incidence\n\n(Part 2.1 Markets)",
+"a": "How the tax burden is shared: how much the buyer price pD rises and the seller price pS falls vs. p*. The less elastic side bears more, regardless of who legally pays."
+},
+{
+"id": "micro-da3c8b09",
+"s": "micro",
+"t": "Part 2.2 Externalities & Goods",
+"u": null,
+"q": "Interdependency; the implicit assumption of the 1st welfare theorem",
+"a": "Scarcity makes individual acts interdependent. The 1st welfare theorem implicitly assumes there is a competitive market for every interdependency, so prices make people take all effects on others into account (bakery: bread price, interest, wage)."
+},
+{
+"id": "micro-5ff16acb",
+"s": "micro",
+"t": "Part 2.2 Externalities & Goods",
+"u": null,
+"q": "Internalization and externality\n\n(Part 2.2 Externalities & Goods)",
+"a": "Internalize: take the effects of your behaviour on others into account.\nExternality: a non-internalized interdependency; the institution is then inefficient."
+},
+{
+"id": "micro-5b7f16ae",
+"s": "micro",
+"t": "Part 2.2 Externalities & Goods",
+"u": null,
+"q": "Transaction costs\n\n(Part 2.2 Externalities & Goods)",
+"a": "Costs of economic activity caused by the institutional framework: organizing, measuring and policing property rights, lobbying, monitoring."
+},
+{
+"id": "micro-ed2c33db",
+"s": "micro",
+"t": "Part 2.2 Externalities & Goods",
+"u": null,
+"q": "Coase theorem\n\n(Part 2.2 Externalities & Goods)",
+"a": "Without transaction costs, rational actors reach a Pareto-efficient agreement; the allocation is independent of the initial assignment of property rights, only the payments differ.\nConditions: (1) complete, enforceable property rights; (2) zero transaction costs; (3) rational actors."
+},
+{
+"id": "micro-10de36d5",
+"s": "micro",
+"t": "Part 2.2 Externalities & Goods",
+"u": null,
+"q": "Three types of transaction costs\n\n(Part 2.2 Externalities & Goods)",
+"a": "(1) Formation of contracts (negotiation; extreme case: future generations can't bargain).\n(2) Enforcement (police, courts; only indirectly productive).\n(3) Incompleteness: asymmetric information (Akerlof's lemons), non-verifiable features, imperfect foresight."
+},
+{
+"id": "micro-350057fd",
+"s": "micro",
+"t": "Part 2.2 Externalities & Goods",
+"u": null,
+"q": "Incomplete property rights and the environment\n\n(Part 2.2 Externalities & Goods)",
+"a": "If nobody owns the lake, no contract can be enforced, so there is an externality. Environmental goods are prone to this because they weren't scarce for most of history, so rights lagged behind."
+},
+{
+"id": "micro-7b7d63f9",
+"s": "micro",
+"t": "Part 2.2 Externalities & Goods",
+"u": null,
+"q": "Why markets fail on climate\n\n(Part 2.2 Externalities & Goods)",
+"a": "The interdependency is global and intergenerational: future generations can't take part in today's markets, and bargaining with billions of affected people has prohibitive transaction costs."
+},
+{
+"id": "micro-a493b2bb",
+"s": "micro",
+"t": "Part 2.2 Externalities & Goods",
+"u": null,
+"q": "Private, external and social marginal cost\n\n(Part 2.2 Externalities & Goods)",
+"a": "Private MC = the producer's cost (inverse supply Q(y)). External MC = the damage to others (q). Social MC = private + external, so the internalized supply curve shifts up by q."
+},
+{
+"id": "micro-13ee4e97",
+"s": "micro",
+"t": "Part 2.2 Externalities & Goods",
+"u": null,
+"q": "Cap and trade vs. carbon tax\n\n(Part 2.2 Externalities & Goods)",
+"a": "Cap and trade: the state fixes the quantity (cap); the market sets the permit price. + Hits emission targets exactly; − little price control.\nCarbon tax: fixes the price; the quantity follows. + Price control, only q needed for efficiency; − less control over total emissions."
+},
+{
+"id": "micro-3f04e21e",
+"s": "micro",
+"t": "Part 2.2 Externalities & Goods",
+"u": null,
+"q": "Reach and exclusion costs\n\n(Part 2.2 Externalities & Goods)",
+"a": "Reach: the set of people whose well-being an act directly affects (minimum = rival; maximum = non-rival).\nExclusion costs: the transaction costs of excluding third parties (zero = excludable; prohibitive = non-excludable)."
+},
+{
+"id": "micro-e3feb172",
+"s": "micro",
+"t": "Part 2.2 Externalities & Goods",
+"u": null,
+"q": "Club goods and public goods: implications\n\n(Part 2.2 Externalities & Goods)",
+"a": "Club goods: with free capacity an extra user costs nothing, so excluding is inefficient, but the threat of exclusion makes prices possible; a tendency toward monopoly.\nPublic goods: markets can't provide them; need alternatives (e.g. public financing): basic research, defence, the legal system, avoiding climate change."
+},
+{
+"id": "micro-cdf4e6d8",
+"s": "micro",
+"t": "Part 3 Costs & Firms",
+"u": null,
+"q": "Revenue, costs, profit\n\n(Part 3.1 Costs & Firms)",
+"a": "R(y) = p·y. Costs = the opportunity costs of all inputs (monetary + non-monetary, e.g. the owner's forgone wage). π(y) = R(y) − C(y)."
+},
+{
+"id": "micro-2b08058c",
+"s": "micro",
+"t": "Part 3 Costs & Firms",
+"u": null,
+"q": "Cost function\n\n(Part 3.1 Costs & Firms)",
+"a": "C(y) assigns the minimum cost of producing y (the cheapest combination of k and l at prices r, w)."
+},
+{
+"id": "micro-45a9b103",
+"s": "micro",
+"t": "Part 3 Costs & Firms",
+"u": null,
+"q": "Cost concepts (definitions)\n\n(Part 3.1 Costs & Firms)",
+"a": "FC: independent of y, paid only if y > 0. VC = C − F. AC = C/y, AFC = F/y, AVC = VC/y. MC = C′(y), the cost of one more unit."
+},
+{
+"id": "micro-3985ca8b",
+"s": "micro",
+"t": "Part 3 Costs & Firms",
+"u": null,
+"q": "Fixed vs. sunk costs\n\n(Part 3.1 Costs & Firms)",
+"a": "Same amount F; the only difference is at y = 0: fixed, FC(0) = 0 (avoidable); sunk, SC(0) = F (already paid).\nEx-ante fixed costs are ex-post sunk. Sunk costs are no opportunity cost, so they don't affect decisions."
+},
+{
+"id": "micro-2ad0fa43",
+"s": "micro",
+"t": "Part 3 Costs & Firms",
+"u": null,
+"q": "Marginal revenue in perfect competition\n\n(Part 3.1 Costs & Firms)",
+"a": "MR(y) = R′(y) = p (price taker)."
+},
+{
+"id": "micro-c05dca57",
+"s": "micro",
+"t": "Part 3 Costs & Firms",
+"u": null,
+"q": "Producer surplus vs. profit (firm)\n\n(Part 3.1 Costs & Firms)",
+"a": "PS = R − VC, so π = PS − F (for y > 0). In the long-run equilibrium π = 0 but PS = F."
+},
+{
+"id": "micro-4a65c0ec",
+"s": "micro",
+"t": "Part 3 Costs & Firms",
+"u": null,
+"q": "Profit maximization rule\n\n(Part 3.1 Costs & Firms)",
+"a": "FOC: MR = MC, i.e. p = MC(y*). Firm supply = MC⁻¹(p), where MC is increasing."
+},
+{
+"id": "micro-5816fa9b",
+"s": "micro",
+"t": "Part 3 Costs & Firms",
+"u": null,
+"q": "Produce or shut down?\n\n(Part 3.1 Costs & Firms)",
+"a": "Fixed (avoidable) costs: produce if R ≥ VC + F, i.e. p ≥ ACmin.\nSunk costs: F cancels; produce if R ≥ VC, i.e. p ≥ AVCmin. Staying in at a loss can pay."
+},
+{
+"id": "micro-42628955",
+"s": "micro",
+"t": "Part 3 Costs & Firms",
+"u": null,
+"q": "Short run vs. long run\n\n(Part 3.1 Costs & Firms)",
+"a": "Short run: some contractual obligations bind, so some costs are sunk: produce if p ≥ AVCmin.\nLong run: no obligations bind, nothing is sunk: produce if p ≥ ACmin."
+},
+{
+"id": "micro-a94feaa9",
+"s": "micro",
+"t": "Part 3 Costs & Firms",
+"u": null,
+"q": "Long-run market equilibrium\n\n(Part 3.1 Costs & Firms)",
+"a": "Profit attracts entry: supply shifts right and the price falls until p = ACmin (losses cause exit). Long-run market supply is perfectly elastic at ACmin (free entry, identical firms, constant input prices).\nSo zero economic profit: capital and owner's labour earn exactly their market returns; consumers get the lowest possible average cost."
+},
+{
+"id": "micro-97203202",
+"s": "micro",
+"t": "Part 1 Methodology & Trade",
+"u": null,
+"q": "True or false?\nScientific reasoning requires that one is prepared to provide proof for any statement. However, such a proof can only be given by means of another statement, which must also be provable. The Münchhausen trilemma makes the point that one has the choice between exactly three unsatisfactory options to deal with this situation: infinite regress, moral realism, and dogmatism.",
+"a": "FALSE\nThe three options are infinite regress, circularity, and dogmatism, not moral realism.\nPast exam 2023"
+},
+{
+"id": "micro-1cd3d65c",
+"s": "micro",
+"t": "Part 1 Methodology & Trade",
+"u": null,
+"q": "True or false?\nA theory is a reasonable conjecture about a causal relationship in the world. Reasonable in this context means that there is a consensus among scientists about which methods and procedures are acceptable.",
+"a": "TRUE\n\"Reasonable\" instead of \"true\", because no conjecture can be shown to be in total accordance with reality.\nPast exam 2023"
+},
+{
+"id": "micro-e3b0ecb2",
+"s": "micro",
+"t": "Part 1 Methodology & Trade",
+"u": null,
+"q": "True or false?\nThe epistemic standard of synthetic propositions is logical correctness.",
+"a": "FALSE\nSynthetic propositions (\"this bottle is blue\") are judged by empirical correctness. Analytical propositions (\"2+2=4\") by logical correctness. Normative ones have no truth value.\nPast exam 2023"
+},
+{
+"id": "micro-2d4d1919",
+"s": "micro",
+"t": "Part 1 Methodology & Trade",
+"u": null,
+"q": "True or false?\nAccording to the scientific theory of Critical Rationalism, a necessary condition for a good theory is that it is based on universal synthetic propositions.",
+"a": "TRUE\nUniversal synthetic propositions (\"all swans are white\") can be falsified. A good theory: consistent, frugal, large empirical content, falsifiable but not yet falsified.\nPast exam 2023"
+},
+{
+"id": "micro-8c001ef9",
+"s": "micro",
+"t": "Part 1 Methodology & Trade",
+"u": null,
+"q": "True or false?\nAccording to Critical Rationalism, good scientific theories can be verified by sufficient empirical evidence.",
+"a": "FALSE\nTheories can never be verified, only falsified (Popper)."
+},
+{
+"id": "micro-6beea1c0",
+"s": "micro",
+"t": "Part 1 Methodology & Trade",
+"u": null,
+"q": "True or false?\nNormative propositions such as \"equality is just\" can be true or false according to an external empirical standard.",
+"a": "FALSE\nNormative propositions have no truth value; they can only be justified or criticized (e.g. via Rawls' veil of ignorance)."
+},
+{
+"id": "micro-b712e714",
+"s": "micro",
+"t": "Part 1 Methodology & Trade",
+"u": null,
+"q": "True or false?\nMicroeconomics studies the individual and the interaction levels, macroeconomics the aggregate level.",
+"a": "TRUE\nMethodological individualism: aggregate phenomena are traced back to individual behaviour."
+},
+{
+"id": "micro-bc05fa31",
+"s": "micro",
+"t": "Part 1 Methodology & Trade",
+"u": null,
+"q": "True or false?\nThe opportunity cost of a choice is the money spent on it.",
+"a": "FALSE\nIt is the value of the next-best alternative forgone."
+},
+{
+"id": "micro-a0805c9e",
+"s": "micro",
+"t": "Part 1 Methodology & Trade",
+"u": null,
+"q": "True or false?\nAnna and Beat consume tomatoes and pears in the ratio 1:1 and have linear PPFs. Anna has an absolute advantage in the production of tomatoes. It follows that Beat has an absolute advantage in the production of pears.",
+"a": "FALSE\nAnna can have an absolute advantage in both goods. Absolute advantage in one good says nothing about the other.\nPast exam 2023"
+},
+{
+"id": "micro-e8b79135",
+"s": "micro",
+"t": "Part 1 Methodology & Trade",
+"u": null,
+"q": "True or false?\n(Same setting.) Anna has an absolute advantage in the production of pears. It follows that Beat has a comparative advantage in the production of tomatoes.",
+"a": "FALSE\nAbsolute advantage does not determine comparative advantage; you need the opportunity costs.\nPast exam 2023"
+},
+{
+"id": "micro-a903f864",
+"s": "micro",
+"t": "Part 1 Methodology & Trade",
+"u": null,
+"q": "True or false?\n(Same setting.) Anna has an absolute advantage in both goods. It follows that if both specialize according to comparative advantage (maximizing total consumption), Anna will produce both goods, while Beat will only produce the good in which he has a comparative advantage.",
+"a": "FALSE\nWho produces both goods depends on the numbers and the 1:1 consumption ratio, not on absolute advantage.\nPast exam 2023"
+},
+{
+"id": "micro-3cc5b407",
+"s": "micro",
+"t": "Part 1 Methodology & Trade",
+"u": null,
+"q": "True or false?\n(Same setting.) Anna has an absolute advantage in pears, Beat in tomatoes. It follows that, specializing according to comparative advantage, each will only produce the good in which they have a comparative advantage.",
+"a": "FALSE\nWith a fixed 1:1 consumption ratio, one of them may still have to produce both goods to match the ratio.\nPast exam 2023"
+},
+{
+"id": "micro-5471cb1b",
+"s": "micro",
+"t": "Part 1 Methodology & Trade",
+"u": null,
+"q": "True or false?\nAn individual has a comparative advantage in a good if he or she can produce it at lower opportunity costs (in units of the other good) than the other individual.",
+"a": "TRUE\nComparative advantage, not absolute advantage, determines specialization (Ricardo)."
+},
+{
+"id": "micro-b7ad4f9b",
+"s": "micro",
+"t": "Part 1 Methodology & Trade",
+"u": null,
+"q": "True or false?\nThe hold-up problem describes a situation where specialization creates power asymmetries that can be exploited by the relatively more powerful partner.",
+"a": "TRUE\nThis is why gains from trade need institutions."
+},
+{
+"id": "micro-148833d3",
+"s": "micro",
+"t": "Part 2.1 Markets & Welfare",
+"u": null,
+"q": "True or false?\nAccording to the First Theorem of Welfare Economics, every equilibrium on competitive markets is Pareto-efficient.",
+"a": "TRUE\nThat is the first theorem.\nPast exam 2024"
+},
+{
+"id": "micro-8f6eecd1",
+"s": "micro",
+"t": "Part 2.1 Markets & Welfare",
+"u": null,
+"q": "True or false?\nAccording to the Second Theorem of Welfare Economics, every equilibrium on competitive markets is unique.",
+"a": "FALSE\nThe second theorem: every Pareto-efficient allocation can be reached as a competitive equilibrium by reallocating endowments. It says nothing about uniqueness.\nPast exam 2024"
+},
+{
+"id": "micro-260f9003",
+"s": "micro",
+"t": "Part 2.1 Markets & Welfare",
+"u": null,
+"q": "True or false?\nAn equilibrium on a competitive market is a necessary condition for a Pareto-efficient allocation.",
+"a": "FALSE\nIt is sufficient (1st theorem), not necessary: efficient allocations can also be reached otherwise.\nPast exam 2024"
+},
+{
+"id": "micro-b2ed5200",
+"s": "micro",
+"t": "Part 2.1 Markets & Welfare",
+"u": null,
+"q": "True or false?\nIf an allocation is efficient in consumption, it is also efficient in production.",
+"a": "FALSE\nTwo separate conditions; Pareto efficiency requires both.\nPast exam 2024"
+},
+{
+"id": "micro-17fe0497",
+"s": "micro",
+"t": "Part 2.1 Markets & Welfare",
+"u": null,
+"q": "True or false?\nA market with many buyers and few sellers is called a restricted monopsony.",
+"a": "FALSE\nMany buyers + few sellers = oligopoly. Restricted monopsony = few sellers + one buyer.\nPast exam 2024"
+},
+{
+"id": "micro-8409133f",
+"s": "micro",
+"t": "Part 2.1 Markets & Welfare",
+"u": null,
+"q": "True or false?\nA market with one buyer and one seller is called a bilateral monopsony.",
+"a": "FALSE\nIt is a bilateral monopoly.\nPast exam 2024"
+},
+{
+"id": "micro-1eb17840",
+"s": "micro",
+"t": "Part 2.1 Markets & Welfare",
+"u": null,
+"q": "True or false?\nThere are fewer sellers in a restricted monopsony than in an oligopsony.",
+"a": "TRUE\nRestricted monopsony: few sellers, one buyer. Oligopsony: many sellers, few buyers.\nPast exam 2024"
+},
+{
+"id": "micro-c8c9f94b",
+"s": "micro",
+"t": "Part 2.1 Markets & Welfare",
+"u": null,
+"q": "True or false?\nThe only difference between a monopsony and a restricted monopoly is the number of sellers.",
+"a": "FALSE\nMonopsony: many sellers, one buyer. Restricted monopoly: one seller, few buyers. They differ in both buyers and sellers.\nPast exam 2024"
+},
+{
+"id": "micro-7a571b92",
+"s": "micro",
+"t": "Part 2.1 Markets & Welfare",
+"u": null,
+"q": "True or false?\nLet the income elasticity of demand for a good be positive. Then this good is inferior.",
+"a": "FALSE\nPositive income elasticity means a normal good.\nPast exam 2024"
+},
+{
+"id": "micro-682c2244",
+"s": "micro",
+"t": "Part 2.1 Markets & Welfare",
+"u": null,
+"q": "True or false?\nIf the cross-price elasticities of two goods are both positive, then the two goods are substitutes for each other.",
+"a": "TRUE\nDemand rises when the other good's price rises.\nPast exam 2024"
+},
+{
+"id": "micro-07456acf",
+"s": "micro",
+"t": "Part 2.1 Markets & Welfare",
+"u": null,
+"q": "True or false?\nLet the price elasticity of demand for a good be positive. Then this good is ordinary.",
+"a": "FALSE\nPositive own-price elasticity means a Giffen good.\nPast exam 2024"
+},
+{
+"id": "micro-e650af66",
+"s": "micro",
+"t": "Part 2.1 Markets & Welfare",
+"u": null,
+"q": "True or false?\nLet the income elasticity of demand for a good be negative. Then this good is a Giffen good.",
+"a": "FALSE\nNegative income elasticity means inferior. Giffen refers to the reaction to the good's own price.\nPast exam 2024"
+},
+{
+"id": "micro-4d3a5079",
+"s": "micro",
+"t": "Part 2.1 Markets & Welfare",
+"u": null,
+"q": "True or false?\nChiara's demand: x₁ = 1 + (b − p₂)/(2p₁), with b > p₂. For Chiara, good 1 is a Giffen good.",
+"a": "FALSE\n∂x₁/∂p₁ = −(b − p₂)/(2p₁²) ordinary.\nPast exam 2023"
+},
+{
+"id": "micro-bbea6f3d",
+"s": "micro",
+"t": "Part 2.1 Markets & Welfare",
+"u": null,
+"q": "True or false?\n(Same demand.) Good 1 is a substitute for good 2.",
+"a": "FALSE\n∂x₁/∂p₂ = −1/(2p₁) complements.\nPast exam 2023"
+},
+{
+"id": "micro-a904e360",
+"s": "micro",
+"t": "Part 2.1 Markets & Welfare",
+"u": null,
+"q": "True or false?\n(Same demand.) Let b = 2 and p₁ = p₂ = 1. Then the cross-price elasticity of demand for good 1 is −1/3.",
+"a": "TRUE\nx₁ = 1.5; ε = (−1/2)·(1/1.5) = −1/3.\nPast exam 2023"
+},
+{
+"id": "micro-b35078d7",
+"s": "micro",
+"t": "Part 2.1 Markets & Welfare",
+"u": null,
+"q": "True or false?\n(Same demand.) The income elasticity of demand for good 1 is positive. Therefore, good 1 is a normal good.",
+"a": "TRUE\n∂x₁/∂b = 1/(2p₁) > 0.\nPast exam 2023"
+},
+{
+"id": "micro-7550f85f",
+"s": "micro",
+"t": "Part 2.1 Markets & Welfare",
+"u": null,
+"q": "True or false?\nThree traders hold 16 tires and 4 chassis (a car = 1 chassis + 4 tires). Anna: 4 tires, 1 chassis; Beatrice: 2 tires, 2 chassis; Chiara: 10 tires, 1 chassis. This allocation X is Pareto-efficient.",
+"a": "FALSE\nOnly 2 cars exist, but 4 are possible, so some reallocation makes someone better off without hurting anyone.\nPast exam 2023"
+},
+{
+"id": "micro-ca684efe",
+"s": "micro",
+"t": "Part 2.1 Markets & Welfare",
+"u": null,
+"q": "True or false?\n(Same.) Allocation Y: Anna 8 tires, 2 chassis; Beatrice 1 tire, 1 chassis; Chiara 7 tires, 1 chassis. Starting from X, Y is a Pareto improvement.",
+"a": "TRUE\nCars: Anna 1→2, Beatrice 0→0, Chiara 1→1. Nobody is worse off, Anna is better off.\nPast exam 2023"
+},
+{
+"id": "micro-3e2a255d",
+"s": "micro",
+"t": "Part 2.1 Markets & Welfare",
+"u": null,
+"q": "True or false?\n(Same.) There is no conceivable allocation that guarantees equality in terms of the used cars owned.",
+"a": "FALSE\nE.g. everyone owns 1 car (or 0). Equal, though not efficient.\nPast exam 2023"
+},
+{
+"id": "micro-a49bbe7b",
+"s": "micro",
+"t": "Part 2.1 Markets & Welfare",
+"u": null,
+"q": "True or false?\n(Same.) There is no allocation that both is a Pareto improvement over X and is Pareto-efficient.",
+"a": "FALSE\nE.g. Anna 2, Beatrice 1, Chiara 1 car: all 4 cars built, nobody worse off.\nPast exam 2023"
+},
+{
+"id": "micro-a6abf1f5",
+"s": "micro",
+"t": "Part 2.1 Markets & Welfare",
+"u": null,
+"q": "True or false?\nConsumer surplus is the aggregate difference between the willingness to pay and the price actually paid.",
+"a": "TRUE\nProducer surplus = price − willingness to sell; welfare W = CS + PS."
+},
+{
+"id": "micro-836b334d",
+"s": "micro",
+"t": "Part 2.1 Markets & Welfare",
+"u": null,
+"q": "True or false?\nA price ceiling below the equilibrium price leads to excess supply.",
+"a": "FALSE\nA ceiling (p̄ excess demand; a floor (p > p*) causes excess supply."
+},
+{
+"id": "micro-0fb17170",
+"s": "micro",
+"t": "Part 2.1 Markets & Welfare",
+"u": null,
+"q": "True or false?\nWith perfectly inelastic demand, a quantity tax causes no welfare loss and is fully borne by consumers.",
+"a": "TRUE\nQuantity doesn't change, so ΔW = 0; the producer price stays at p*."
+},
+{
+"id": "micro-e0c5be48",
+"s": "micro",
+"t": "Part 2.1 Markets & Welfare",
+"u": null,
+"q": "True or false?\nThe share of a quantity tax borne by buyers depends on whether the tax is legally imposed on buyers or on sellers.",
+"a": "FALSE\nIncidence depends only on the elasticities: the less elastic side bears more, regardless of who legally pays."
+},
+{
+"id": "micro-87b57b26",
+"s": "micro",
+"t": "Part 2.2 Externalities & Goods",
+"u": null,
+"q": "True or false?\nTransaction costs are the costs of economic activity that are caused by the institutional framework.",
+"a": "TRUE\nDefinition.\nPast exam 2023"
+},
+{
+"id": "micro-66d10de8",
+"s": "micro",
+"t": "Part 2.2 Externalities & Goods",
+"u": null,
+"q": "True or false?\nIf the behavior of an individual causes non-internalized interdependencies with other individuals, which increases the value of their consumption, then this is referred to as a positive externality in consumption.",
+"a": "TRUE\nDefinition.\nPast exam 2023"
+},
+{
+"id": "micro-a5bebf8d",
+"s": "micro",
+"t": "Part 2.2 Externalities & Goods",
+"u": null,
+"q": "True or false?\nAccording to the Coase Theorem, in the absence of transaction costs, rational actors reach an agreement that is both Pareto-efficient and a Pareto improvement to the initial allocation of property rights.",
+"a": "FALSE\nThe Coase theorem only states that the agreement is Pareto-efficient and that the allocation is independent of the initial assignment of rights. \"Pareto improvement\" is not part of it.\nPast exam 2023"
+},
+{
+"id": "micro-cd7886b1",
+"s": "micro",
+"t": "Part 2.2 Externalities & Goods",
+"u": null,
+"q": "True or false?\nA tax on CO₂ emissions is not only a means to reduce an externality, but it can also be used to decrease other, distortionary taxes if the total tax revenue is constant. This is also referred to as a \"double dividend.\"",
+"a": "TRUE\nDouble dividend.\nPast exam 2023"
+},
+{
+"id": "micro-3093783c",
+"s": "micro",
+"t": "Part 2.2 Externalities & Goods",
+"u": null,
+"q": "True or false?\nA market for lemons describes a situation where the seller has pertinent information about the product's quality that the buyer lacks, leading to a lower price.",
+"a": "TRUE\nAsymmetric information (Akerlof 1970): the market can unravel to low quality.\nPast exam 2024"
+},
+{
+"id": "micro-d4ca6402",
+"s": "micro",
+"t": "Part 2.2 Externalities & Goods",
+"u": null,
+"q": "True or false?\nAccording to the Coase Theorem, if transaction costs are strictly positive, any agreement between rational actors results in an inefficient allocation, even if property rights are completely assigned.",
+"a": "FALSE\nThe theorem makes no such claim. Positive transaction costs can prevent efficiency, but not necessarily always.\nPast exam 2024"
+},
+{
+"id": "micro-0255fa8b",
+"s": "micro",
+"t": "Part 2.2 Externalities & Goods",
+"u": null,
+"q": "True or false?\nAccording to the Coase Theorem, if transaction costs are zero, any agreement between rational actors will result in an efficient allocation, if property rights are completely assigned.",
+"a": "TRUE\nConditions: complete and enforceable rights, zero transaction costs, rational actors.\nPast exam 2024"
+},
+{
+"id": "micro-4247eecf",
+"s": "micro",
+"t": "Part 2.2 Externalities & Goods",
+"u": null,
+"q": "True or false?\nThe behavior of a firm causes uninternalized interdependencies, the internalization of which would reduce the opportunity costs of production. This constitutes a negative externality in production.",
+"a": "FALSE\nThat is the definition of a positive externality in production (e.g. bees pollinating fruit trees). Negative = internalization would increase the opportunity costs of production.\nPast exam 2024"
+},
+{
+"id": "micro-836b4b59",
+"s": "micro",
+"t": "Part 2.2 Externalities & Goods",
+"u": null,
+"q": "True or false?\nAccording to the Coase theorem, without transaction costs the efficient allocation depends on who initially holds the property rights.",
+"a": "FALSE\nThe allocation is independent of the initial rights; only the payments differ."
+},
+{
+"id": "micro-0d707368",
+"s": "micro",
+"t": "Part 2.2 Externalities & Goods",
+"u": null,
+"q": "True or false?\nWithout complete and enforceable property rights, markets cannot emerge and externalities arise.",
+"a": "TRUE\nE.g. nobody owns the lake, so no tradable right exists."
+},
+{
+"id": "micro-4fc95c5f",
+"s": "micro",
+"t": "Part 2.2 Externalities & Goods",
+"u": null,
+"q": "True or false?\nClimate change is hard to internalize via markets because the interdependency is global and intergenerational.",
+"a": "TRUE\nFuture generations can't bargain today; negotiating with billions of people has prohibitive transaction costs."
+},
+{
+"id": "micro-c54bf273",
+"s": "micro",
+"t": "Part 2.2 Externalities & Goods",
+"u": null,
+"q": "True or false?\nA carbon tax gives good control over the total quantity of emissions, while cap and trade gives good control over the price.",
+"a": "FALSE\nReversed: cap and trade fixes the quantity (little price control); a carbon tax fixes the price (less control over emissions)."
+},
+{
+"id": "micro-a562b2f7",
+"s": "micro",
+"t": "Part 2.2 Externalities & Goods",
+"u": null,
+"q": "True or false?\nThe reach of an economic activity is the set of people directly influenced by the activity.",
+"a": "TRUE\nMinimum reach = rival; maximum reach = non-rival.\nPast exam 2024"
+},
+{
+"id": "micro-e08ce119",
+"s": "micro",
+"t": "Part 2.2 Externalities & Goods",
+"u": null,
+"q": "True or false?\nIf a good is non-rivalrous in consumption, it cannot be effectively supplied using market mechanisms.",
+"a": "FALSE\nClub goods (e.g. Netflix) are non-rival but excludable, and can be supplied by markets.\nPast exam 2024"
+},
+{
+"id": "micro-825f9fff",
+"s": "micro",
+"t": "Part 2.2 Externalities & Goods",
+"u": null,
+"q": "True or false?\nIf the principle of rivalry holds for a certain good but the principle of excludability does not, it is a club good.",
+"a": "FALSE\nRival + non-excludable = common good. Club good = non-rival + excludable.\nPast exam 2024"
+},
+{
+"id": "micro-f40c2d1c",
+"s": "micro",
+"t": "Part 2.2 Externalities & Goods",
+"u": null,
+"q": "True or false?\nIf the principle of excludability as well as the principle of rivalry holds for a certain good, it is a private good.",
+"a": "TRUE\nPrivate good = rival + excludable.\nPast exam 2024"
+},
+{
+"id": "micro-df0997f6",
+"s": "micro",
+"t": "Part 3 Costs & Firms",
+"u": null,
+"q": "True or false?\nThe production function assigns to each output y > 0 the minimum amount of input that, given the technology, is necessary in order to produce it.",
+"a": "FALSE\nThe production function assigns to inputs the maximum output that can be produced. (The statement describes its inverse.)\nPast exam 2023"
+},
+{
+"id": "micro-cc47020d",
+"s": "micro",
+"t": "Part 3 Costs & Firms",
+"u": null,
+"q": "True or false?\nLet C(y) = 1 + y² for y > 0 and C(0) = 0. For y > 2, the marginal costs are larger than the average costs.",
+"a": "TRUE\nMC = 2y, AC = 1/y + y. MC > AC ⇔ y > 1/y ⇔ y > 1, so it is true for all y > 2.\nPast exam 2023"
+},
+{
+"id": "micro-3ce594dc",
+"s": "micro",
+"t": "Part 3 Costs & Firms",
+"u": null,
+"q": "True or false?\nFixed costs are costs that have already been incurred at a given point in time and thus cannot be recovered.",
+"a": "FALSE\nThat is the definition of sunk costs. Fixed costs are independent of output but avoidable (FC(0) = 0).\nPast exam 2023"
+},
+{
+"id": "micro-8c598fd1",
+"s": "micro",
+"t": "Part 3 Costs & Firms",
+"u": null,
+"q": "True or false?\nThe cost function is equal to the inverse of the production function, evaluated at given factor prices.",
+"a": "TRUE\nWith one input: the production function maps input to output; inverting it gives the input needed for each y, and multiplying by the factor price gives the cost.\nPast exam 2023"
+},
+{
+"id": "micro-05038ef4",
+"s": "micro",
+"t": "Part 3 Costs & Firms",
+"u": null,
+"q": "True or false?\nDemand x(p) = 208 − 3p; all firms have C(y) = F + y^β for y > 0. Let β = 2 and p = 16. The individual producer surplus in the short-run optimum of a single firm is PS = 64.",
+"a": "TRUE\np = MC = 2y, so y = 8. PS = R − VC = 128 − 64 = 64.\nPast exam 2024"
+},
+{
+"id": "micro-ae50abee",
+"s": "micro",
+"t": "Part 3 Costs & Firms",
+"u": null,
+"q": "True or false?\n(Same.) Let β = 3 and the number of firms be fixed at n = 9. The short-run market supply function is y(p) = 3·√p for p ≥ 0.",
+"a": "FALSE\nMC = 3y² = p, so yᵢ = √(p/3). Market: 9·√(p/3) = 3√3·√p, not 3√p.\nPast exam 2024"
+},
+{
+"id": "micro-39d4ff3b",
+"s": "micro",
+"t": "Part 3 Costs & Firms",
+"u": null,
+"q": "True or false?\n(Same.) Let β = 2 and F = 64. In the long-run equilibrium with free entry and exit, the number of active firms is n = 20.",
+"a": "TRUE\nAC = 64/y + y is minimal at y = 8, ACmin = 16. Demand at p = 16: 160, so n = 160/8 = 20.\nPast exam 2024"
+},
+{
+"id": "micro-371d7b2b",
+"s": "micro",
+"t": "Part 3 Costs & Firms",
+"u": null,
+"q": "True or false?\n(Same.) Let β = 1 and F > 0. The market constitutes a natural monopoly.",
+"a": "TRUE\nAC = F/y + 1 falls with y everywhere (economies of scale), so one firm produces most cheaply.\nPast exam 2024"
+},
+{
+"id": "micro-30b2a729",
+"s": "micro",
+"t": "Part 3 Costs & Firms",
+"u": null,
+"q": "True or false?\nSunk costs influence the decision whether a firm should keep producing in the short run.",
+"a": "FALSE\nSunk costs are paid under every alternative, so they are not opportunity costs and don't affect decisions. In the short run, produce if p ≥ AVCmin."
+},
+{
+"id": "micro-77edce74",
+"s": "micro",
+"t": "Part 3 Costs & Firms",
+"u": null,
+"q": "True or false?\nIn the long run, a competitive firm produces only if the price is at least as high as the minimum of its average costs.",
+"a": "TRUE\nLong run: nothing is sunk, so p ≥ ACmin. Short run: p ≥ AVCmin."
+},
+{
+"id": "micro-1ebcc43f",
+"s": "micro",
+"t": "Part 3 Costs & Firms",
+"u": null,
+"q": "True or false?\nIn the long-run equilibrium of a perfectly competitive market with free entry and exit, both profit and producer surplus are zero.",
+"a": "FALSE\nProfit is zero (p = ACmin), but producer surplus = R − VC = F > 0."
+},
+{
+"id": "micro-ee4496e3",
+"s": "micro",
+"t": "Part 3 Costs & Firms",
+"u": null,
+"q": "True or false?\nA competitive firm's supply function is the inverse of its marginal cost function (where MC is increasing and the price covers the relevant average costs).",
+"a": "TRUE\nFOC: p = MC(y); y(p) = MC⁻¹(p)."
+},
+{
+"id": "micro-19eab7cc",
+"s": "micro",
+"t": "Part 3 Costs & Firms",
+"u": null,
+"q": "True or false?\nThe marginal cost curve intersects the average cost curve at the minimum of the average cost curve.",
+"a": "TRUE\nMC AC pulls it up."
+},
+{
+"id": "micro-e9ee05ea",
+"s": "micro",
+"t": "Part 3 Costs & Firms",
+"u": null,
+"q": "True or false?\nA firm with positive accounting profit always also has positive economic profit.",
+"a": "FALSE\nEconomic profit also subtracts non-monetary opportunity costs (e.g. the owner's forgone wage): 800 − 400 = +400 accounting, but −500 more gives −100 economic."
+},
+{
+"id": "micro-0cd893e1",
+"s": "micro",
+"t": "Part 1 Methodology & Trade",
+"u": null,
+"q": "True or false?\nA model is a collection of assumptions and hypotheses that are linked by the rules of logic and mathematics.",
+"a": "TRUE\nLecture 1.1 definition."
+},
+{
+"id": "micro-53773b86",
+"s": "micro",
+"t": "Part 1 Methodology & Trade",
+"u": null,
+"q": "True or false?\nPositive theories make prescriptions about what ought to be and rely on value judgments.",
+"a": "FALSE\nThat describes normative theories. Positive theories describe what is."
+},
+{
+"id": "micro-0811b588",
+"s": "micro",
+"t": "Part 1 Methodology & Trade",
+"u": null,
+"q": "True or false?\nThe slope of a linear production-possibility frontier equals the opportunity cost of one good in units of the other.",
+"a": "TRUE\nMore of one good means giving up units of the other at a constant rate."
+},
+{
+"id": "micro-29eb1598",
+"s": "micro",
+"t": "Part 1 Methodology & Trade",
+"u": null,
+"q": "True or false?\nIf one individual has an absolute advantage in both goods, there can be no gains from specialization and trade.",
+"a": "FALSE\nGains come from comparative advantage: both can still gain."
+},
+{
+"id": "micro-667384c9",
+"s": "micro",
+"t": "Part 1 Methodology & Trade",
+"u": null,
+"q": "True or false?\nSpecialization and trade always make every individual better off.",
+"a": "FALSE\nTrade can create losers (US income distribution; Heckscher-Ohlin; sequential integration)."
+},
+{
+"id": "micro-98eb1095",
+"s": "micro",
+"t": "Part 1 Methodology & Trade",
+"u": null,
+"q": "True or false?\nFriedrich List argued that young industries should be protected by tariffs or subsidies until they are competitive, and then protection should be removed.",
+"a": "TRUE\nThe infant-industry argument (National System of Political Economy, 1841)."
+},
+{
+"id": "micro-4708d9d4",
+"s": "micro",
+"t": "Part 1 Methodology & Trade",
+"u": null,
+"q": "True or false?\nThe circular flow diagram includes the state, banks and the rest of the world.",
+"a": "FALSE\nIt isolates the exchange between households and firms in goods and factor markets and abstracts from everything else."
+},
+{
+"id": "micro-052e40b2",
+"s": "micro",
+"t": "Part 2.1 Markets & Welfare",
+"u": null,
+"q": "True or false?\nA market rests on property rights and contract law and their enforcement, which must be codified and centrally enforced.",
+"a": "FALSE\nThey need not be codified or centralized (e.g. Lex Mercatoria)."
+},
+{
+"id": "micro-c0499d44",
+"s": "micro",
+"t": "Part 2.1 Markets & Welfare",
+"u": null,
+"q": "True or false?\nGoods are homogeneous if buyers are not willing or able to distinguish between the goods of different suppliers.",
+"a": "TRUE\nThey are then perfectly interchangeable."
+},
+{
+"id": "micro-892c45a0",
+"s": "micro",
+"t": "Part 2.1 Markets & Welfare",
+"u": null,
+"q": "True or false?\nMarket demand is the vertical sum of the individual demand curves.",
+"a": "FALSE\nHorizontal sum: add quantities at each price."
+},
+{
+"id": "micro-55bbc7f8",
+"s": "micro",
+"t": "Part 2.1 Markets & Welfare",
+"u": null,
+"q": "True or false?\nA rise in income shifts the demand curve for a normal good to the right; a change in the good's own price causes a movement along the curve.",
+"a": "TRUE\nBackground variables shift the curve; the own price moves along it."
+},
+{
+"id": "micro-21ebd8ed",
+"s": "micro",
+"t": "Part 2.1 Markets & Welfare",
+"u": null,
+"q": "True or false?\nAlong a linear demand curve x(p) = a − cp, the price elasticity of demand is constant.",
+"a": "FALSE\nε = −c·p/x changes along the curve (e.g. −1/3, −1, −3 at p = 200, 400, 600 for x = 1600 − 2p)."
+},
+{
+"id": "micro-c916cc85",
+"s": "micro",
+"t": "Part 2.1 Markets & Welfare",
+"u": null,
+"q": "True or false?\nGiffen behavior can occur for a staple good that takes up a large share of the budget of poor households.",
+"a": "TRUE\nA price rise cuts real income, so they buy more of the cheap staple (rice in Hunan)."
+},
+{
+"id": "micro-a0a02ee7",
+"s": "micro",
+"t": "Part 2.1 Markets & Welfare",
+"u": null,
+"q": "True or false?\nA quantity tax always reduces welfare, whatever the elasticity of demand.",
+"a": "FALSE\nWith perfectly inelastic demand the quantity doesn't change, so ΔW = 0."
+},
+{
+"id": "micro-12bc987a",
+"s": "micro",
+"t": "Part 2.1 Markets & Welfare",
+"u": null,
+"q": "True or false?\nWith perfectly elastic demand, producers bear the entire burden of a quantity tax.",
+"a": "TRUE\nThe consumer price stays at p*."
+},
+{
+"id": "micro-1ac80548",
+"s": "micro",
+"t": "Part 2.1 Markets & Welfare",
+"u": null,
+"q": "True or false?\nA market can fall short of maximum welfare only if too little is traded.",
+"a": "FALSE\nAlso if too much is traded (x > x*), e.g. with negative externalities."
+},
+{
+"id": "micro-293b6c68",
+"s": "micro",
+"t": "Part 2.1 Markets & Welfare",
+"u": null,
+"q": "True or false?\nWelfare in a market equals consumer surplus plus producer surplus.",
+"a": "TRUE\nW = CS + PS = the total gains from trade."
+},
+{
+"id": "micro-e110e0a6",
+"s": "micro",
+"t": "Part 2.2 Externalities & Goods",
+"u": null,
+"q": "True or false?\nAn externality is a non-internalized interdependency.",
+"a": "TRUE\nInternalizing = taking the effects of one's behaviour on others into account."
+},
+{
+"id": "micro-00aa3162",
+"s": "micro",
+"t": "Part 2.2 Externalities & Goods",
+"u": null,
+"q": "True or false?\nIn the sewage example, if property rights over the lake are unclear, the firm and the fisherman will still bargain to the efficient outcome.",
+"a": "FALSE\nWithout an enforceable property right there is nothing to trade: the externality causes a welfare loss."
+},
+{
+"id": "micro-004fbb59",
+"s": "micro",
+"t": "Part 2.2 Externalities & Goods",
+"u": null,
+"q": "True or false?\nThe costs of police and courts that enforce contracts are part of the transaction costs of markets.",
+"a": "TRUE\nEnforcement is one of the three types of transaction costs (formation, enforcement, incompleteness)."
+},
+{
+"id": "micro-5542528d",
+"s": "micro",
+"t": "Part 2.2 Externalities & Goods",
+"u": null,
+"q": "True or false?\nA negative externality in production leads the market to produce too little compared to the Pareto-efficient quantity.",
+"a": "FALSE\nToo much: in the CO₂ example 500 instead of 300 units."
+},
+{
+"id": "micro-899c5bfc",
+"s": "micro",
+"t": "Part 2.2 Externalities & Goods",
+"u": null,
+"q": "True or false?\nSocial marginal cost equals private marginal cost plus external marginal cost.",
+"a": "TRUE\nSo the internalized supply curve lies q higher."
+},
+{
+"id": "micro-1588e709",
+"s": "micro",
+"t": "Part 2.2 Externalities & Goods",
+"u": null,
+"q": "True or false?\nWith a carbon tax equal to the marginal external damage, the market reaches the Pareto-efficient quantity.",
+"a": "TRUE\nThe Pigou tax t = q internalizes the externality."
+},
+{
+"id": "micro-b98a7585",
+"s": "micro",
+"t": "Part 2.2 Externalities & Goods",
+"u": null,
+"q": "True or false?\nEnvironmental goods are especially prone to externalities because, for most of history, they were not scarce, so property rights were never assigned.",
+"a": "TRUE\nWhen scarcity set in, the assignment of rights lagged behind."
+},
+{
+"id": "micro-5d2a7883",
+"s": "micro",
+"t": "Part 2.2 Externalities & Goods",
+"u": null,
+"q": "True or false?\nClub goods tend toward monopoly.\n\n(Part 2.2 Externalities & Goods)",
+"a": "TRUE\nNon-rival up to capacity: e.g. software, natural monopolies."
+},
+{
+"id": "micro-ec6c2adc",
+"s": "micro",
+"t": "Part 3 Costs & Firms",
+"u": null,
+"q": "True or false?\nCosts in economics include non-monetary opportunity costs, such as the owner's forgone wage.",
+"a": "TRUE\nCosts = the opportunity costs of all inputs."
+},
+{
+"id": "micro-451bd8dc",
+"s": "micro",
+"t": "Part 3 Costs & Firms",
+"u": null,
+"q": "True or false?\nThe cost function assigns to each output the maximum cost of producing it.",
+"a": "FALSE\nThe minimum cost (the cheapest input combination at given factor prices)."
+},
+{
+"id": "micro-59649fbd",
+"s": "micro",
+"t": "Part 3 Costs & Firms",
+"u": null,
+"q": "True or false?\nUnder perfect competition, a firm's marginal revenue equals the market price.",
+"a": "TRUE\nPrice taker: R = p·y, so MR = p."
+},
+{
+"id": "micro-11f8d36a",
+"s": "micro",
+"t": "Part 3 Costs & Firms",
+"u": null,
+"q": "True or false?\nIn the short run, a firm should shut down whenever it makes a loss.",
+"a": "FALSE\nWith sunk costs it keeps producing as long as p ≥ AVCmin, even at a loss."
+},
+{
+"id": "micro-10990e38",
+"s": "micro",
+"t": "Part 3 Costs & Firms",
+"u": null,
+"q": "True or false?\nThe long run is a period in which none of the contractual obligations are binding, so no costs are sunk.",
+"a": "TRUE\nIn the short run some costs are sunk."
+},
+{
+"id": "micro-f3db0ea8",
+"s": "micro",
+"t": "Part 3 Costs & Firms",
+"u": null,
+"q": "True or false?\nWith free entry and exit, identical firms and constant input prices, the long-run market supply is perfectly elastic at p = ACmin.",
+"a": "TRUE\nEntry and exit drive the price to ACmin."
+},
+{
+"id": "micro-f814e5af",
+"s": "micro",
+"t": "Part 3 Costs & Firms",
+"u": null,
+"q": "True or false?\nEx-ante fixed costs can become ex-post sunk costs.",
+"a": "TRUE\nE.g. rent for a hall: avoidable before signing, due after signing."
+},
+{
+"id": "micro-4bd957fb",
+"s": "micro",
+"t": "Part 1 Methodology & Trade",
+"u": null,
+"q": "Münchhausen trilemma\n\n(Part 1 Methodology & Trade)",
+"a": "Every proof needs another provable statement. There are exactly three unsatisfactory ways out: infinite regress (proof after proof forever), circularity (statement and proof support each other), dogmatism (stop at an unproven starting point; in practice the only workable option)."
+},
+{
+"id": "micro-119c4cbd",
+"s": "micro",
+"t": "Part 1 Methodology & Trade",
+"u": null,
+"q": "Theory (Kolmar's definition)\n\n(Part 1 Methodology & Trade)",
+"a": "A broad conceptual approach making reasonable conjectures about causal relationships. \"Reasonable\", not \"true\": scientists agree on which methods and procedures are acceptable."
+},
+{
+"id": "micro-90db5c90",
+"s": "micro",
+"t": "Part 2.2 Externalities & Goods",
+"u": null,
+"q": "Four types of externalities (definitions)\n\n(Part 2.2 Externalities & Goods)",
+"a": "Negative in production: internalizing would increase the opportunity costs of production (e.g. pollution).\nPositive in production: internalizing would reduce them (e.g. bees pollinating fruit trees).\nPositive in consumption: increases the value of others' consumption (e.g. vaccination, house upkeep).\nNegative in consumption: reduces it (e.g. garden noise)."
+},
+{
+"id": "micro-0b8372da",
+"s": "micro",
+"t": "Part 2.2 Externalities & Goods",
+"u": null,
+"q": "Four types of goods (definitions)\n\n(Part 2.2 Externalities & Goods)",
+"a": "Private: rival + excludable (apple).\nClub: non-rival + excludable (Netflix, a lecture).\nCommon: rival + non-excludable (ocean fish).\nPublic: non-rival + non-excludable (national defence)."
+},
+{
+"id": "micro-a5c6d64f",
+"s": "micro",
+"t": "Part 2.2 Externalities & Goods",
+"u": null,
+"q": "Market for lemons (Akerlof)\n\n(Part 2.2 Externalities & Goods)",
+"a": "Asymmetric information: the seller knows the quality, the buyer doesn't. Buyers pay only an average price, so good sellers leave and the market unravels to low quality (used cars, insurance)."
+},
+{
+"id": "micro-73d747aa",
+"s": "micro",
+"t": "Part 2.2 Externalities & Goods",
+"u": null,
+"q": "Double dividend\n\n(Part 2.2 Externalities & Goods)",
+"a": "A CO₂ tax (1) reduces an externality and (2) its revenue can replace other distortionary taxes at constant total revenue."
+},
+{
+"id": "micro-c84dd74d",
+"s": "micro",
+"t": "Part 3 Costs & Firms",
+"u": null,
+"q": "Production function vs. cost function\n\n(Part 3 Costs & Firms)",
+"a": "Production function: the maximum output from given inputs (given the technology).\nCost function: the minimum cost of producing y at given factor prices; with one input, it is the inverse of the production function times the factor price."
+},
+{
+"id": "micro-3986908c",
+"s": "micro",
+"t": "Part 3 Costs & Firms",
+"u": null,
+"q": "Natural monopoly\n\n(Part 3 Costs & Firms)",
+"a": "When average costs fall over the whole relevant output range (e.g. C = F + c·y with F > 0), one firm can supply the market most cheaply."
+},
+{
+"id": "micro-77e73347",
+"s": "micro",
+"t": "4 Formulas & Rules",
+"u": null,
+"q": "Opportunity cost of good A in a linear PPF (with time per unit tA, tB)?",
+"a": "OC of 1 unit of A = tA / tB units of B (= the absolute slope of the PPF with A on the horizontal axis). Lower OC = comparative advantage."
+},
+{
+"id": "micro-a770eed8",
+"s": "micro",
+"t": "4 Formulas & Rules",
+"u": null,
+"q": "Autarky consumption with a fixed ratio y1 = k·y2 and PPF x1 = a − b·x2?",
+"a": "Set x = y and substitute: k·y2 = a − b·y2, so y2 = a/(k + b), y1 = k·y2."
+},
+{
+"id": "micro-5567b1fc",
+"s": "micro",
+"t": "4 Formulas & Rules",
+"u": null,
+"q": "Price elasticity of demand: the formula (marginal and discrete)?",
+"a": "ε = (dx/dp)·(p/x); discrete: (Δx/x)/(Δp/p).\n|ε| > 1 elastic, |ε| < 1 inelastic, 0 perfectly inelastic, −∞ perfectly elastic."
+},
+{
+"id": "micro-9f169781",
+"s": "micro",
+"t": "4 Formulas & Rules",
+"u": null,
+"q": "Income elasticity and cross-price elasticity: formulas and what the signs mean?",
+"a": "Income: (∂x/∂b)·(b/x): > 0 normal, inferior.\nCross-price: (∂xi/∂pk)·(pk/xi): > 0 substitutes, complements.\nOwn price: > 0 Giffen, ordinary."
+},
+{
+"id": "micro-51042817",
+"s": "micro",
+"t": "4 Formulas & Rules",
+"u": null,
+"q": "How do you get from a demand function x(p) to the inverse demand P(x) (and back)?",
+"a": "Solve for p. E.g. x = 1600 − 2p gives P(x) = 800 − x/2. Inverse demand = marginal willingness to pay; inverse supply Q(y) = marginal willingness to sell."
+},
+{
+"id": "micro-1889a3cb",
+"s": "micro",
+"t": "4 Formulas & Rules",
+"u": null,
+"q": "Consumer surplus and producer surplus with linear curves?\n\n(Part 2.1)",
+"a": "Triangles: CS = ½·(pmax − p*)·x*, where pmax = the demand intercept.\nPS = ½·(p* − pmin)·x*, where pmin = the supply intercept.\nW = CS + PS."
+},
+{
+"id": "micro-cb95674f",
+"s": "micro",
+"t": "4 Formulas & Rules",
+"u": null,
+"q": "Market demand and supply from individual curves?\n\n(Part 2.1)",
+"a": "Horizontal sum: add quantities at each price, x(p) = Σ xj(p). Careful with kinks where a buyer or seller drops out (check which segments are active)."
+},
+{
+"id": "micro-bf8282ac",
+"s": "micro",
+"t": "4 Formulas & Rules",
+"u": null,
+"q": "Quantity tax t on sellers: how do you compute the new equilibrium?",
+"a": "Perceived supply: replace p by (pD − t) in y(p). Solve x(pD) = y(pD − t). Then pS = pD − t, revenue T = t·xt, deadweight loss = ½·t·(x* − xt)."
+},
+{
+"id": "micro-302d7380",
+"s": "micro",
+"t": "4 Formulas & Rules",
+"u": null,
+"q": "Share of a tax borne by buyers vs sellers (in terms of elasticities)?",
+"a": "Buyers: εy / (εy + |εx|). Sellers: |εx| / (εy + |εx|). The less elastic side bears more."
+},
+{
+"id": "micro-685c2505",
+"s": "micro",
+"t": "4 Formulas & Rules",
+"u": null,
+"q": "Negative externality q per unit: how do you find the efficient quantity?",
+"a": "Social MC = Q(y) + q, so the internalized supply ỹ(p) = y(p − q). Solve x(p) = ỹ(p). Pigou tax t = q, or cap = xP (permit price = pD − Q(xP) = q)."
+},
+{
+"id": "micro-8caa0b94",
+"s": "micro",
+"t": "4 Formulas & Rules",
+"u": null,
+"q": "Welfare loss of an externality (linear case)?\n\n(Part 2.2)",
+"a": "ΔW = ½·(x* − xP)·q: the triangle between social MC and demand from xP to x*."
+},
+{
+"id": "micro-7b93f757",
+"s": "micro",
+"t": "4 Formulas & Rules",
+"u": null,
+"q": "Coase bargaining: how do you find the outcome and the payment range?",
+"a": "1. The efficient choice maximizes the joint profit (independent of rights).\n2. Without a deal, the right-holder chooses their own optimum.\n3. Payment range: between the payer's gain and the receiver's loss from moving to the efficient choice.\n4. Value of clear rights = joint profit (efficient) − joint profit (no rights)."
+},
+{
+"id": "micro-02ae883c",
+"s": "micro",
+"t": "4 Formulas & Rules",
+"u": null,
+"q": "Cost concepts: AC, AVC, AFC, MC?\n\n(Part 3.1)",
+"a": "AC = C/y, AVC = VC/y, AFC = F/y, MC = C′(y). VC = C − F. AC = AVC + AFC."
+},
+{
+"id": "micro-b0dc8bf7",
+"s": "micro",
+"t": "4 Formulas & Rules",
+"u": null,
+"q": "How do you find ACmin?\n\n(Part 3.1)",
+"a": "Either set MC = AC or set dAC/dy = 0. E.g. C = F + y² gives F/y + y minimal at y = √F, ACmin = 2√F."
+},
+{
+"id": "micro-a12f1a49",
+"s": "micro",
+"t": "4 Formulas & Rules",
+"u": null,
+"q": "Profit maximization of a price taker, and the firm's supply?",
+"a": "p = MC(y), so y(p) = MC⁻¹(p), valid where p ≥ AVCmin (short run) or p ≥ ACmin (long run); else 0."
+},
+{
+"id": "micro-71550030",
+"s": "micro",
+"t": "4 Formulas & Rules",
+"u": null,
+"q": "Producer surplus vs profit of a firm?\n\n(Part 3.1)",
+"a": "PS = R − VC; π = R − C = PS − F (for y > 0). In the long-run equilibrium π = 0 and PS = F."
+},
+{
+"id": "micro-6b7017d5",
+"s": "micro",
+"t": "4 Formulas & Rules",
+"u": null,
+"q": "Long-run equilibrium with free entry: price, firm output, number of firms?",
+"a": "p = ACmin; each firm produces y at ACmin; n = x(ACmin) / ymin (market demand at that price ÷ output per firm)."
+},
+{
+"id": "micro-4e60251e",
+"s": "micro",
+"t": "4 Formulas & Rules",
+"u": null,
+"q": "Market supply with n identical firms in the short run?\n\n(Part 3.1)",
+"a": "y(p) = n·yᵢ(p). E.g. 3 firms with yᵢ = p give y = 3p."
+},
+{
+"id": "micro-af2513f1",
+"s": "micro",
+"t": "5 Calculations",
+"u": null,
+"q": "Paper firm: π₁(x) = 6,000x − x², wastewater x ≤ 2,000. Fisherman: π₂(y) = 5,000y − y², with y = 2,000 − x.\n1.1 Is there an externality, and who causes it?\n1.2 Firm 1 holds the right, no transaction costs: which x is agreed?\n1.3 The fisherman holds the right: sum of profits?\n1.4 Rights unclear: monetary value of the externality?",
+"a": "1.1 Official answer: \"this cannot be determined with the information given so far\". Whether the interdependency is internalized depends on property rights and transaction costs, which aren't specified yet.\n1.2 Maximize the joint profit: d/dx [6000x − x² + 5000(2000−x) − (2000−x)²] = 5000 − 4x = 0, so x = 1,250. (Coase: the same x whoever holds the right.)\n1.3 π₁ = 6000·1250 − 1250² = 5,937,500; y = 750, π₂ = 3,750,000 − 562,500 = 3,187,500. Sum = 9,125,000 (\"none of the above\").\n1.4 Unclear rights: firm 1 maximizes alone, 6000 − 2x = 0 gives x = 3000 > 2000, so x = 2000, y = 0. Sum = 8,000,000. Value = 9,125,000 − 8,000,000 = 1,125,000."
+},
+{
+"id": "micro-ae2805bf",
+"s": "micro",
+"t": "5 Calculations",
+"u": null,
+"q": "Time (h) per kg: Anna tomatoes 4, pears 2; Beat tomatoes γ, pears 3. Each has 12 h. Consumption ratio 1:1.\n2.1 Anna's max tomatoes? 2.2 Beat's PPF? 2.3 For which γ does Anna have a comparative advantage in pears? 2.4 Beat's autarky consumption? 2.5 (γ > 9) Trade surplus? 2.6 Who produces what?",
+"a": "2.1 12/4 = 3.\n2.2 γxT + 3xP = 12, so xT = (12 − 3xP)/γ.\n2.3 OC of 1 kg pears: Anna 2/4 = ½ T, Beat 3/γ T. Anna cheaper if ½ γ .\n2.4 γy + 3y = 12, so y = 12/(3+γ).\n2.5 γ > 9: Beat has the CA in pears. Anna makes only tomatoes (3); Beat makes 4 pears max, so he must also make t tomatoes: 3 + t = (12 − γt)/3, t = 3/(3+γ). Total each = 3 + 3/(3+γ). Autarky total = 2 + 12/(3+γ). Δ = (γ − 6)/(3+γ).\n2.6 Anna exclusively produces tomatoes (Beat produces both)."
+},
+{
+"id": "micro-bf39fa44",
+"s": "micro",
+"t": "5 Calculations",
+"u": null,
+"q": "Each firm: C(y) = 8 + ½y² for y > 0. Demand x(p) = 72 − p.\n4.1 Short-run supply of a firm? 4.2 Three licensed price-taking firms: PS in equilibrium? 4.3 Free entry and exit: number of firms in the long run?",
+"a": "4.1 MC = y = p, and AVC = y/2 has its minimum at 0, so yᵢ(p) = p.\n4.2 Market supply 3p = 72 − p, so p = 18, each y = 18. PS per firm = R − VC = 324 − 162 = 162; total 486.\n4.3 AC = 8/y + y/2, minimal where 8/y² = ½, i.e. y = 4, ACmin = 4. p = 4: demand 68, so n = 68/4 = 17."
+},
+{
+"id": "micro-6e05e739",
+"s": "micro",
+"t": "5 Calculations",
+"u": null,
+"q": "Country A: PA(x) = 150 − x/5, QA(y) = 62 + y/3. Country B: xB = 100 − p, yB = −80 + p.\n1.1 p*A? 1.2 PSA? 1.3 x*B? 1.4 Integrated market: consumer surplus?",
+"a": "1.1 150 − x/5 = 62 + x/3 gives (8/15)x = 88, x = 165, so p*A = 117.\n1.2 PS = ½·(117 − 62)·165 = 4,537.5.\n1.3 100 − p = −80 + p gives p = 90, x*B = 10.\n1.4 Write A as x = 750 − 5p and y = 3p − 186. Trying p ∈ [80, 100] gives p = 111.6 > 100, so B's buyers drop out: 750 − 5p = 4p − 266, p = 1016/9 ≈ 112.89. Only A buys: x ≈ 185.56. CS = ½·(150 − 112.89)·185.56 ≈ 3,443.09.\nTrap: always check which demand/supply segments are active!"
+},
+{
+"id": "micro-2838047d",
+"s": "micro",
+"t": "5 Calculations",
+"u": null,
+"q": "A: x₁ = 12 − αx₂; B: x₁ = β − 3x₂. Both consume y₁ = 3y₂.\n3.1 A's max of good 2? 3.2 B's OC of good 1? 3.3 A's autarky consumption of good 1? With α = β = 6: 3.4 A's production of good 2? 3.5 B's production of good 1? 3.6 Extra good 2 vs autarky?",
+"a": "3.1 x₁ = 0, so 12/α. 3.2 1 unit of good 1 costs 1/3 unit of good 2.\n3.3 y₁ = 12 − α·y₁/3, so y₁ = 36/(3+α).\n3.4–3.5 α = β = 6: OC of good 2 is 6 (A) vs 3 (B), so B specializes in good 2: B produces 0 of good 1, 2 units of good 2. A: 12 − 6a = 3(2 + a), so a = 2/3 units of good 2.\n3.6 Autarky good 2: A 4/3 + B 1 = 7/3. Trade: 2 + 2/3 = 8/3. Δ = 1/3."
+},
+{
+"id": "micro-84f0a602",
+"s": "micro",
+"t": "5 Calculations",
+"u": null,
+"q": "Demand x(p) = 1600 − 2p, supply y(p) = 2p. Find p*, x*, the elasticity at p*, CS, PS, W. Then demand becomes 2000 − 2p: new equilibrium?",
+"a": "p* = 400, x* = 800; ε = −2·400/800 = −1; CS = PS = 160,000; W = 320,000. New: p* = 500, x* = 1000."
+},
+{
+"id": "micro-ec42ee56",
+"s": "micro",
+"t": "5 Calculations",
+"u": null,
+"q": "x(p) = 4 − p, y(p) = −2 + 2p, quantity tax t = 1 on sellers. Find p*, the elasticities, pD, pS, the burden shares and xt.",
+"a": "p* = 2, x* = 2; εx = −1, εy = 2. ỹ = −4 + 2pD, so pD = 8/3, pS = 5/3. Consumers bear ⅔, producers ⅓ (= εy/(εy+|εx|)). xt = 4/3."
+},
+{
+"id": "micro-644fe36d",
+"s": "micro",
+"t": "5 Calculations",
+"u": null,
+"q": "x(p) = 1100 − p, y(p) = −100 + p, external damage q = 400 per unit. Find the market outcome, the efficient outcome, the welfare loss, and the right tax or cap.",
+"a": "Market: p = 600, x = 500. Social MC: ỹ = −500 + p, so pD = 800, xP = 300. WP = 90,000; ΔW = 40,000; Wmarket = 50,000. Tax t = 400 (pS = 400) or a cap of 300 permits (permit price 400)."
+},
+{
+"id": "micro-2dbcb076",
+"s": "micro",
+"t": "5 Calculations",
+"u": null,
+"q": "Profits Fast & Loud / Belle Vue: 0 flights 0 / 5,400; 1 flight 7,750 / 3,000; 2 flights 8,000 / 2,100. Efficient number of flights? Outcomes with no rights, with BV holding the right, with F&L holding the right? Value of clear rights?",
+"a": "Joint profit 5,400 / 10,750 / 10,100, so 1 flight. No rights: 2 flights. BV's right: 1 flight, F&L pays 2,400–7,750. F&L's right: 1 flight, BV pays 250–900. Value of clear rights = 650."
+},
+{
+"id": "micro-902c204e",
+"s": "micro",
+"t": "5 Calculations",
+"u": null,
+"q": "C(y) = 1 + y² (F = 1). Give MC, AC, ACmin, and the short- and long-run supply.",
+"a": "MC = 2y, AC = 1/y + y, AVC = y. ACmin at y = 1: 2. Supply y = p/2: long run for p ≥ 2, short run (F sunk) for p ≥ 0."
+},
+{
+"id": "micro-72426d0e",
+"s": "micro",
+"t": "5 Calculations",
+"u": null,
+"q": "x(p) = 100 − 2p. Price elasticity at p = 20?\n\n(Quick drill)",
+"a": "x = 60; ε = −2·20/60 = −⅔ (inelastic)."
+},
+{
+"id": "micro-1f09156d",
+"s": "micro",
+"t": "5 Calculations",
+"u": null,
+"q": "x(p) = 60 − p, y(p) = 2p. Equilibrium, CS and PS?\n\n(Quick drill)",
+"a": "60 − p = 2p, so p* = 20, x* = 40. CS = ½·(60 − 20)·40 = 800; PS = ½·20·40 = 400; W = 1,200."
+},
+{
+"id": "micro-ed9b412e",
+"s": "micro",
+"t": "5 Calculations",
+"u": null,
+"q": "x(p) = 60 − p, y(p) = 2p, tax t = 3 on sellers. pD, pS, shares, deadweight loss?",
+"a": "60 − pD = 2(pD − 3), so pD = 22, pS = 19, xt = 38. Buyers bear 2/3 (= 2), sellers 1/3 (= 1). DWL = ½·3·2 = 3."
+},
+{
+"id": "micro-484a7c81",
+"s": "micro",
+"t": "5 Calculations",
+"u": null,
+"q": "C(y) = 16 + y². ACmin? Long-run price? With demand x = 100 − p, how many firms?",
+"a": "AC = 16/y + y, minimal at y = 4: ACmin = 8, so p = 8. Demand 92, so n = 92/4 = 23."
+},
+{
+"id": "micro-ccacab7e",
+"s": "micro",
+"t": "5 Calculations",
+"u": null,
+"q": "C(y) = 9 + y² and p = 10. Firm output, profit, producer surplus?",
+"a": "p = 2y, so y = 5. R = 50, C = 34, so π = 16; PS = R − VC = 50 − 25 = 25 (= π + F)."
+},
+{
+"id": "micro-afe2a15a",
+"s": "micro",
+"t": "5 Calculations",
+"u": null,
+"q": "Ann needs 2 h per kg of bread, 4 h per kg of cheese; Bill 6 h and 3 h. Who has the comparative advantage in what?",
+"a": "OC of 1 kg bread: Ann 2/4 = ½ cheese, Bill 6/3 = 2 cheese. So Ann → bread, Bill → cheese (his OC of cheese = ½ bread < Ann's 2)."
+},
+{
+"id": "micro-0e154adb",
+"s": "micro",
+"t": "6 Diagrams",
+"u": null,
+"q": "Circular flow diagram\nCircular flow diagram: name the four flows between households and firms. (all labels hidden)",
+"a": "Money cycle (red): factor income (firms → households), consumer spending (households → firms)\nGoods cycle (blue): labour, land, capital (households → firms), goods and services (firms → households)\nIt isolates the exchange in goods and factor markets, abstracting from the state, banks and the rest of the world."
+},
+{
+"id": "micro-bff2fc31",
+"s": "micro",
+"t": "6 Diagrams",
+"u": null,
+"q": "Four boundary cases of goods\nClassification of goods: name the two dimensions and the four types of good. (all labels hidden)",
+"a": "Columns: rival / non-rival in consumption (reach). Rows: excludable / non-excludable (exclusion costs).\nPrivate good (rival, excludable): e.g. an apple, markets work well\nClub good (non-rival, excludable): e.g. Netflix, a lecture\nCommon good (rival, non-excludable): e.g. ocean fish, oxygen\nPublic good (non-rival, non-excludable): e.g. national defence"
+},
+{
+"id": "micro-75feb456",
+"s": "micro",
+"t": "6 Diagrams",
+"u": null,
+"q": "Comparative advantage & specialization\nExplain how Ann and Bill gain from specializing along comparative advantage.",
+"a": "Opportunity costs: Ann: 1 kg pears costs ½ kg tomatoes; Bill: 1 kg pears costs 2 kg tomatoes. So Ann has the comparative advantage in pears, Bill in tomatoes (½ kg pears per kg tomatoes vs. Ann's 2).\nSpecialization: Ann −12 T, +24 P; Bill +24 T, −12 P. Total: +12 kg tomatoes and +12 kg pears, gains from trade to share.\nKey point: comparative, not absolute, advantage decides who specializes in what (Ricardo). Even someone better at everything gains from trade."
+},
+{
+"id": "micro-3acb0a48",
+"s": "micro",
+"t": "6 Diagrams",
+"u": null,
+"q": "Price controls & welfare loss\nExplain what price ceilings and floors do to the market and to welfare.",
+"a": "Price ceiling (p̄ excess demand. Price floor (p > p*, e.g. minimum wage): excess supply.\nBoth cut the traded quantity to x̄ B = welfare loss (mutually beneficial trades not made).\nToo little is also traded under a tax (unless demand is perfectly inelastic) or a monopoly. Too much is traded with negative externalities."
+},
+{
+"id": "micro-cdcf5cb1",
+"s": "micro",
+"t": "6 Diagrams",
+"u": null,
+"q": "Tax / tariff incidence\nExplain how a quantity tax or tariff works in the market diagram and who bears it.",
+"a": "The tax shifts the supply curve perceived by consumers up by t: pD = pS + t. Quantity falls xt t; deadweight loss ΔW > 0.\nIncidence: the burden is shared inversely to elasticities; the less elastic side bears more. Buyers' share = εy / (εy + |εx|).\nPolar cases: perfectly elastic demand means producers bear everything; perfectly inelastic demand means consumers bear everything (and ΔW = 0). Who legally pays doesn't matter.\nLecture example: consumers bear ⅔ of the tariff; Yale Budget Lab: 61–80% of the 2025 US tariffs are borne by US buyers."
+},
+{
+"id": "micro-4360a745",
+"s": "micro",
+"t": "6 Diagrams",
+"u": null,
+"q": "Negative externality (CO₂ market)\nExplain the externality diagram: why is M inefficient and where is the welfare loss?",
+"a": "Private supply y(p) ignores the external damage q per unit. Social marginal cost = private MC + q, i.e. the internalized supply ỹ(p) lies q higher.\nM (night-watchman equilibrium): p = 600, x = 500, overuse. P (Pareto-efficient): pD = 800, x = 300.\nWelfare loss = grey triangle between x = 300 and 500, where marginal willingness to pay 40,000.\nFix: carbon tax t = q or a cap of 300 permits (permit price = 400)."
+},
+{
+"id": "micro-1921033d",
+"s": "micro",
+"t": "6 Diagrams",
+"u": null,
+"q": "Marginal and average costs\nExplain why MC cuts AC at its minimum, using the example C(y) = 1 + y².",
+"a": "AC(y) = 1/y + y, MC(y) = 2y. If MC , the next unit pulls the average down; if MC > AC, it pulls it up. So MC = AC exactly at ACmin.\nExample: 2y = 1/y + y gives ȳ = 1, ACmin = 2.\nThis matters for supply: in the long run firms produce only if p ≥ ACmin."
+},
+{
+"id": "micro-b4a5a614",
+"s": "micro",
+"t": "6 Diagrams",
+"u": null,
+"q": "From cost curves to supply\nExplain how a competitive firm's short-run and long-run supply curves follow from its cost curves.",
+"a": "Profit max: p = MC(y), so supply = MC⁻¹(p) (the rising part of MC).\nShort run (some costs sunk): produce if p ≥ AVCmin, else 0. Staying in at a loss can pay because sunk costs are lost anyway.\nLong run (all costs avoidable): produce if p ≥ ACmin, else 0.\nMarket: free entry and exit push p to ACmin, so zero economic profit (but PS = F)."
+}
+]

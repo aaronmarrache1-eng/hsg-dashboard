@@ -1,0 +1,506 @@
+[
+ {
+  "id": "acc-1860c71b",
+  "s": "acc",
+  "t": "L1–2 Cash book, P&L, double entry",
+  "u": "acc-s01",
+  "q": "Why is a simple cash book not enough once a business grows?",
+  "a": "With many, diverse transactions it becomes hard to read and to see where the business makes or loses money. Double-entry bookkeeping records every transaction with its cash effect AND its profit effect."
+ },
+ {
+  "id": "acc-645bf6b8",
+  "s": "acc",
+  "t": "L1–2 Cash book, P&L, double entry",
+  "u": "acc-s01",
+  "q": "Double-entry bookkeeping: what are the two 'sides of the medal' of a transaction?",
+  "a": "Cash effect (money in/out: a payment) and profit effect (value created or used, regardless of payment)."
+ },
+ {
+  "id": "acc-8a3cf890",
+  "s": "acc",
+  "t": "L1–2 Cash book, P&L, double entry",
+  "u": "acc-s01",
+  "q": "What is the structure of a booking entry?",
+  "a": "Account where the amount goes to the LEFT side / account where it goes to the RIGHT side, amount.\nExample: Cash / Sales from services 100."
+ },
+ {
+  "id": "acc-3567d5c5",
+  "s": "acc",
+  "t": "L1–2 Cash book, P&L, double entry",
+  "u": "acc-s01",
+  "q": "Tip from the course: how do you find the right booking entry?",
+  "a": "Think about cash (or bank) first: more cash → cash on the left, less cash → cash on the right. Then find the best second account."
+ },
+ {
+  "id": "acc-57e94619",
+  "s": "acc",
+  "t": "L1–2 Cash book, P&L, double entry",
+  "u": "acc-s01",
+  "q": "What is the chart of accounts, and is it given in the exam?",
+  "a": "The 'dictionary' of the accounting language: the list and grouping of all accounts. Yes, it is provided in the exam (appendix 1 of the reader). Use account NAMES, not numbers."
+ },
+ {
+  "id": "acc-098ed1ca",
+  "s": "acc",
+  "t": "L1–2 Cash book, P&L, double entry",
+  "u": "acc-s01",
+  "q": "What is a T-account?",
+  "a": "The graphical form of an account: it collects all increases and decreases during the period (e.g. a year). At year end its balance goes into the statements."
+ },
+ {
+  "id": "acc-64476436",
+  "s": "acc",
+  "t": "L1–2 Cash book, P&L, double entry",
+  "u": "acc-s01",
+  "q": "Statement of profit or loss: what does it show, and for what time?",
+  "a": "All balances of the expense and revenue accounts for a DURATION (e.g. 1 year). It starts at 0 every year."
+ },
+ {
+  "id": "acc-a0bc8780",
+  "s": "acc",
+  "t": "L1–2 Cash book, P&L, double entry",
+  "u": "acc-s01",
+  "q": "P&L in T-account format vs reporting format: what is each good for?",
+  "a": "T-account format: analysing expense types (e.g. cost savings). Reporting format: summarised business view, for comparing businesses."
+ },
+ {
+  "id": "acc-2e0f1105",
+  "s": "acc",
+  "t": "L1–2 Cash book, P&L, double entry",
+  "u": "acc-s01",
+  "q": "How are revenues structured in the chart of accounts?",
+  "a": "Operating (core business, accounts 3000–3999; plus financial and accessory) vs non-operating / extraordinary. Separate revenue accounts per offering allow decisions at the right level of detail."
+ },
+ {
+  "id": "acc-757641b4",
+  "s": "acc",
+  "t": "L1–2 Cash book, P&L, double entry",
+  "u": "acc-s01",
+  "q": "Name the 4 account types and the side on which each INCREASES.",
+  "a": "Assets: left. Liabilities & equity: right. Expenses: left. Revenues: right."
+ },
+ {
+  "id": "acc-bf43f659",
+  "s": "acc",
+  "t": "L1–2 Cash book, P&L, double entry",
+  "u": "acc-s01",
+  "q": "Why does a left entry mean different things for cash and for revenues?",
+  "a": "Left on cash = more cash. Left on a revenue account = less revenue. Left on expenses = more expenses → same profit effect as less revenue (less profit)."
+ },
+ {
+  "id": "acc-ac62da7e",
+  "s": "acc",
+  "t": "L1–2 Cash book, P&L, double entry",
+  "u": "acc-s01",
+  "q": "Cash vs Bank account vs Receivables from goods and services: what is the difference?",
+  "a": "All three are assets. Cash: small amounts in a safe. Bank account: secured location for larger amounts, transfers within a day. Receivables: a right to collect money from a customer, which turns into bank/cash within the payment terms (e.g. 30 days)."
+ },
+ {
+  "id": "acc-d0bbe8f2",
+  "s": "acc",
+  "t": "L1–2 Cash book, P&L, double entry",
+  "u": "acc-s01",
+  "q": "Statement of financial position vs statement of profit or loss: date or duration?",
+  "a": "Financial position: values AS PER a date (e.g. 31 Dec), so monthly cash levels must not be added up. P&L: for a duration, so monthly revenues can be added up."
+ },
+ {
+  "id": "acc-3d2fc0ec",
+  "s": "acc",
+  "t": "L1–2 Cash book, P&L, double entry",
+  "u": "acc-s01",
+  "q": "Which accounts have an opening balance?",
+  "a": "Asset accounts and liability & equity accounts. The opening balance is last year's closing balance. Expense and revenue accounts start at 0."
+ },
+ {
+  "id": "acc-eafa58ae",
+  "s": "acc",
+  "t": "L1–2 Cash book, P&L, double entry",
+  "u": "acc-s01",
+  "q": "How many basic types of transaction exist, and why?",
+  "a": "16: 4 account types × a left and a right side."
+ },
+ {
+  "id": "acc-89c2cf26",
+  "s": "acc",
+  "t": "L1–2 Cash book, P&L, double entry",
+  "u": "acc-s01",
+  "q": "Year-end closing: where does the profit go?",
+  "a": "From the statement of profit or loss into the Equity account (booking: Statement of profit or loss / Equity)."
+ },
+ {
+  "id": "acc-0e5fc42d",
+  "s": "acc",
+  "t": "L1–2 Cash book, P&L, double entry",
+  "u": "acc-s01",
+  "q": "Year-end closing booking entries: what do they do?",
+  "a": "They carry the ending balance of every account into the statements: expense and revenue accounts into the P&L, asset and liability/equity accounts into the statement of financial position."
+ },
+ {
+  "id": "acc-08f612cd",
+  "s": "acc",
+  "t": "L1–2 Cash book, P&L, double entry",
+  "u": "acc-s01",
+  "q": "Order of a company crisis according to the lecture?",
+  "a": "Strategy crisis → profit crisis → cash (liquidity) crisis → possibly bankruptcy."
+ },
+ {
+  "id": "acc-6510c217",
+  "s": "acc",
+  "t": "L1–2 Cash book, P&L, double entry",
+  "u": "acc-s01",
+  "q": "Who is the 'only true source' of profit and cash?",
+  "a": "Customers."
+ },
+ {
+  "id": "acc-b21b5e59",
+  "s": "acc",
+  "t": "L3 Financial position + ratios",
+  "u": "acc-s01",
+  "q": "Investing vs financing: how does each change the statement of financial position?",
+  "a": "Financing makes it LONGER (more assets AND more liabilities/equity). Investing changes the STRUCTURE of assets (e.g. cash → machines)."
+ },
+ {
+  "id": "acc-68083c66",
+  "s": "acc",
+  "t": "L3 Financial position + ratios",
+  "u": "acc-s01",
+  "q": "Good financing should match what?",
+  "a": "The nature of the investment: long-term assets financed with long-term capital, so cash-in from the assets matches cash-out for the financing."
+ },
+ {
+  "id": "acc-f8dd5c34",
+  "s": "acc",
+  "t": "L3 Financial position + ratios",
+  "u": "acc-s01",
+  "q": "Liabilities vs assets, in the lecture's words?",
+  "a": "Liabilities: someone will knock on the door to collect money. Assets: force the company to use them (to serve customers)."
+ },
+ {
+  "id": "acc-843f191a",
+  "s": "acc",
+  "t": "L3 Financial position + ratios",
+  "u": "acc-s01",
+  "q": "Cash ratio I / II / III: what goes on top? (bottom = current liabilities)",
+  "a": "I: cash and cash equivalents (most conservative, right view in a crisis).\nII: cash + receivables (most accurate in normal times).\nIII: all current assets incl. inventory (rather positive view)."
+ },
+ {
+  "id": "acc-13fbafb7",
+  "s": "acc",
+  "t": "L3 Financial position + ratios",
+  "u": "acc-s01",
+  "q": "Equity ratio and debt ratio: formulas?",
+  "a": "Equity ratio = equity / total capital.\nDebt ratio = liabilities / total capital.\n(Debt-to-equity = liabilities / equity.)"
+ },
+ {
+  "id": "acc-d75eddc1",
+  "s": "acc",
+  "t": "L3 Financial position + ratios",
+  "u": "acc-s01",
+  "q": "Why should a company with volatile assets have more equity?",
+  "a": "Only equity can carry risks (losses)."
+ },
+ {
+  "id": "acc-2ce396b3",
+  "s": "acc",
+  "t": "L3 Financial position + ratios",
+  "u": "acc-s01",
+  "q": "Fixed asset coverage: what does it check?",
+  "a": "(Equity + long-term liabilities) / non-current assets. Are long-term assets financed with long-term capital? The lecture calls it the only universally applicable ratio."
+ },
+ {
+  "id": "acc-4ccdef0f",
+  "s": "acc",
+  "t": "L3 Financial position + ratios",
+  "u": "acc-s01",
+  "q": "ROE: formula and question?",
+  "a": "Return on equity = profit / equity. Have the shareholders' funds been invested profitably?"
+ },
+ {
+  "id": "acc-6df41f66",
+  "s": "acc",
+  "t": "L3 Financial position + ratios",
+  "u": "acc-s01",
+  "q": "ROA: formula and question?",
+  "a": "Return on assets = profit / total assets. Does the company use its assets profitably? Mainly for comparisons within one company."
+ },
+ {
+  "id": "acc-eb916b12",
+  "s": "acc",
+  "t": "L3 Financial position + ratios",
+  "u": "acc-s01",
+  "q": "ROS (profit margin): formula?",
+  "a": "Return on sales = profit / sales. How much profit is left from every franc of sales. A key ratio because it is quick to calculate."
+ },
+ {
+  "id": "acc-787e6911",
+  "s": "acc",
+  "t": "L3 Financial position + ratios",
+  "u": "acc-s01",
+  "q": "Gross margin: formula, and why is it key for traders?",
+  "a": "Gross profit / net sales. It shows the share left after material/goods cost, i.e. the value contribution of a trading company."
+ },
+ {
+  "id": "acc-e6b470e8",
+  "s": "acc",
+  "t": "L4 Sole proprietorship + trading",
+  "u": "acc-s02",
+  "q": "Sole proprietorship: what is the entrepreneur's (owner's) income?",
+  "a": "Not only a salary: the owner's salary + interest on equity + the profit. The tax authority knows this."
+ },
+ {
+  "id": "acc-58ecc787",
+  "s": "acc",
+  "t": "L4 Sole proprietorship + trading",
+  "u": "acc-s02",
+  "q": "What is the Private account in a sole proprietorship?",
+  "a": "It holds the owner's private transactions that affect the business: what the company owes the owner and vice versa. It is a temporary detail account of equity."
+ },
+ {
+  "id": "acc-575ff246",
+  "s": "acc",
+  "t": "L4 Sole proprietorship + trading",
+  "u": "acc-s02",
+  "q": "What happens to the Private account at year end?",
+  "a": "Its balance is booked into Equity, so Private is always 0 after closing."
+ },
+ {
+  "id": "acc-42cdb806",
+  "s": "acc",
+  "t": "L4 Sole proprietorship + trading",
+  "u": "acc-s02",
+  "q": "Equity in a sole proprietorship changes through what?",
+  "a": "Profit (or loss) AND the balance of the Private account."
+ },
+ {
+  "id": "acc-9bca6c8b",
+  "s": "acc",
+  "t": "L4 Sole proprietorship + trading",
+  "u": "acc-s02",
+  "q": "Trading business: name the 3 accounts of the three-account method (no perpetual inventory).",
+  "a": "Inventory of trading goods (asset), Expenses for trading goods, Sales from trading goods."
+ },
+ {
+  "id": "acc-9d05fe85",
+  "s": "acc",
+  "t": "L4 Sole proprietorship + trading",
+  "u": "acc-s02",
+  "q": "Booking: buying trading goods on invoice?",
+  "a": "Expenses for trading goods / Payables from goods and services."
+ },
+ {
+  "id": "acc-2196c2fa",
+  "s": "acc",
+  "t": "L4 Sole proprietorship + trading",
+  "u": "acc-s02",
+  "q": "Booking: selling trading goods on invoice?",
+  "a": "Receivables from goods and services / Sales from trading goods."
+ },
+ {
+  "id": "acc-7746666a",
+  "s": "acc",
+  "t": "L4 Sole proprietorship + trading",
+  "u": "acc-s02",
+  "q": "Year end: you bought MORE goods than you sold. Booking?",
+  "a": "Inventory increases: Inventory of trading goods / Expenses for trading goods (amount = increase in inventory). If inventory decreases, it is the reverse."
+ },
+ {
+  "id": "acc-014ec75f",
+  "s": "acc",
+  "t": "L4 Sole proprietorship + trading",
+  "u": "acc-s02",
+  "q": "'Expenses for trading goods' has 2 balances. Which?",
+  "a": "Before the inventory booking: purchasing value of PURCHASED goods. After it: purchasing value of SOLD goods."
+ },
+ {
+  "id": "acc-7afd67f6",
+  "s": "acc",
+  "t": "L4 Sole proprietorship + trading",
+  "u": "acc-s02",
+  "q": "Gross income (gross profit) in trading: formula?",
+  "a": "Net sales from trading goods − purchasing value of sold goods."
+ },
+ {
+  "id": "acc-311623f6",
+  "s": "acc",
+  "t": "L4 Sole proprietorship + trading",
+  "u": "acc-s02",
+  "q": "Margin vs mark-up: formulas?",
+  "a": "Margin = gross profit / net sales.\nMark-up = gross profit / purchasing value of sold goods.\nMark-up is always the higher %."
+ },
+ {
+  "id": "acc-9884001c",
+  "s": "acc",
+  "t": "L4 Sole proprietorship + trading",
+  "u": "acc-s02",
+  "q": "20% margin = what mark-up? How do you convert?",
+  "a": "25%. Mark-up = margin / (1 − margin). Margin = mark-up / (1 + mark-up)."
+ },
+ {
+  "id": "acc-7131d022",
+  "s": "acc",
+  "t": "L4 Sole proprietorship + trading",
+  "u": "acc-s02",
+  "q": "Where is mark-up used, and where margin?",
+  "a": "Mark-up mainly in the US, margin in Europe. Same message, different maths."
+ },
+ {
+  "id": "acc-0b6b9acd",
+  "s": "acc",
+  "t": "L5 Payments + production",
+  "u": "acc-s03",
+  "q": "Credit card payment from a customer: how many bookings, and when?",
+  "a": "Three. 1) At the sale: receivable against the card company / Sales. 2)+3) When the bank statement arrives (same day): bank gets the net amount and the card fee is booked as an expense, both against that receivable."
+ },
+ {
+  "id": "acc-34375bca",
+  "s": "acc",
+  "t": "L5 Payments + production",
+  "u": "acc-s03",
+  "q": "What is the Swiss anticipatory withholding tax?",
+  "a": "35% tax withheld on financial income such as bank interest. The bank must split the payment: 65% to the account, 35% to the tax authority, which the company can reclaim (a receivable)."
+ },
+ {
+  "id": "acc-3f98d0d9",
+  "s": "acc",
+  "t": "L5 Payments + production",
+  "u": "acc-s03",
+  "q": "Booking: bank interest of 100 credited (Swiss withholding tax).",
+  "a": "Bank account / Financial income 65\nWithholding tax receivable / Financial income 35."
+ },
+ {
+  "id": "acc-048a8e09",
+  "s": "acc",
+  "t": "L5 Payments + production",
+  "u": "acc-s03",
+  "q": "Production vs trading business: what is the big difference?",
+  "a": "Production ADDS value by working on material (labour, machine time), which takes time. So there are extra accounts: material, (semi-)finished goods, own work."
+ },
+ {
+  "id": "acc-34ebaef4",
+  "s": "acc",
+  "t": "L5 Payments + production",
+  "u": "acc-s03",
+  "q": "Material vs supplies?",
+  "a": "Material becomes part of the end product. Supplies help the product or the process."
+ },
+ {
+  "id": "acc-676e8173",
+  "s": "acc",
+  "t": "L5 Payments + production",
+  "u": "acc-s03",
+  "q": "Year end: inventory of (semi-)finished goods went UP. Booking and effect?",
+  "a": "Inventory of (semi-)finished goods / Change in inventory of (semi-)finished goods. It increases revenues (value created) but is not a sale yet."
+ },
+ {
+  "id": "acc-3faafd50",
+  "s": "acc",
+  "t": "L5 Payments + production",
+  "u": "acc-s03",
+  "q": "Production company builds a machine for itself. Booking?",
+  "a": "Machines / Own work capitalised (a separate revenue account)."
+ },
+ {
+  "id": "acc-112469cc",
+  "s": "acc",
+  "t": "L5 Payments + production",
+  "u": "acc-s03",
+  "q": "What year-end inventory bookings does a production company have?",
+  "a": "One for each inventory (material, semi-finished, finished goods), each booked against its own expense or change-in-inventory account. The other closing entries stay the same."
+ },
+ {
+  "id": "acc-4f292ac2",
+  "s": "acc",
+  "t": "L5 Payments + production",
+  "u": "acc-s03",
+  "q": "What do the assets vs the equity positions of a company reflect?",
+  "a": "Assets reflect the business activities. Equity positions reflect the legal structure."
+ },
+ {
+  "id": "acc-f3e9e3a2",
+  "s": "acc",
+  "t": "L6 Value adjustments",
+  "u": "acc-s04",
+  "q": "Value adjustments: can they increase an asset's value?",
+  "a": "No. Value adjustments only LOWER asset values."
+ },
+ {
+  "id": "acc-6df4cdf3",
+  "s": "acc",
+  "t": "L6 Value adjustments",
+  "u": "acc-s04",
+  "q": "What is depreciation?",
+  "a": "A planned, systematic reduction of an asset's value as it is used. It lowers this year's profit, not the money: the cash left when the machine was bought."
+ },
+ {
+  "id": "acc-08dca1f5",
+  "s": "acc",
+  "t": "L6 Value adjustments",
+  "u": "acc-s04",
+  "q": "Machine CHF 60,000, 5 years, residual value 0, straight line. Yearly depreciation?",
+  "a": "60,000 / 5 = CHF 12,000 per year (same amount every year)."
+ },
+ {
+  "id": "acc-52bdcd95",
+  "s": "acc",
+  "t": "L6 Value adjustments",
+  "u": "acc-s04",
+  "q": "Straight-line vs declining-balance depreciation?",
+  "a": "Straight line: the same amount each year, from (cost − residual) / useful life. Declining balance: a fixed % of the remaining BOOK value, so amounts fall over time."
+ },
+ {
+  "id": "acc-64f3d003",
+  "s": "acc",
+  "t": "L6 Value adjustments",
+  "u": "acc-s04",
+  "q": "Direct vs indirect depreciation booking?",
+  "a": "Direct: Depreciation / Machines (the asset account goes down).\nIndirect: Depreciation / Value adjustment (accumulated depreciation) machines; the asset stays at cost."
+ },
+ {
+  "id": "acc-5d0d4cc0",
+  "s": "acc",
+  "t": "L6 Value adjustments",
+  "u": "acc-s04",
+  "q": "Can a company change its depreciation method freely?",
+  "a": "It is free to choose, but must use the same method for all assets of the same type, and can hardly change it later."
+ },
+ {
+  "id": "acc-b37c1b35",
+  "s": "acc",
+  "t": "L6 Value adjustments",
+  "u": "acc-s04",
+  "q": "Selling a non-current asset: what decides the gain or loss?",
+  "a": "External price (market or agreed selling price) vs internal book value (after depreciation). Usually there is a gain at the end of the life cycle (at least the recycling price)."
+ },
+ {
+  "id": "acc-f0f8cd66",
+  "s": "acc",
+  "t": "L6 Value adjustments",
+  "u": "acc-s04",
+  "q": "Account 'Losses from receivables': what kind of account?",
+  "a": "A revenue account that works as a NEGATIVE revenue: it reduces revenue (its balance is on the opposite side to normal revenues)."
+ },
+ {
+  "id": "acc-60152df6",
+  "s": "acc",
+  "t": "L6 Value adjustments",
+  "u": "acc-s04",
+  "q": "Effective vs suspected payment default: how is each booked?",
+  "a": "Effective (actual loss, e.g. after debt collection): Losses from receivables / Receivables from goods and services.\nSuspected (expected loss): year-end lump-sum value adjustment, Losses from receivables / Value adjustments receivables."
+ },
+ {
+  "id": "acc-6f3d3e18",
+  "s": "acc",
+  "t": "L6 Value adjustments",
+  "u": "acc-s04",
+  "q": "Value adjustment on receivables at year end: what amount do you book?",
+  "a": "Only the CHANGE in expected losses (e.g. from 0 to 965 → book an increase of 965). Like the inventory booking."
+ },
+ {
+  "id": "acc-10b1578c",
+  "s": "acc",
+  "t": "L6 Value adjustments",
+  "u": "acc-s04",
+  "q": "Swiss debt collection: what are the two accounting steps?",
+  "a": "1) Pay the government to start the process. 2) Book whatever the government later sends (partial payment; any rest is a loss, often with a certificate of debt)."
+ }
+]
