@@ -8,7 +8,7 @@
 'use strict';
 const P = window.PLAN;
 const KEY = 'hsgTracker:v1';
-const DEFAULT = { done: {}, logs: [], moved: {}, closed: {}, usedCatch: {}, dropped: {}, moveLog: [], lastReport: null, seenMoves: 0 };
+const DEFAULT = { done: {}, logs: [], moved: {}, closed: {}, usedCatch: {}, dropped: {}, moveLog: [], lastReport: null, seenMoves: 0, reportTo: '', lastSentFor: '' };
 let S;
 try { S = Object.assign(structuredClone(DEFAULT), JSON.parse(localStorage.getItem(KEY) || '{}')); } catch (e) { S = structuredClone(DEFAULT); }
 const save = () => localStorage.setItem(KEY, JSON.stringify(S));
@@ -304,10 +304,41 @@ function openEndDay(d = today) {
     const n = moves.filter(x => x.missed).length;
     sheet(`<h2 style="margin-top:0">${n ? '🔁 Rescheduled' : '🎉 Day closed'}</h2>
       ${n ? `<p class="sub">${n} unfinished block${n > 1 ? 's were' : ' was'} moved:</p>${movesHTML(moves)}` : '<p>Everything done. Nice work!</p>'}
-      <button class="btn wide" style="margin-top:14px" id="endOk">OK</button>`);
+      <button class="btn ok wide" style="margin-top:14px" id="endSend">📤 Send to Claude (updates your calendar)</button>
+      <button class="btn ghost wide" style="margin-top:8px" id="endOk">Not now</button>`);
     $('#endOk').onclick = () => { closeSheet(); render(); };
+    $('#endSend').onclick = () => { closeSheet(); sendDay(d); };
   };
 }
+
+/* ---------------------------------------------------------------- send the day to Claude (e-mail -> calendar sync) */
+// The e-mail goes to the user's own inbox; a scheduled Claude job reads it and moves the Google Calendar blocks
+// to match the dashboard. The address is asked once and kept on this device only (never in the public code).
+function syncBlock() {
+  const done = Object.keys(S.done).filter(id => T[id] && isDone(id)).sort();
+  const mv = Object.fromEntries(Object.entries(S.moved).filter(([id]) => T[id]).map(([id, m]) => [id, `${m.date} ${m.start || ''} ${m.end || ''}`.trim()]));
+  return `HSG-SYNC v1\n${JSON.stringify({ plan: P.version, sent: today, done, mv })}\nEND-HSG-SYNC`;
+}
+function sendDay(d = today) {
+  let to = S.reportTo;
+  if (!to) {
+    to = (prompt('Your e-mail address. The report goes to your own inbox, where Claude picks it up. Saved on this device only.') || '').trim();
+    if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(to)) { toast('No valid e-mail, nothing sent'); return; }
+    S.reportTo = to; save();
+  }
+  const list = (DAYS[d] || []).map(i => T[i]).filter(t => COUNTED(t));
+  const lines = [`HSG dashboard: day report for ${fmt(d, { weekday: 'long', day: 'numeric', month: 'long' })}`, ''];
+  list.forEach(t => lines.push(`${isDone(t.id) ? '✓' : '✗'} ${t.title}`));
+  const mvNew = S.moveLog.filter(x => x.on === today && x.missed);
+  if (mvNew.length) { lines.push('', 'Moved by the dashboard:'); mvNew.forEach(x => lines.push(`- ${T[x.id].title} → ${fmt(x.to)} ${T[x.id].start || ''}`)); }
+  const logs = S.logs.filter(l => l.on === d);
+  if (logs.length) { lines.push('', 'Other work:'); logs.forEach(l => lines.push(`- ${SUB[l.subj]?.short || 'Other'} ${l.min} min: ${l.text}`)); }
+  lines.push('', 'Just tap Send. Claude updates your Google Calendar from this (next run: ~07:30 or ~23:30 Swiss time).', '', syncBlock());
+  S.lastSentFor = d > (S.lastSentFor || '') ? d : S.lastSentFor; save();
+  location.href = window.__lastMail = `mailto:${encodeURIComponent(to)}?subject=${encodeURIComponent('HSG day report ' + today)}&body=${encodeURIComponent(lines.join('\n'))}`;
+  render();
+}
+const unsentDay = () => { const c = Object.keys(S.closed).filter(d => S.closed[d] && d >= P.start && d <= today).sort().pop(); return c && c > (S.lastSentFor || '') ? c : null; };
 
 /* ---------------------------------------------------------------- log other work */
 function openLog(prefSubj = '') {
@@ -357,6 +388,7 @@ function vToday() {
     <div class="bar"><i style="width:${tick.length ? doneN / tick.length * 100 : 0}%"></i></div>
     ${viewDay !== today ? '<div style="text-align:center;margin-top:10px"><button class="btn sm ghost" id="toToday">Back to today</button></div>' : ''}
   </div>
+  ${viewDay === today && unsentDay() ? `<div class="card" style="border-left:5px solid var(--ok)"><b>📤 ${unsentDay() === today ? 'Today' : fmt(unsentDay())} isn't sent to Claude yet</b><p class="small">Send it so Claude moves the unfinished blocks in your Google Calendar too.</p><button class="btn ok wide" id="sendDayBtn">📤 Send to Claude</button></div>` : ''}
   ${viewDay === today && fresh.length ? `<div class="card" style="border-left:5px solid var(--blue)"><div class="row"><b class="grow">🔁 Rescheduled for you (${fresh.length})</b><button class="btn sm ghost" id="seenMv">Got it</button></div>
      <p class="small">Unticked blocks from days you didn't finish were moved automatically:</p>${movesHTML(S.moveLog.slice(S.seenMoves))}</div>` : ''}
   ${od.length ? `<div class="card" style="border-left:5px solid var(--bad)"><b>⏰ Overdue (${od.length})</b>
@@ -366,7 +398,7 @@ function vToday() {
   ${viewDay === today && !closed && tick.length ? '<button class="btn ok wide" style="margin-top:14px" id="endBtn">✅ That\'s all for today</button>' : ''}
   ${viewDay === today && closed ? '<button class="btn ghost wide" style="margin-top:14px" id="endBtn">✅ Day closed — review again</button>' : ''}
   <button class="btn ghost wide" style="margin-top:10px" id="logBtn">📝 I did something else / extra</button>
-  <p class="small" style="text-align:center;margin-top:10px">Tap a task for the exact ecoreps instructions. Anything you don't tick is rescheduled when you close the day, or automatically the next morning.</p>`;
+  <p class="small" style="text-align:center;margin-top:10px">Tap a task for the exact ecoreps instructions. Anything you don't tick is rescheduled when you close the day (or automatically the next morning). Send the day to Claude and your Google Calendar follows.</p>`;
 }
 
 function progBar(done, total, expected, color, big = false) {
@@ -493,6 +525,7 @@ function vLog() {
   <h2>Backup</h2>
   <div class="card"><p class="small">Progress is saved in this browser only. Export a backup now and then, or to move to another device.</p>
     <div class="row"><button class="btn ghost grow" id="exp">⬇️ Export</button><label class="btn ghost grow" style="margin:0">⬆️ Import<input type="file" id="imp" accept=".json" hidden></label></div>
+    <button class="btn ghost wide" style="margin-top:8px" id="mailSet">✉️ Report e-mail: ${S.reportTo ? esc(S.reportTo) : 'not set'} (change)</button>
     <button class="btn ghost wide" style="margin-top:8px" id="unmv">Undo all reschedules (back to the original plan)</button>
     <button class="btn ghost wide" style="margin-top:8px;color:var(--bad)" id="rst">Reset all progress</button>
     <p class="small">Plan version ${esc(P.version)}</p></div>`;
@@ -513,6 +546,7 @@ function render(top = false) {
     $('#nextD').onclick = () => { viewDay = addDays(viewDay, 1); render(true); };
     if ($('#toToday')) $('#toToday').onclick = () => { viewDay = today; render(); };
     if ($('#endBtn')) $('#endBtn').onclick = () => openEndDay(today);
+    if ($('#sendDayBtn')) $('#sendDayBtn').onclick = () => sendDay(unsentDay());
     if ($('#seenMv')) $('#seenMv').onclick = () => { S.seenMoves = S.moveLog.length; save(); render(); };
   }
   if (tab === 'log') {
@@ -525,6 +559,7 @@ function render(top = false) {
     v.querySelectorAll('[data-del]').forEach(b => b.onclick = () => { if (!confirm('Delete this log entry?')) return; S.logs = S.logs.filter(l => l.id !== b.dataset.del); save(); render(); });
     $('#exp').onclick = () => { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([JSON.stringify(S, null, 1)], { type: 'application/json' })); a.download = `hsg-tracker-${today}.json`; a.click(); };
     $('#imp').onchange = e => { const f = e.target.files[0]; if (!f) return; f.text().then(t => { try { const o = JSON.parse(t); if (!o.done) throw 0; localStorage.setItem(KEY, t); location.reload(); } catch (_) { toast('Not a valid backup'); } }); };
+    $('#mailSet').onclick = () => { const v = (prompt('E-mail address for the day reports (saved on this device only):', S.reportTo || '') || '').trim(); if (/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v)) { S.reportTo = v; save(); render(); toast('Saved'); } };
     $('#unmv').onclick = () => { if (confirm('Put every task back on its original day? (Ticks are kept.)')) { S.moved = {}; S.usedCatch = {}; S.moveLog = []; S.seenMoves = 0; save(); location.reload(); } };
     $('#rst').onclick = () => { if (confirm('Delete ALL progress? Export a backup first if unsure.')) { localStorage.removeItem(KEY); location.reload(); } };
   }
