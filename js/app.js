@@ -17,6 +17,7 @@ const save = () => localStorage.setItem(KEY, JSON.stringify(S));
 if (P.replannedOn && S.planVersion !== P.version) {
   Object.assign(S, { moved: {}, usedCatch: {}, dropped: {}, moveLog: [], seenMoves: 0 });
   for (const t of P.tasks) if (t.date && t.date < P.replannedOn) S.closed[t.date] = true;
+  for (const [id, on] of Object.entries(P.preDone || {})) if (!S.done[id] || S.done[id].part) S.done[id] = { on, part: false, note: 'reported to Claude' };
   S.planVersion = P.version;
   localStorage.setItem(KEY, JSON.stringify(S));
 }

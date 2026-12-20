@@ -63,15 +63,28 @@ LAW = [
     ("law-b06", "Law Workbook: Liability Spring 2022 NHP + Spring 2022", WB.format(blk="law-b06") + " (p. 151 + 155). Then /law-case status: put your most-missed articles onto flashcards."),
 ]
 # BA: all slides + readings, the case studies, then the mock and iterations.
+# 20 Dec (user): every case belongs in the plan, in the course's own order: PBL 1 N26, PBL 2 L'Oréal, PBL 3-5 Weisse Arena,
+# PBL 6 Appenzeller, and the running case ON = one touchpoint per chapter (A→TP1 ... E→TP5). Each case sits right after its lecture.
+# Files are in ~/Downloads. Exam = an unfamiliar case with the same thinking moves, so: answer first, then check.
+CASE = "Answer every question in writing BEFORE you open any solution (exam style: name the concept, apply it to the case, justify why it matters more than the alternative). Then check against the exercise slides / your lecture notes. Every missed concept → flashcard."
+TP = "Running case ON (Case_Study_ON_EN-1.pdf). Read chapter {ch} (only the case facts count, not the internet). Then do the touchpoint task yourself on paper as 3 slides' worth of points: {task}. Then check against the lecture slides of that block. The exam does the same moves on a company you have never seen."
 BA = [
     ("ba-s01", "BA slides 1 Fundamentals of Organizing + readings 1–2", "Lecture slides 1 (use ecoreps Summary → 1 as a shortcut where it covers the slides). Readings 1–2: 5 key points each → flashcards. Include the missed 9 Dec recording's content."),
     ("ba-s02", "BA slides 2 New Forms of Organizing + readings 3–4", "Lecture slides 2 (ecoreps Summary → 2). Readings 3–4 → key points onto flashcards."),
+    ("ba-k01", "BA case PBL 1: N26 (growth or cash flow?)", "M02_EN_Case Text N26.pdf (6 p.). Questions from M02_EN_ExerciseSlides_PBL1.pdf: 1) main challenges, located in the SGMM; 2) the biggest threat: your criterion + the causal chain; 3) stakeholders by influence and affectedness → consequence for the business model. " + CASE),
+    ("ba-t01", "BA running case ON: chapter A + Touchpoint 1 (analysis + stakeholders)", TP.format(ch="A (founding, growth, market, what keeps ON busy, stakeholders, three voices)", task="Block 1 = the challenges from the tension between environment and internal design, with the causal chain, and WHY your most critical one beats the others; Block 2 = stakeholder map (influence × affectedness) + implication for strategic decisions; then: does your most influential stakeholder intensify your most critical challenge? (M03_BA A Exercise Slides_TP1_Grp5.pdf). Common weakness: describing instead of justifying")),
     ("ba-s03", "BA slides 3 Strategy + readings 5–6", "Lecture slides 3 (ecoreps Summary → 3). Readings 5–6 → flashcards."),
+    ("ba-k02", "BA case PBL 2: L'Oréal (strategy + M&A)", "M04 - EN - Case Text - L'Oréal.pdf (5 p.). The 4 PBL 2 questions: 1) L'Oréal's strategy: what is its success based on, which success factors can be protected? 2) A competitor has 10 years and plenty of money: which factors could it build, which not, and your evidence? 3) For and against growth through M&A, and alternatives? 4) Mugler: integrate for synergies or preserve the brand — where do you draw the line and what does it cost? Check with M04_BA_A_ExerciseSlides_PBL2_EN.pdf. " + CASE),
     ("ba-s04", "BA slides 4 Innovation + reading 7", "Lecture slides 4 (ecoreps Summary → 4). Reading 7 → flashcards."),
-    ("ba-s05", "BA slides 5 Marketing + reading 8", "Lecture slides 5 (ecoreps Summary → 5). Reading 8 → flashcards."),
+    ("ba-k03", "BA case PBL 3: Weisse Arena (exploit or explore?)", "EN - Case Study - Weisse Arena-1.pdf (15 p.). The question: the snow-sports market shrinks structurally — improve the existing business or open something new (the 3 strategic directions in the case), incl. Q4 giving up a brand (chains + order of magnitude). Check with M05_ExerciseSlides_PBL3.pdf. Keep your notes: PBL 4 + 5 use the same case. " + CASE),
+    ("ba-t02", "BA running case ON: chapter B + Touchpoint 2 (strategy)", TP.format(ch="B (strategic question, competitive landscape, ON's resource base: what is hard to copy?)", task="choose a development path (where should ON grow?) with reasons, decide the trade-off and name its price; test it against the critical challenge from TP1. Basis: readings W4 + W5")),
+    ("ba-s05", "BA slides 5 Marketing + reading 8", "Lecture slides 5 (ecoreps Summary → 5; BA Week 7 - Summary.pdf). Reading 8 (= Reading W7: the segmentation tools) → flashcards."),
+    ("ba-k04", "BA case PBL 4 + 5: Weisse Arena (segmentation; price + channel)", "BA A_PBL4 Assignment WeisseArena.pdf (3 questions: segment, target, position; the sheet names the tool from Reading W7) + BA A_PBL5 Assignment WeisseArena.pdf (price response by segment for +10 % day pass 85 → ~94 CHF: calculate it traceably, then the channel decision). Whoever makes a choice names what speaks against it. " + CASE),
+    ("ba-t03", "BA running case ON: chapter C + Touchpoint 3 (market access + marketing)", TP.format(ch="C (pricing question, channel question, communication + brand positioning, coherence)", task="the pricing decision, the channel decision and the positioning, and whether the three are COHERENT; here no one tells you which tool to use, picking it is part of the answer")),
     ("ba-s06", "BA slides 6 + 7 Supply Chain + Integration + readings 9–10", "Lecture slides 6 + 7 (ecoreps Summary → 6 + 7). Readings 9–10 → flashcards."),
-    ("ba-k01", "BA case studies: PBL 1 (N26) + PBL 2 (L'Oréal)", "Case studies → PBL 1 + PBL 2. Answer yourself first, then check against the solution/slides."),
-    ("ba-k02", "BA case studies: PBL 3 (Weisse Arena) + Running Case ON", "Case studies → PBL 3 + Running Case ON. Answer first, then check."),
+    ("ba-k05", "BA case PBL 6: Appenzeller / Brauerei Locher (make or buy)", "M10_EN_Case Study Appenzeller Bier.pdf + PBL6_Assignment Appenzeller.pdf: make or buy for the filling line (145,000 hl/yr, in-house full cost CHF 18.40/hl vs the contract bottler's offer; line fully depreciated, replace by 2029). Calculation must be traceable; then the strategic arguments beyond cost. " + CASE),
+    ("ba-t04", "BA running case ON: chapter D + Touchpoint 4 (supply chain + operations)", TP.format(ch="D (supply chain + operations, data as a management tool and its blind spots, sustainability: ambition meets reality)", task="supply chain, make-or-buy, cost structure, sustainability; the procedure is not given, choose it yourself like in PBL 6")),
+    ("ba-t05", "BA running case ON: chapter E + Touchpoint 5 (integration)", TP.format(ch="E (what holds ON together and pulls it apart, how ON is changing, the executive letter, open questions)", task="the business model and design dimensions as one picture; link TP1 challenge → TP2 strategy → TP3 market → TP4 operations and say where they contradict each other")),
 ]
 # PolSci: no progress since 6 Dec. Topics 3, 4, 6, 7, 8 + Digital Learning Units 1-3, each with its exercises. Then the mock (user sends it) in iterations.
 POL = [
@@ -232,7 +245,11 @@ for s in EXAMS:
 
 # ------------------------------------------------------------------ slot templates (cram load)
 BIG = [("08:30", "10:30"), ("10:45", "12:45"), ("13:30", "15:30"), ("15:45", "17:45")]  # 19-21 Dec: 4 x 2h
-VAC_SLOTS = [("08:00", "10:15"), ("17:00", "19:15")]  # local time: each = 2 x 1h with a 15-min break -> 4 x 1h a day
+VAC_SLOTS = [("08:00", "10:15"), ("17:00", "19:15")]
+# 20 Dec replan: the 10 BA case/touchpoint blocks (+8 vs before) pushed Law past papers from 1 to 6 Jan. User rule: never cut,
+# add work instead -> a 3rd vacation session (2 x 1h, local time) on 6 non-holiday days.
+VAC_EXTRA = ("12:30", "14:45")
+VAC_EXTRA_DAYS = {D(2026, 12, 26), D(2026, 12, 27), D(2026, 12, 28), D(2026, 12, 29), D(2026, 12, 30), D(2027, 1, 2)}  # local time: each = 2 x 1h with a 15-min break -> 4 x 1h a day
 GYM_DAY = [("09:30", "11:30"), ("11:45", "13:45"), ("14:30", "16:30"), ("16:45", "18:45")]  # Mon-Thu: gym 07:00-09:00 from 5 Jan
 FRI = [("08:30", "10:30"), ("10:45", "12:45"), ("13:30", "15:30"), ("15:45", "17:45")]
 SAT = [("08:30", "10:30"), ("10:45", "12:45"), ("13:00", "15:00"), ("16:00", "18:00")]  # keeps 15:00-16:00 free (German lesson)
@@ -256,7 +273,8 @@ while d0 < END:
         SLOTS[d0] = [(a, b, None) for a, b in BIG]  # cram days before the flight
     elif VAC_FROM <= d0 <= VAC_TO:
         VACATION_DAYS.add(d0)
-        SLOTS[d0] = [(a, b, None) for a, b in (VAC_SLOTS[:1] if d0 == D(2026, 12, 25) else VAC_SLOTS)]  # Christmas: morning only
+        vs = VAC_SLOTS[:1] if d0 == D(2026, 12, 25) else VAC_SLOTS + ([VAC_EXTRA] if d0 in VAC_EXTRA_DAYS else [])  # Christmas: morning only
+        SLOTS[d0] = sorted([(a, b, None) for a, b in vs])
     else:
         wd = d0.weekday()
         base = AFTER_EXAM if exam_today else GYM_DAY if wd <= 3 else FRI if wd == 4 else SAT if wd == 5 else SUN
@@ -273,12 +291,24 @@ def mins(a, b):
     h1, m1 = map(int, a.split(":")); h2, m2 = map(int, b.split(":"))
     return (h2 * 60 + m2) - (h1 * 60 + m1)
 
+# --- 20 Dec replan (user): all four 19 Dec blocks done + Micro lecture slides 2 and 3 done ahead (Micro 1-3 done).
+# BA slides 2 NOT done yet -> stays in today's 15:45 slot. 19 + 20 Dec stay exactly as they were (pinned);
+# everything from 21 Dec is re-planned around the two finished Micro blocks and the new BA case blocks.
+PLAN[D(2026, 12, 19)] = [(a, b, s_, "id:" + i) for (a, b), (s_, i) in zip(BIG, [("micro", "micro-s01"), ("law", "law-r01"), ("acc", "acc-s01"), ("ba", "ba-s01")])]
+PLAN[D(2026, 12, 20)] = [(a, b, s_, "id:" + i) for (a, b), (s_, i) in zip(BIG, [("micro", "micro-e01"), ("law", "law-b01"), ("acc", "acc-s02"), ("ba", "ba-s02")])]
+AHEAD = {"micro-s02": "2026-12-19", "micro-s03": "2026-12-19"}  # done before their slot: shown on 19 Dec, untimed
+PRE_DONE = {"micro-s01": "2026-12-19", "law-r01": "2026-12-19", "acc-s01": "2026-12-19", "ba-s01": "2026-12-19", **AHEAD}
 cq = {k: list(v) for k, v in QUEUE.items()}
 PINNED = {k[3:]: None for slots in PLAN.values() for (_, _, _, k) in slots if k.startswith("id:")}
 for s_ in cq:
     for x in list(cq[s_]):
         if x[0] in PINNED:
             PINNED[x[0]] = x; cq[s_].remove(x)
+AHEAD_ITEMS = {}
+for s_ in cq:
+    for x in list(cq[s_]):
+        if x[0] in AHEAD:
+            AHEAD_ITEMS[x[0]] = (s_, x); cq[s_].remove(x)
 pq = {k: list(v) for k, v in PP.items()}
 pp_used = {k: 0 for k in PP}
 last_seen = {}
@@ -388,6 +418,10 @@ while day <= END:
                       "desc": "Bring ID, student card, allowed aids." + (" Pass/fail." if s == "acc" else ""), "start": a, "end": b, "min": 0})
     day += timedelta(days=1)
 
+for tid, (s_, x) in AHEAD_ITEMS.items():
+    add(D(*map(int, AHEAD[tid].split("-"))), {"id": tid, "subj": s_, "kind": "study", "phase": "content", "title": x[1] + " (done ahead ✓)",
+        "desc": x[2], "start": "", "end": "", "min": 105})
+
 # ------------------------------------------------------------------ daily German (routine, not counted in progress)
 day = START
 while day < END:
@@ -465,8 +499,9 @@ last_content = {s: max(t["date"] for t in tasks if t["subj"] == s and t["phase"]
 late = {s: d for s, d in last_content.items() if d > str(CONTENT_DEADLINE[s])}
 
 plan = {
-    "version": "2026-12-18.8",
-    "replannedOn": "2026-12-18",  # app: drop in-browser moves made under an older plan
+    "version": "2026-12-20.1",
+    "replannedOn": "2026-12-20",
+    "preDone": PRE_DONE,  # app: drop in-browser moves made under an older plan
     "start": str(TODAY), "ppStart": {s: str(v) for s, v in PP_START.items()}, "examDay": str(END), "end": str(END),
     "exams": {s: str(v) for s, v in EXAMS.items()}, "ppEndBy": {s: str(v) for s, v in PP_END.items()},
     "contentDeadline": {s: str(v) for s, v in CONTENT_DEADLINE.items()}, "ppEnd": str(END - timedelta(days=1)),

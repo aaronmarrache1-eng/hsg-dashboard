@@ -1,6 +1,14 @@
 window.PLAN = {
-"version": "2026-12-18.8",
-"replannedOn": "2026-12-18",
+"version": "2026-12-20.1",
+"replannedOn": "2026-12-20",
+"preDone": {
+"micro-s01": "2026-12-19",
+"law-r01": "2026-12-19",
+"acc-s01": "2026-12-19",
+"ba-s01": "2026-12-19",
+"micro-s02": "2026-12-19",
+"micro-s03": "2026-12-19"
+},
 "start": "2026-12-18",
 "ppStart": {
 "law": "2027-01-01",
@@ -217,38 +225,14 @@ window.PLAN = {
 "date": "2026-12-20"
 },
 {
-"id": "micro-s02",
-"subj": "micro",
-"kind": "study",
-"phase": "content",
-"title": "Micro lecture slides: topic 2/8",
-"desc": "Lecture slides, topic 2 of 8 (1h30–2h). Go through every slide: rework each graph and derivation yourself, note anything the ecoreps theory didn't cover. New definitions → flashcards. Take a 10-min ☕ break after ~50 min. Finish with 10 min of this subject's ecoreps Flashcards.",
-"start": "08:30",
-"end": "10:30",
-"min": 120,
-"date": "2026-12-21"
-},
-{
 "id": "law-b02",
 "subj": "law",
 "kind": "study",
 "phase": "content",
 "title": "Law Workbook: Contract Law AS 2013 + 2014",
 "desc": "Workbook in Claude Code: type /law-case law-b02 (then /law-case next after each case). Answer each case like the exam: claim method (who wants what from whom on what legal basis), requirements one by one with the article, subsumption, conclusion. Claude grades it against the markscheme (structure, articles, key terms) and shows the model answer (12 cases, p. 29 + 39). Missed rules → flashcards. Take a 10-min ☕ break after ~50 min. Finish with 10 min of this subject's ecoreps Flashcards.",
-"start": "10:45",
-"end": "12:45",
-"min": 120,
-"date": "2026-12-21"
-},
-{
-"id": "acc-s03",
-"subj": "acc",
-"kind": "study",
-"phase": "content",
-"title": "Accounting summary 5 + 6: Production + Payment Transactions",
-"desc": "Summary → 5 + 6. Book along. 1-page summary. Take a 10-min ☕ break after ~50 min. Finish with 10 min of this subject's ecoreps Flashcards.",
-"start": "13:30",
-"end": "15:30",
+"start": "08:30",
+"end": "10:30",
 "min": 120,
 "date": "2026-12-21"
 },
@@ -259,6 +243,30 @@ window.PLAN = {
 "phase": "content",
 "title": "Micro exercise slides: set 2/8",
 "desc": "Exercise slides, set 2 of 8 (~2h). Solve every exercise yourself first, then compare with the solution. Log every mistake with the reason. Take a 10-min ☕ break after ~50 min. Finish with 10 min of this subject's ecoreps Flashcards.",
+"start": "10:45",
+"end": "12:45",
+"min": 120,
+"date": "2026-12-21"
+},
+{
+"id": "ba-k01",
+"subj": "ba",
+"kind": "study",
+"phase": "content",
+"title": "BA case PBL 1: N26 (growth or cash flow?)",
+"desc": "M02_EN_Case Text N26.pdf (6 p.). Questions from M02_EN_ExerciseSlides_PBL1.pdf: 1) main challenges, located in the SGMM; 2) the biggest threat: your criterion + the causal chain; 3) stakeholders by influence and affectedness → consequence for the business model. Answer every question in writing BEFORE you open any solution (exam style: name the concept, apply it to the case, justify why it matters more than the alternative). Then check against the exercise slides / your lecture notes. Every missed concept → flashcard. Take a 10-min ☕ break after ~50 min. Finish with 10 min of this subject's ecoreps Flashcards.",
+"start": "13:30",
+"end": "15:30",
+"min": 120,
+"date": "2026-12-21"
+},
+{
+"id": "acc-s03",
+"subj": "acc",
+"kind": "study",
+"phase": "content",
+"title": "Accounting summary 5 + 6: Production + Payment Transactions",
+"desc": "Summary → 5 + 6. Book along. 1-page summary. Take a 10-min ☕ break after ~50 min. Finish with 10 min of this subject's ecoreps Flashcards.",
 "start": "15:45",
 "end": "17:45",
 "min": 120,
@@ -277,12 +285,12 @@ window.PLAN = {
 "date": "2026-12-22"
 },
 {
-"id": "micro-s03",
-"subj": "micro",
+"id": "law-r02",
+"subj": "law",
 "kind": "study",
 "phase": "content",
-"title": "Micro lecture slides: topic 3/8",
-"desc": "Lecture slides, topic 3 of 8 (1h30–2h). Go through every slide: rework each graph and derivation yourself, note anything the ecoreps theory didn't cover. New definitions → flashcards. Vacation block = 2 × 1h with a 15-min break in between. Finish with 10 min of this subject's ecoreps Flashcards.",
+"title": "Law slides review (brief) 2: contract types, performance, breach",
+"desc": "Skim the slides fast (max ~75 min): contract qualification (sale, work, mandate, innominate), performance (art. 68 ff. CO), default, warranty for defects, art. 97 + 101 CO. Then workbook test scheme steps 4–6 once more. Vacation block = 2 × 1h with a 15-min break in between. Finish with 10 min of this subject's ecoreps Flashcards.",
 "start": "08:00",
 "end": "10:15",
 "min": 135,
@@ -290,12 +298,12 @@ window.PLAN = {
 "tz": "local"
 },
 {
-"id": "law-r02",
-"subj": "law",
+"id": "ba-t01",
+"subj": "ba",
 "kind": "study",
 "phase": "content",
-"title": "Law slides review (brief) 2: contract types, performance, breach",
-"desc": "Skim the slides fast (max ~75 min): contract qualification (sale, work, mandate, innominate), performance (art. 68 ff. CO), default, warranty for defects, art. 97 + 101 CO. Then workbook test scheme steps 4–6 once more. Vacation block = 2 × 1h with a 15-min break in between. Finish with 10 min of this subject's ecoreps Flashcards.",
+"title": "BA running case ON: chapter A + Touchpoint 1 (analysis + stakeholders)",
+"desc": "Running case ON (Case_Study_ON_EN-1.pdf). Read chapter A (founding, growth, market, what keeps ON busy, stakeholders, three voices) (only the case facts count, not the internet). Then do the touchpoint task yourself on paper as 3 slides' worth of points: Block 1 = the challenges from the tension between environment and internal design, with the causal chain, and WHY your most critical one beats the others; Block 2 = stakeholder map (influence × affectedness) + implication for strategic decisions; then: does your most influential stakeholder intensify your most critical challenge? (M03_BA A Exercise Slides_TP1_Grp5.pdf). Common weakness: describing instead of justifying. Then check against the lecture slides of that block. The exam does the same moves on a company you have never seen. Vacation block = 2 × 1h with a 15-min break in between. Finish with 10 min of this subject's ecoreps Flashcards.",
 "start": "17:00",
 "end": "19:15",
 "min": 135,
@@ -329,6 +337,19 @@ window.PLAN = {
 "tz": "local"
 },
 {
+"id": "ba-s03",
+"subj": "ba",
+"kind": "study",
+"phase": "content",
+"title": "BA slides 3 Strategy + readings 5–6",
+"desc": "Lecture slides 3 (ecoreps Summary → 3). Readings 5–6 → flashcards. Vacation block = 2 × 1h with a 15-min break in between. Finish with 10 min of this subject's ecoreps Flashcards.",
+"start": "08:00",
+"end": "10:15",
+"min": 135,
+"date": "2026-12-25",
+"tz": "local"
+},
+{
 "id": "micro-s04",
 "subj": "micro",
 "kind": "study",
@@ -338,7 +359,7 @@ window.PLAN = {
 "start": "08:00",
 "end": "10:15",
 "min": 135,
-"date": "2026-12-25",
+"date": "2026-12-26",
 "tz": "local"
 },
 {
@@ -348,8 +369,21 @@ window.PLAN = {
 "phase": "content",
 "title": "Law Workbook: Contract Law AS 2017 + 2018",
 "desc": "Workbook in Claude Code: type /law-case law-b04 (then /law-case next after each case). Answer each case like the exam: claim method (who wants what from whom on what legal basis), requirements one by one with the article, subsumption, conclusion. Claude grades it against the markscheme (structure, articles, key terms) and shows the model answer (12 cases, p. 73 + 83). Missed rules → flashcards. Vacation block = 2 × 1h with a 15-min break in between. Finish with 10 min of this subject's ecoreps Flashcards.",
-"start": "08:00",
-"end": "10:15",
+"start": "12:30",
+"end": "14:45",
+"min": 135,
+"date": "2026-12-26",
+"tz": "local"
+},
+{
+"id": "ba-k02",
+"subj": "ba",
+"kind": "study",
+"phase": "content",
+"title": "BA case PBL 2: L'Oréal (strategy + M&A)",
+"desc": "M04 - EN - Case Text - L'Oréal.pdf (5 p.). The 4 PBL 2 questions: 1) L'Oréal's strategy: what is its success based on, which success factors can be protected? 2) A competitor has 10 years and plenty of money: which factors could it build, which not, and your evidence? 3) For and against growth through M&A, and alternatives? 4) Mugler: integrate for synergies or preserve the brand — where do you draw the line and what does it cost? Check with M04_BA_A_ExerciseSlides_PBL2_EN.pdf. Answer every question in writing BEFORE you open any solution (exam style: name the concept, apply it to the case, justify why it matters more than the alternative). Then check against the exercise slides / your lecture notes. Every missed concept → flashcard. Vacation block = 2 × 1h with a 15-min break in between. Finish with 10 min of this subject's ecoreps Flashcards.",
+"start": "17:00",
+"end": "19:15",
 "min": 135,
 "date": "2026-12-26",
 "tz": "local"
@@ -361,10 +395,23 @@ window.PLAN = {
 "phase": "content",
 "title": "Micro exercise slides: set 4/8",
 "desc": "Exercise slides, set 4 of 8 (~2h). Solve every exercise yourself first, then compare with the solution. Log every mistake with the reason. Vacation block = 2 × 1h with a 15-min break in between. Finish with 10 min of this subject's ecoreps Flashcards.",
-"start": "17:00",
-"end": "19:15",
+"start": "08:00",
+"end": "10:15",
 "min": 135,
-"date": "2026-12-26",
+"date": "2026-12-27",
+"tz": "local"
+},
+{
+"id": "ba-s04",
+"subj": "ba",
+"kind": "study",
+"phase": "content",
+"title": "BA slides 4 Innovation + reading 7",
+"desc": "Lecture slides 4 (ecoreps Summary → 4). Reading 7 → flashcards. Vacation block = 2 × 1h with a 15-min break in between. Finish with 10 min of this subject's ecoreps Flashcards.",
+"start": "12:30",
+"end": "14:45",
+"min": 135,
+"date": "2026-12-27",
 "tz": "local"
 },
 {
@@ -374,10 +421,23 @@ window.PLAN = {
 "phase": "content",
 "title": "Law slides review (brief) 3: liability / tort",
 "desc": "Skim the liability slides fast (max ~75 min): art. 41 ff. CO (fault liability: damage, unlawfulness, causation, fault), causal liabilities (art. 55, 56, 58 CO, product liability), contract vs tort (art. 97 vs 41). Write the tort scheme on one page. Vacation block = 2 × 1h with a 15-min break in between. Finish with 10 min of this subject's ecoreps Flashcards.",
+"start": "17:00",
+"end": "19:15",
+"min": 135,
+"date": "2026-12-27",
+"tz": "local"
+},
+{
+"id": "ba-k03",
+"subj": "ba",
+"kind": "study",
+"phase": "content",
+"title": "BA case PBL 3: Weisse Arena (exploit or explore?)",
+"desc": "EN - Case Study - Weisse Arena-1.pdf (15 p.). The question: the snow-sports market shrinks structurally — improve the existing business or open something new (the 3 strategic directions in the case), incl. Q4 giving up a brand (chains + order of magnitude). Check with M05_ExerciseSlides_PBL3.pdf. Keep your notes: PBL 4 + 5 use the same case. Answer every question in writing BEFORE you open any solution (exam style: name the concept, apply it to the case, justify why it matters more than the alternative). Then check against the exercise slides / your lecture notes. Every missed concept → flashcard. Vacation block = 2 × 1h with a 15-min break in between. Finish with 10 min of this subject's ecoreps Flashcards.",
 "start": "08:00",
 "end": "10:15",
 "min": 135,
-"date": "2026-12-27",
+"date": "2026-12-28",
 "tz": "local"
 },
 {
@@ -387,21 +447,8 @@ window.PLAN = {
 "phase": "content",
 "title": "Micro lecture slides: topic 5/8",
 "desc": "Lecture slides, topic 5 of 8 (1h30–2h). Go through every slide: rework each graph and derivation yourself, note anything the ecoreps theory didn't cover. New definitions → flashcards. Vacation block = 2 × 1h with a 15-min break in between. Finish with 10 min of this subject's ecoreps Flashcards.",
-"start": "17:00",
-"end": "19:15",
-"min": 135,
-"date": "2026-12-27",
-"tz": "local"
-},
-{
-"id": "micro-e05",
-"subj": "micro",
-"kind": "study",
-"phase": "content",
-"title": "Micro exercise slides: set 5/8",
-"desc": "Exercise slides, set 5 of 8 (~2h). Solve every exercise yourself first, then compare with the solution. Log every mistake with the reason. Vacation block = 2 × 1h with a 15-min break in between. Finish with 10 min of this subject's ecoreps Flashcards.",
-"start": "08:00",
-"end": "10:15",
+"start": "12:30",
+"end": "14:45",
 "min": 135,
 "date": "2026-12-28",
 "tz": "local"
@@ -433,12 +480,25 @@ window.PLAN = {
 "tz": "local"
 },
 {
-"id": "micro-s06",
+"id": "ba-t02",
+"subj": "ba",
+"kind": "study",
+"phase": "content",
+"title": "BA running case ON: chapter B + Touchpoint 2 (strategy)",
+"desc": "Running case ON (Case_Study_ON_EN-1.pdf). Read chapter B (strategic question, competitive landscape, ON's resource base: what is hard to copy?) (only the case facts count, not the internet). Then do the touchpoint task yourself on paper as 3 slides' worth of points: choose a development path (where should ON grow?) with reasons, decide the trade-off and name its price; test it against the critical challenge from TP1. Basis: readings W4 + W5. Then check against the lecture slides of that block. The exam does the same moves on a company you have never seen. Vacation block = 2 × 1h with a 15-min break in between. Finish with 10 min of this subject's ecoreps Flashcards.",
+"start": "12:30",
+"end": "14:45",
+"min": 135,
+"date": "2026-12-29",
+"tz": "local"
+},
+{
+"id": "micro-e05",
 "subj": "micro",
 "kind": "study",
 "phase": "content",
-"title": "Micro lecture slides: topic 6/8",
-"desc": "Lecture slides, topic 6 of 8 (1h30–2h). Go through every slide: rework each graph and derivation yourself, note anything the ecoreps theory didn't cover. New definitions → flashcards. Vacation block = 2 × 1h with a 15-min break in between. Finish with 10 min of this subject's ecoreps Flashcards.",
+"title": "Micro exercise slides: set 5/8",
+"desc": "Exercise slides, set 5 of 8 (~2h). Solve every exercise yourself first, then compare with the solution. Log every mistake with the reason. Vacation block = 2 × 1h with a 15-min break in between. Finish with 10 min of this subject's ecoreps Flashcards.",
 "start": "17:00",
 "end": "19:15",
 "min": 135,
@@ -459,6 +519,19 @@ window.PLAN = {
 "tz": "local"
 },
 {
+"id": "ba-s05",
+"subj": "ba",
+"kind": "study",
+"phase": "content",
+"title": "BA slides 5 Marketing + reading 8",
+"desc": "Lecture slides 5 (ecoreps Summary → 5; BA Week 7 - Summary.pdf). Reading 8 (= Reading W7: the segmentation tools) → flashcards. Vacation block = 2 × 1h with a 15-min break in between. Finish with 10 min of this subject's ecoreps Flashcards.",
+"start": "12:30",
+"end": "14:45",
+"min": 135,
+"date": "2026-12-30",
+"tz": "local"
+},
+{
 "id": "acc-s05",
 "subj": "acc",
 "kind": "study",
@@ -472,12 +545,12 @@ window.PLAN = {
 "tz": "local"
 },
 {
-"id": "ba-s03",
-"subj": "ba",
+"id": "micro-s06",
+"subj": "micro",
 "kind": "study",
 "phase": "content",
-"title": "BA slides 3 Strategy + readings 5–6",
-"desc": "Lecture slides 3 (ecoreps Summary → 3). Readings 5–6 → flashcards. Vacation block = 2 × 1h with a 15-min break in between. Finish with 10 min of this subject's ecoreps Flashcards.",
+"title": "Micro lecture slides: topic 6/8",
+"desc": "Lecture slides, topic 6 of 8 (1h30–2h). Go through every slide: rework each graph and derivation yourself, note anything the ecoreps theory didn't cover. New definitions → flashcards. Vacation block = 2 × 1h with a 15-min break in between. Finish with 10 min of this subject's ecoreps Flashcards.",
 "start": "08:00",
 "end": "10:15",
 "min": 135,
@@ -485,12 +558,12 @@ window.PLAN = {
 "tz": "local"
 },
 {
-"id": "micro-e06",
-"subj": "micro",
+"id": "ba-k04",
+"subj": "ba",
 "kind": "study",
 "phase": "content",
-"title": "Micro exercise slides: set 6/8",
-"desc": "Exercise slides, set 6 of 8 (~2h). Solve every exercise yourself first, then compare with the solution. Log every mistake with the reason. Vacation block = 2 × 1h with a 15-min break in between. Finish with 10 min of this subject's ecoreps Flashcards.",
+"title": "BA case PBL 4 + 5: Weisse Arena (segmentation; price + channel)",
+"desc": "BA A_PBL4 Assignment WeisseArena.pdf (3 questions: segment, target, position; the sheet names the tool from Reading W7) + BA A_PBL5 Assignment WeisseArena.pdf (price response by segment for +10 % day pass 85 → ~94 CHF: calculate it traceably, then the channel decision). Whoever makes a choice names what speaks against it. Answer every question in writing BEFORE you open any solution (exam style: name the concept, apply it to the case, justify why it matters more than the alternative). Then check against the exercise slides / your lecture notes. Every missed concept → flashcard. Vacation block = 2 × 1h with a 15-min break in between. Finish with 10 min of this subject's ecoreps Flashcards.",
 "start": "17:00",
 "end": "19:15",
 "min": 135,
@@ -524,12 +597,12 @@ window.PLAN = {
 "tz": "local"
 },
 {
-"id": "ba-s04",
+"id": "ba-t03",
 "subj": "ba",
 "kind": "study",
 "phase": "content",
-"title": "BA slides 4 Innovation + reading 7",
-"desc": "Lecture slides 4 (ecoreps Summary → 4). Reading 7 → flashcards. Vacation block = 2 × 1h with a 15-min break in between. Finish with 10 min of this subject's ecoreps Flashcards.",
+"title": "BA running case ON: chapter C + Touchpoint 3 (market access + marketing)",
+"desc": "Running case ON (Case_Study_ON_EN-1.pdf). Read chapter C (pricing question, channel question, communication + brand positioning, coherence) (only the case facts count, not the internet). Then do the touchpoint task yourself on paper as 3 slides' worth of points: the pricing decision, the channel decision and the positioning, and whether the three are COHERENT; here no one tells you which tool to use, picking it is part of the answer. Then check against the lecture slides of that block. The exam does the same moves on a company you have never seen. Vacation block = 2 × 1h with a 15-min break in between. Finish with 10 min of this subject's ecoreps Flashcards.",
 "start": "08:00",
 "end": "10:15",
 "min": 135,
@@ -543,6 +616,19 @@ window.PLAN = {
 "phase": "content",
 "title": "Accounting summary 13–15: Joint Stock Co., Valuation Reserves, Appendix",
 "desc": "Summary → 13, 14, 15. Book along. Vacation block = 2 × 1h with a 15-min break in between. Finish with 10 min of this subject's ecoreps Flashcards.",
+"start": "12:30",
+"end": "14:45",
+"min": 135,
+"date": "2027-01-02",
+"tz": "local"
+},
+{
+"id": "micro-e06",
+"subj": "micro",
+"kind": "study",
+"phase": "content",
+"title": "Micro exercise slides: set 6/8",
+"desc": "Exercise slides, set 6 of 8 (~2h). Solve every exercise yourself first, then compare with the solution. Log every mistake with the reason. Vacation block = 2 × 1h with a 15-min break in between. Finish with 10 min of this subject's ecoreps Flashcards.",
 "start": "17:00",
 "end": "19:15",
 "min": 135,
@@ -550,12 +636,12 @@ window.PLAN = {
 "tz": "local"
 },
 {
-"id": "ba-s05",
+"id": "ba-s06",
 "subj": "ba",
 "kind": "study",
 "phase": "content",
-"title": "BA slides 5 Marketing + reading 8",
-"desc": "Lecture slides 5 (ecoreps Summary → 5). Reading 8 → flashcards. Vacation block = 2 × 1h with a 15-min break in between. Finish with 10 min of this subject's ecoreps Flashcards.",
+"title": "BA slides 6 + 7 Supply Chain + Integration + readings 9–10",
+"desc": "Lecture slides 6 + 7 (ecoreps Summary → 6 + 7). Readings 9–10 → flashcards. Vacation block = 2 × 1h with a 15-min break in between. Finish with 10 min of this subject's ecoreps Flashcards.",
 "start": "08:00",
 "end": "10:15",
 "min": 135,
@@ -576,12 +662,12 @@ window.PLAN = {
 "tz": "local"
 },
 {
-"id": "ba-s06",
+"id": "ba-k05",
 "subj": "ba",
 "kind": "study",
 "phase": "content",
-"title": "BA slides 6 + 7 Supply Chain + Integration + readings 9–10",
-"desc": "Lecture slides 6 + 7 (ecoreps Summary → 6 + 7). Readings 9–10 → flashcards. Vacation block = 2 × 1h with a 15-min break in between. Finish with 10 min of this subject's ecoreps Flashcards.",
+"title": "BA case PBL 6: Appenzeller / Brauerei Locher (make or buy)",
+"desc": "M10_EN_Case Study Appenzeller Bier.pdf + PBL6_Assignment Appenzeller.pdf: make or buy for the filling line (145,000 hl/yr, in-house full cost CHF 18.40/hl vs the contract bottler's offer; line fully depreciated, replace by 2029). Calculation must be traceable; then the strategic arguments beyond cost. Answer every question in writing BEFORE you open any solution (exam style: name the concept, apply it to the case, justify why it matters more than the alternative). Then check against the exercise slides / your lecture notes. Every missed concept → flashcard. Vacation block = 2 × 1h with a 15-min break in between. Finish with 10 min of this subject's ecoreps Flashcards.",
 "start": "08:00",
 "end": "10:15",
 "min": 135,
@@ -614,12 +700,12 @@ window.PLAN = {
 "date": "2027-01-05"
 },
 {
-"id": "ba-k01",
+"id": "ba-t04",
 "subj": "ba",
 "kind": "study",
 "phase": "content",
-"title": "BA case studies: PBL 1 (N26) + PBL 2 (L'Oréal)",
-"desc": "Case studies → PBL 1 + PBL 2. Answer yourself first, then check against the solution/slides. Take a 10-min ☕ break after ~50 min. Finish with 10 min of this subject's ecoreps Flashcards.",
+"title": "BA running case ON: chapter D + Touchpoint 4 (supply chain + operations)",
+"desc": "Running case ON (Case_Study_ON_EN-1.pdf). Read chapter D (supply chain + operations, data as a management tool and its blind spots, sustainability: ambition meets reality) (only the case facts count, not the internet). Then do the touchpoint task yourself on paper as 3 slides' worth of points: supply chain, make-or-buy, cost structure, sustainability; the procedure is not given, choose it yourself like in PBL 6. Then check against the lecture slides of that block. The exam does the same moves on a company you have never seen. Take a 10-min ☕ break after ~50 min. Finish with 10 min of this subject's ecoreps Flashcards.",
 "start": "11:45",
 "end": "13:45",
 "min": 120,
@@ -662,12 +748,12 @@ window.PLAN = {
 "date": "2027-01-06"
 },
 {
-"id": "ba-k02",
+"id": "ba-t05",
 "subj": "ba",
 "kind": "study",
 "phase": "content",
-"title": "BA case studies: PBL 3 (Weisse Arena) + Running Case ON",
-"desc": "Case studies → PBL 3 + Running Case ON. Answer first, then check. Take a 10-min ☕ break after ~50 min. Finish with 10 min of this subject's ecoreps Flashcards.",
+"title": "BA running case ON: chapter E + Touchpoint 5 (integration)",
+"desc": "Running case ON (Case_Study_ON_EN-1.pdf). Read chapter E (what holds ON together and pulls it apart, how ON is changing, the executive letter, open questions) (only the case facts count, not the internet). Then do the touchpoint task yourself on paper as 3 slides' worth of points: the business model and design dimensions as one picture; link TP1 challenge → TP2 strategy → TP3 market → TP4 operations and say where they contradict each other. Then check against the lecture slides of that block. The exam does the same moves on a company you have never seen. Take a 10-min ☕ break after ~50 min. Finish with 10 min of this subject's ecoreps Flashcards.",
 "start": "11:45",
 "end": "13:45",
 "min": 120,
@@ -2318,6 +2404,30 @@ window.PLAN = {
 "date": "2027-02-11"
 },
 {
+"id": "micro-s02",
+"subj": "micro",
+"kind": "study",
+"phase": "content",
+"title": "Micro lecture slides: topic 2/8 (done ahead ✓)",
+"desc": "Lecture slides, topic 2 of 8 (1h30–2h). Go through every slide: rework each graph and derivation yourself, note anything the ecoreps theory didn't cover. New definitions → flashcards.",
+"start": "",
+"end": "",
+"min": 105,
+"date": "2026-12-19"
+},
+{
+"id": "micro-s03",
+"subj": "micro",
+"kind": "study",
+"phase": "content",
+"title": "Micro lecture slides: topic 3/8 (done ahead ✓)",
+"desc": "Lecture slides, topic 3 of 8 (1h30–2h). Go through every slide: rework each graph and derivation yourself, note anything the ecoreps theory didn't cover. New definitions → flashcards.",
+"start": "",
+"end": "",
+"min": 105,
+"date": "2026-12-19"
+},
+{
 "id": "de-2026-12-19",
 "subj": null,
 "kind": "routine",
@@ -3007,7 +3117,7 @@ window.PLAN = {
 "kind": "flash",
 "phase": null,
 "title": "🃏 Flashcard review (20 min)",
-"desc": "Spaced review of the last 3 days: Micro Digressions (always, 5 min) + Law, Acc, BA flashcards (ecoreps + your own BA reading cards). Do it on the train, the plane or right after breakfast.",
+"desc": "Spaced review of the last 3 days: Micro Digressions (always, 5 min) + Law, BA, Acc flashcards (ecoreps + your own BA reading cards). Do it on the train, the plane or right after breakfast.",
 "start": "",
 "end": "",
 "min": 20,
@@ -3019,7 +3129,7 @@ window.PLAN = {
 "kind": "flash",
 "phase": null,
 "title": "🃏 Flashcard review (20 min)",
-"desc": "Spaced review of the last 3 days: Micro Digressions (always, 5 min) + Law, Acc, BA flashcards (ecoreps + your own BA reading cards). Do it on the train, the plane or right after breakfast.",
+"desc": "Spaced review of the last 3 days: Micro Digressions (always, 5 min) + Law, BA, Acc flashcards (ecoreps + your own BA reading cards). Do it on the train, the plane or right after breakfast.",
 "start": "",
 "end": "",
 "min": 20,
@@ -3031,7 +3141,7 @@ window.PLAN = {
 "kind": "flash",
 "phase": null,
 "title": "🃏 Flashcard review (20 min)",
-"desc": "Spaced review of the last 3 days: Micro Digressions (always, 5 min) + Law, Acc flashcards (ecoreps + your own BA reading cards). Do it on the train, the plane or right after breakfast.",
+"desc": "Spaced review of the last 3 days: Micro Digressions (always, 5 min) + Law, BA, Acc flashcards (ecoreps + your own BA reading cards). Do it on the train, the plane or right after breakfast.",
 "start": "",
 "end": "",
 "min": 20,
@@ -3043,7 +3153,7 @@ window.PLAN = {
 "kind": "flash",
 "phase": null,
 "title": "🃏 Flashcard review (20 min)",
-"desc": "Spaced review of the last 3 days: Micro Digressions (always, 5 min) + Law flashcards (ecoreps + your own BA reading cards). Do it on the train, the plane or right after breakfast.",
+"desc": "Spaced review of the last 3 days: Micro Digressions (always, 5 min) + Law, BA flashcards (ecoreps + your own BA reading cards). Do it on the train, the plane or right after breakfast.",
 "start": "",
 "end": "",
 "min": 20,
@@ -3055,7 +3165,7 @@ window.PLAN = {
 "kind": "flash",
 "phase": null,
 "title": "🃏 Flashcard review (20 min)",
-"desc": "Spaced review of the last 3 days: Micro Digressions (always, 5 min) + Law flashcards (ecoreps + your own BA reading cards). Do it on the train, the plane or right after breakfast.",
+"desc": "Spaced review of the last 3 days: Micro Digressions (always, 5 min) + BA, Law flashcards (ecoreps + your own BA reading cards). Do it on the train, the plane or right after breakfast.",
 "start": "",
 "end": "",
 "min": 20,
@@ -3079,7 +3189,7 @@ window.PLAN = {
 "kind": "flash",
 "phase": null,
 "title": "🃏 Flashcard review (20 min)",
-"desc": "Spaced review of the last 3 days: Micro Digressions (always, 5 min) + Law flashcards (ecoreps + your own BA reading cards). Do it on the train, the plane or right after breakfast.",
+"desc": "Spaced review of the last 3 days: Micro Digressions (always, 5 min) + BA, Law flashcards (ecoreps + your own BA reading cards). Do it on the train, the plane or right after breakfast.",
 "start": "",
 "end": "",
 "min": 20,
@@ -3091,7 +3201,7 @@ window.PLAN = {
 "kind": "flash",
 "phase": null,
 "title": "🃏 Flashcard review (20 min)",
-"desc": "Spaced review of the last 3 days: Micro Digressions (always, 5 min) + Acc, Law flashcards (ecoreps + your own BA reading cards). Do it on the train, the plane or right after breakfast.",
+"desc": "Spaced review of the last 3 days: Micro Digressions (always, 5 min) + BA, Acc, Law flashcards (ecoreps + your own BA reading cards). Do it on the train, the plane or right after breakfast.",
 "start": "",
 "end": "",
 "min": 20,
@@ -3103,7 +3213,7 @@ window.PLAN = {
 "kind": "flash",
 "phase": null,
 "title": "🃏 Flashcard review (20 min)",
-"desc": "Spaced review of the last 3 days: Micro Digressions (always, 5 min) + Law, Acc flashcards (ecoreps + your own BA reading cards). Do it on the train, the plane or right after breakfast.",
+"desc": "Spaced review of the last 3 days: Micro Digressions (always, 5 min) + Law, BA, Acc flashcards (ecoreps + your own BA reading cards). Do it on the train, the plane or right after breakfast.",
 "start": "",
 "end": "",
 "min": 20,
@@ -3115,7 +3225,7 @@ window.PLAN = {
 "kind": "flash",
 "phase": null,
 "title": "🃏 Flashcard review (20 min)",
-"desc": "Spaced review of the last 3 days: Micro Digressions (always, 5 min) + Law, Acc flashcards (ecoreps + your own BA reading cards). Do it on the train, the plane or right after breakfast.",
+"desc": "Spaced review of the last 3 days: Micro Digressions (always, 5 min) + Law, BA, Acc flashcards (ecoreps + your own BA reading cards). Do it on the train, the plane or right after breakfast.",
 "start": "",
 "end": "",
 "min": 20,
@@ -3664,6 +3774,8 @@ window.PLAN = {
 ],
 "days": {
 "2026-12-19": [
+"micro-s02",
+"micro-s03",
 "de-2026-12-19",
 "fc-2026-12-19",
 "micro-s01",
@@ -3682,10 +3794,10 @@ window.PLAN = {
 "2026-12-21": [
 "de-2026-12-21",
 "fc-2026-12-21",
-"micro-s02",
 "law-b02",
-"acc-s03",
-"micro-e02"
+"micro-e02",
+"ba-k01",
+"acc-s03"
 ],
 "2026-12-22": [
 "travel-2026-12-22",
@@ -3695,8 +3807,8 @@ window.PLAN = {
 "2026-12-23": [
 "de-2026-12-23",
 "fc-2026-12-23",
-"micro-s03",
-"law-r02"
+"law-r02",
+"ba-t01"
 ],
 "2026-12-24": [
 "de-2026-12-24",
@@ -3707,43 +3819,48 @@ window.PLAN = {
 "2026-12-25": [
 "de-2026-12-25",
 "fc-2026-12-25",
-"micro-s04"
+"ba-s03"
 ],
 "2026-12-26": [
 "de-2026-12-26",
 "fc-2026-12-26",
+"micro-s04",
 "law-b04",
-"micro-e04"
+"ba-k02"
 ],
 "2026-12-27": [
 "de-2026-12-27",
 "fc-2026-12-27",
-"law-r03",
-"micro-s05"
+"micro-e04",
+"ba-s04",
+"law-r03"
 ],
 "2026-12-28": [
 "de-2026-12-28",
 "fc-2026-12-28",
-"micro-e05",
+"ba-k03",
+"micro-s05",
 "acc-s04"
 ],
 "2026-12-29": [
 "de-2026-12-29",
 "fc-2026-12-29",
 "law-b05",
-"micro-s06"
+"ba-t02",
+"micro-e05"
 ],
 "2026-12-30": [
 "de-2026-12-30",
 "fc-2026-12-30",
 "law-b06",
+"ba-s05",
 "acc-s05"
 ],
 "2026-12-31": [
 "de-2026-12-31",
 "fc-2026-12-31",
-"ba-s03",
-"micro-e06"
+"micro-s06",
+"ba-k04"
 ],
 "2027-01-01": [
 "de-2027-01-01",
@@ -3754,26 +3871,27 @@ window.PLAN = {
 "2027-01-02": [
 "de-2027-01-02",
 "fc-2027-01-02",
-"ba-s04",
-"acc-s07"
+"ba-t03",
+"acc-s07",
+"micro-e06"
 ],
 "2027-01-03": [
 "de-2027-01-03",
 "fc-2027-01-03",
-"ba-s05",
+"ba-s06",
 "law-p02"
 ],
 "2027-01-04": [
 "de-2027-01-04",
 "fc-2027-01-04",
-"ba-s06",
+"ba-k05",
 "acc-p01"
 ],
 "2027-01-05": [
 "de-2027-01-05",
 "fc-2027-01-05",
 "micro-s07",
-"ba-k01",
+"ba-t04",
 "law-p03",
 "math-t01"
 ],
@@ -3781,7 +3899,7 @@ window.PLAN = {
 "de-2027-01-06",
 "fc-2027-01-06",
 "micro-e07",
-"ba-k02",
+"ba-t05",
 "acc-p02",
 "law-p04"
 ],
