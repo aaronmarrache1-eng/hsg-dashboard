@@ -249,7 +249,7 @@ VAC_SLOTS = [("08:00", "10:15"), ("17:00", "19:15")]
 # 20 Dec replan: the 10 BA case/touchpoint blocks (+8 vs before) pushed Law past papers from 1 to 6 Jan. User rule: never cut,
 # add work instead -> a 3rd vacation session (2 x 1h, local time) on 6 non-holiday days.
 VAC_EXTRA = ("12:30", "14:45")
-VAC_EXTRA_DAYS = {D(2026, 12, 26), D(2026, 12, 27), D(2026, 12, 28), D(2026, 12, 29), D(2026, 12, 30), D(2027, 1, 2)}  # local time: each = 2 x 1h with a 15-min break -> 4 x 1h a day
+VAC_EXTRA_DAYS = {D(2026, 12, 26), D(2026, 12, 27), D(2026, 12, 28), D(2026, 12, 29), D(2026, 12, 30), D(2027, 1, 2), D(2027, 1, 3)}  # 3 Jan added 20 Dec: Micro exercises 1 re-queued  # local time: each = 2 x 1h with a 15-min break -> 4 x 1h a day
 GYM_DAY = [("09:30", "11:30"), ("11:45", "13:45"), ("14:30", "16:30"), ("16:45", "18:45")]  # Mon-Thu: gym 07:00-09:00 from 5 Jan
 FRI = [("08:30", "10:30"), ("10:45", "12:45"), ("13:30", "15:30"), ("15:45", "17:45")]
 SAT = [("08:30", "10:30"), ("10:45", "12:45"), ("13:00", "15:00"), ("16:00", "18:00")]  # keeps 15:00-16:00 free (German lesson)
@@ -295,7 +295,9 @@ def mins(a, b):
 # BA slides 2 NOT done yet -> stays in today's 15:45 slot. 19 + 20 Dec stay exactly as they were (pinned);
 # everything from 21 Dec is re-planned around the two finished Micro blocks and the new BA case blocks.
 PLAN[D(2026, 12, 19)] = [(a, b, s_, "id:" + i) for (a, b), (s_, i) in zip(BIG, [("micro", "micro-s01"), ("law", "law-r01"), ("acc", "acc-s01"), ("ba", "ba-s01")])]
-PLAN[D(2026, 12, 20)] = [(a, b, s_, "id:" + i) for (a, b), (s_, i) in zip(BIG, [("micro", "micro-e01"), ("law", "law-b01"), ("acc", "acc-s02"), ("ba", "ba-s02")])]
+# 20 Dec 12:00 (user): Micro exercises 1 not done this morning (did Micro lecture slides 1-3 instead) -> back into the Micro queue
+# (it goes first, so the Micro exercise chain shifts by one). Rest of today re-timed from 12:05; BA slides 2 gets 2.5h.
+PLAN[D(2026, 12, 20)] = [("12:05", "14:05", "law", "id:law-b01"), ("14:20", "16:20", "acc", "id:acc-s02"), ("16:35", "19:05", "ba", "id:ba-s02")]
 AHEAD = {"micro-s02": "2026-12-19", "micro-s03": "2026-12-19"}  # done before their slot: shown on 19 Dec, untimed
 PRE_DONE = {"micro-s01": "2026-12-19", "law-r01": "2026-12-19", "acc-s01": "2026-12-19", "ba-s01": "2026-12-19", **AHEAD}
 cq = {k: list(v) for k, v in QUEUE.items()}
@@ -499,7 +501,7 @@ last_content = {s: max(t["date"] for t in tasks if t["subj"] == s and t["phase"]
 late = {s: d for s, d in last_content.items() if d > str(CONTENT_DEADLINE[s])}
 
 plan = {
-    "version": "2026-12-20.1",
+    "version": "2026-12-20.2",
     "replannedOn": "2026-12-20",
     "preDone": PRE_DONE,  # app: drop in-browser moves made under an older plan
     "start": str(TODAY), "ppStart": {s: str(v) for s, v in PP_START.items()}, "examDay": str(END), "end": str(END),
